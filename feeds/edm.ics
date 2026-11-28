@@ -5,48 +5,10 @@ X-WR-CALDESC:Kyros EDM — edm events\, San Jose first.
 X-WR-CALNAME:Kyros EDM
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-SUMMARY:Satori vs Cyb3r: Goth\, Industrial\, Darkwave\, Cybergoth\, Cyberp
- unk Dance Night
-DTSTART:20261128T050000Z
-DTEND:20261128T070000Z
-DTSTAMP:20261128T010230Z
-UID:rZ7HnEZ1AfC7f7
-CATEGORIES:edm
-DESCRIPTION:https://www.ticketweb.com/event/satori-vs-cyb3r-goth-industria
- l-the-ritz-tickets/14384504\nVenue: The Ritz\nLocation: 400 S 1st St\, San
-  Jose\, CA\nPrice: $14-$521\nGenres: Music\, Other\, Dance/Electronic\nCat
- egories: edm\nSource: ticketmaster/music\n\nThis event is 21 and over. Any
-  ticket holder unable to present valid identification indicating that they
-  are at least 21 years of age will not be admitted to this event\, and wil
- l not be eligible for a refund.
-LOCATION:400 S 1st St\, San Jose\, CA
-URL:https://www.ticketweb.com/event/satori-vs-cyb3r-goth-industrial-the-ri
- tz-tickets/14384504
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:O'Flynn
-DTSTART:20261128T050000Z
-DTEND:20261128T070000Z
-DTSTAMP:20261128T010230Z
-UID:rZ7HnEZ1A4vdbS
-CATEGORIES:edm
-DESCRIPTION:https://www.ticketweb.com/event/oflynn-the-independent-tickets
- /15043633\nVenue: The Independent\nLocation: 628 Divisadero St\, San Franc
- isco\, CA\nPrice: $34\nGenres: Music\, Dance/Electronic\, House\nCategorie
- s: edm\nSource: ticketmaster/music\n\nPlease note - there is a delivery de
- lay set for 2 weeks prior to show. This event is 21 and over. Any ticket h
- older unable to present valid identification indicating that they are at l
- east 21 years of age will not be admitted to this event\, and will not be 
- eligible for a refund. Support acts subject to change without refund.
-LOCATION:628 Divisadero St\, San Francisco\, CA
-URL:https://www.ticketweb.com/event/oflynn-the-independent-tickets/1504363
- 3
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Broadway Rave
 DTSTART:20261129T043000Z
 DTEND:20261129T063000Z
-DTSTAMP:20261128T010230Z
+DTSTAMP:20261128T145900Z
 UID:rZ7HnEZ1AfGvZ7
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/broadway-rave-the-ritz-tickets
@@ -64,7 +26,7 @@ BEGIN:VEVENT
 SUMMARY:Oden & Fatzo Live
 DTSTART:20261129T050000Z
 DTEND:20261129T070000Z
-DTSTAMP:20261128T010230Z
+DTSTAMP:20261128T145900Z
 UID:rZ7HnEZ1AfGYqf
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/oden-fatzo-live-the-independen
@@ -81,10 +43,40 @@ URL:https://www.ticketweb.com/event/oden-fatzo-live-the-independent-ticket
  s/14330754
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Vessbroz
+DTSTART:20261129T060000Z
+DTEND:20261129T080000Z
+DTSTAMP:20261128T145900Z
+UID:G5vYZ_KLQ1qwG
+CATEGORIES:edm
+DESCRIPTION:https://www.ticketmaster.com/vessbroz-san-francisco-california
+ -11-28-2026/event/1C006537DA29DC8C\nVenue: August Hall\nLocation: 420 Maso
+ n St\, San Francisco\, CA\nGenres: Music\, Pop\, Electro Pop\nHost: LIVE N
+ ATION MUSIC\nCategories: edm\nSource: ticketmaster/music\n\nFor the first 
+ time ever? VESSBROZ is bringing its signature Persian House experience to 
+ the US. LA 11/25\, Seattle 11/27 and SF 11/28 After sold out nights across
+  Amsterdam\, Germany\, Ibiza\, Dubai\, Armenia\, Oslo\, London and their C
+ anada and Australia tour\, we're excited to bring our show to Los Angeles.
+  This isn't just another DJ set. It's our chance to share the music\, cult
+ ure and energy we've been building over the last few years with you for th
+ e very first time. Expect a high-energy experience where Persian melodies 
+ meet modern electronic music. Our signature sound blends Middle Eastern-in
+ spired instruments and vocals with House\, Tech House and global electroni
+ c music to create something truly unique. Whether you've been following us
+  for years or you're discovering us for the first time\, one thing is cert
+ ain: We're going to leave everything on that stage. *For Bottle Service & 
+ Table reservations\, please reach out to Bar@augusthallsf.com Age Restrict
+ ion: 21 and Over *For Bottle Service & Table reservations\, please reach o
+ ut to Bar@augusthallsf.com
+LOCATION:420 Mason St\, San Francisco\, CA
+URL:https://www.ticketmaster.com/vessbroz-san-francisco-california-11-28-2
+ 026/event/1C006537DA29DC8C
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:The Womack Sisters\, DJ Harry Duncan
 DTSTART:20261204T040000Z
 DTEND:20261204T060000Z
-DTSTAMP:20261128T010230Z
+DTSTAMP:20261128T145900Z
 UID:rZ7HnEZ1A4ZgoN
 CATEGORIES:edm,free
 DESCRIPTION:https://www.ticketweb.com/event/the-womack-sisters-dj-harry-bi
@@ -103,7 +95,7 @@ BEGIN:VEVENT
 SUMMARY:JOHN SUMMIT - CTRL ESCAPE ARENA TOUR
 DTSTART:20261205T030000Z
 DTEND:20261205T050000Z
-DTSTAMP:20261128T010230Z
+DTSTAMP:20261128T145900Z
 UID:G5vYZ_5CHDJie
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/john-summit-ctrl-escape-arena-tou
@@ -120,7 +112,7 @@ BEGIN:VEVENT
 SUMMARY:Tara Yummy - Ages 21+
 DTSTART:20261205T060000Z
 DTEND:20261205T080000Z
-DTSTAMP:20261128T010230Z
+DTSTAMP:20261128T145900Z
 UID:Z7r9jZ1AAekAK
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAekAK\nVenue: 1015 
@@ -130,10 +122,39 @@ LOCATION:1015 Folsom Street\, San Francisco\, CA
 URL:https://www.ticketmaster.com/event/Z7r9jZ1AAekAK
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Earlybirds Club
+DTSTART:20261206T020000Z
+DTEND:20261206T040000Z
+DTSTAMP:20261128T145900Z
+UID:G5vYZ_KgWoMQ2
+CATEGORIES:edm
+DESCRIPTION:https://www.ticketmaster.com/earlybirds-club-san-francisco-cal
+ ifornia-12-05-2026/event/1C00653D7D47768F\nVenue: August Hall\nLocation: 4
+ 20 Mason St\, San Francisco\, CA\nGenres: Music\, Dance/Electronic\, Amapi
+ ano\nHost: LIVE NATION MUSIC\nCategories: edm\nSource: ticketmaster/music\
+ n\nLadies leave your man at home! A dance party for women and gender-expan
+ sive folks that have shit to do in the morning! For Disco\, Soul & Funk Ni
+ ght\, our DJ is bringing the glitter\, groove\, horns\, basslines\, and fu
+ ll-body joy of songs built to make people move Expect: DJ LadyRyan spinnin
+ g disco classics\, soul anthems\, funk favorites\, and dance-floor legends
+  A judgment-free dance floor built on joy\, soul\, sparkle\, and connectio
+ n Come solo\, with your crew\, in sequins\, fringe\, gold\, platforms\, or
+  whatever makes you feel joy Doors at 6pm\, done by 10pm 10% of ticket pro
+ ceeds benefit the Susie Lee Legacy Fund\, supporting nonprofits that uplif
+ t women\, gender-expansive people\, and communities that need it most Note
+ : While we don?t police identity at the door\, we ask that everyone who pu
+ rchases a ticket respects this as a safe space for women and gender-expans
+ ive folks By purchasing tickets\, you consent to event photography and vid
+ eo for promotional use. Age Restriction: 21 and Over
+LOCATION:420 Mason St\, San Francisco\, CA
+URL:https://www.ticketmaster.com/earlybirds-club-san-francisco-california-
+ 12-05-2026/event/1C00653D7D47768F
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:JOHN SUMMIT - CTRL ESCAPE ARENA TOUR
 DTSTART:20261206T030000Z
 DTEND:20261206T050000Z
-DTSTAMP:20261128T010230Z
+DTSTAMP:20261128T145900Z
 UID:G5vYZ_5925f5N
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/john-summit-ctrl-escape-arena-tou
@@ -150,7 +171,7 @@ BEGIN:VEVENT
 SUMMARY:it's murph (18+)
 DTSTART:20261206T040000Z
 DTEND:20261206T060000Z
-DTSTAMP:20261128T010230Z
+DTSTAMP:20261128T145900Z
 UID:G5vYZ_88s7zuR
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/its-murph-18-san-francisco-califo
@@ -172,7 +193,7 @@ BEGIN:VEVENT
 SUMMARY:Gracie Abrams: The Look at My Life Tour presented by Capital One
 DTSTART:20261207T040000Z
 DTEND:20261207T060000Z
-DTSTAMP:20261128T010230Z
+DTSTAMP:20261128T145900Z
 UID:G5vYZ_1UDxFhX
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/gracie-abrams-the-look-at-my-oakl
@@ -188,7 +209,7 @@ BEGIN:VEVENT
 SUMMARY:Gracie Abrams: The Look at My Life Tour presented by Capital One
 DTSTART:20261208T040000Z
 DTEND:20261208T060000Z
-DTSTAMP:20261128T010230Z
+DTSTAMP:20261128T145900Z
 UID:G5vYZ_5mq0w7N
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/gracie-abrams-the-look-at-my-oakl
@@ -204,7 +225,7 @@ BEGIN:VEVENT
 SUMMARY:Olivia Rodrigo: The Unraveled Tour
 DTSTART:20261212T030000Z
 DTEND:20261212T050000Z
-DTSTAMP:20261128T010230Z
+DTSTAMP:20261128T145900Z
 UID:G5vYZ_aMbKo0B
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour
@@ -221,7 +242,7 @@ BEGIN:VEVENT
 SUMMARY:Olivia Rodrigo: The Unraveled Tour
 DTSTART:20261213T030000Z
 DTEND:20261213T050000Z
-DTSTAMP:20261128T010230Z
+DTSTAMP:20261128T145900Z
 UID:G5vYZ_aMbfsP1
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour
@@ -238,7 +259,7 @@ BEGIN:VEVENT
 SUMMARY:Virtual Riot & Blanke - Far From Home Tour
 DTSTART:20261213T040000Z
 DTEND:20261213T060000Z
-DTSTAMP:20261128T010230Z
+DTSTAMP:20261128T145900Z
 UID:G5vYZ_uk9C1cy
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/virtual-riot-blanke-far-from-home
@@ -254,7 +275,7 @@ BEGIN:VEVENT
 SUMMARY:Victoria Monét: Frequency Of Love Tour
 DTSTART:20261218T050000Z
 DTEND:20261218T070000Z
-DTSTAMP:20261128T010230Z
+DTSTAMP:20261128T145900Z
 UID:G5vYZ_320sgVQ
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/victoria-monet-frequency-of-love-

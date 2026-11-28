@@ -5,97 +5,10 @@ X-WR-CALDESC:Kyros Free — free events\, San Jose first.
 X-WR-CALNAME:Kyros Free
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-SUMMARY:SJ Made Holiday Craft Fair 2026 w/350+ Makers in Santa Clara (Nov.
-  27-28)
-DTSTART;TZID=America/Los_Angeles:20261127T190000
-DTEND;TZID=America/Los_Angeles:20261127T210000
-DTSTAMP:20261128T010230Z
-UID:funcheap-20261127-sjmadeholidaycraftfair20
-CATEGORIES:community,free
-DESCRIPTION:https://sf.funcheap.com/sj-holiday-craft-fair-2026-w350-makers
- -santa-clara-nov-2728/\nLocation: san jose\nPrice: Free\nCategories: commu
- nity\, free\nSource: funcheap/san-jose\n\nSJMADE Holiday Fair returns to t
- he Santa Clara Convention Center for Black Friday and Small Business Satur
- day with more than 350 makers\, artists\, designers\, illustrators\, artis
- ans\, bakers\, crafters\, and creative small businesses. The free indoor h
- oliday shopping fair includes free parking\, an event-exclusive grocery ba
- g giveaway for the first 1\,000 attendees each day\, and an Event Ski Stam
- p Station at Info Booth A. Original Event Description: _View the 2nd previ
- ew of this year’s SJMADE Holiday Fair 2026\, the Bay Area’s largest ho
- liday craft fair. Happening on Nov. 27 (Black Friday) and Nov. 28 (Small B
- usiness Saturday). Featuring over 350+ of some of the very\, very\, very b
- est makers\, artists\, designers\, illustrators\, artisans\, bakers\, craf
- ters and creative small businesses all in one fun\, festive holiday shoppi
- ng experience! Featured in the Preview: @Sherryloustudio (G19) @prettyugly
- ceramics (O10) @xiaoarts (P07) @yokyhandmade (D15) @the_grace_treasures (I
- 11) @joongdesign (C12) @stitchesbytiff (D12) @repeccas (Q03) @woolbuddy (A
- 16) @owlhaireddesigns (L13) @oddrabbits (C02) @hemleva (H24) @smoleart (G0
- 8) @thehungryslothco (N18) @bobodesignstudio (H11\, H12) @morninglorias (O
- 09) @jean
-LOCATION:san jose
-URL:https://sf.funcheap.com/sj-holiday-craft-fair-2026-w350-makers-santa-c
- lara-nov-2728/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:East Bay’s Free Park Day on Green Friday 2026 (East Bay Regional
-  Parks)
-DTSTART;TZID=America/Los_Angeles:20261127T190000
-DTEND;TZID=America/Los_Angeles:20261127T210000
-DTSTAMP:20261128T010230Z
-UID:funcheap-20261127-eastbaysfreeparkdayongre
-CATEGORIES:community,free
-DESCRIPTION:https://sf.funcheap.com/east-bay-park-districts-free-park-day/
- \nLocation: east bay\nPrice: Free\nCategories: community\, free\nSource: f
- uncheap/east-bay\n\noin us on Friday\, November 27\, 2026 for Green Friday
- \, a Free Park Day across the East Bay Regional Parks. Instead of hitting 
- the Black Friday shopping crowds\, spend the day outdoors with family and 
- friends\, exploring local trails\, joining a naturalist-led hike or pitchi
- ng in on a park improvement project. On Green Friday\, entrance and park u
- se fees are waived throughout the Regional Parks\, including parking\, hor
- seback riding\, boat launching and fishing\, as well as admission to Arden
- wood Historic Farm in Fremont. The fee waiver does not cover state fishing
-  licenses\, watercraft inspections or concessions such as the Tilden Merry
- -Go-Round. The East Bay Regional Park District has celebrated Green Friday
-  for more than 10 years\, encouraging visitors to skip the shopping and sp
- end the day enjoying nature. This year’s activities include guided hikes
-  at Black Diamond Mines\, Reinhardt Redwood and Coyote Hills\, plus volunt
- eer planting projects in Antioch and Fremont. Find hikes and activities in
-  the East Bay Regional Parks on Green Friday. Green Friday at the East Bay
-  Regional Parks Black Diamond Green Friday Hike Friday\, Nov. 27\, 2026\, 
- 9:00 AM Black Diamond Mines\, Antioch Drop-in Program Gre
-LOCATION:east bay
-URL:https://sf.funcheap.com/east-bay-park-districts-free-park-day/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Black Friday Night Live (Crockett)
-DTSTART;TZID=America/Los_Angeles:20261127T230000
-DTEND;TZID=America/Los_Angeles:20261128T210000
-DTSTAMP:20261128T010230Z
-UID:funcheap-20261127-blackfridaynightlivecroc
-CATEGORIES:free
-DESCRIPTION:https://sf.funcheap.com/black-friday-night-live-crockett/\nLoc
- ation: east bay\nPrice: Free\nCategories: free\nSource: funcheap/east-bay\
- n\nSkip the conventional Black Friday madness and head to Crockett for Nig
- ht Trip\, Pomona Street’s last-Friday-of-the-month block party celebrati
- ng independent businesses\, music\, art and community. This month\, Monarc
- h presents a special free live performance by EnSpirits\, featuring the ex
- traordinary musical talents of Crockett’s own\, Dave Tweedie and Victori
- a Theodore. Catch this dynamic duo in an intimate setting from 7–9 PM at
-  Monarch |1308 Pomona Street. Throughout the evening\, shops along Pomona 
- Street will remain open late\, pop-up vendors will line the street\, and S
- ol Haus will host a special “charm bar” event. Discover one-of-a-kind 
- holiday gifts\, experience exceptional live music and spend an evening exp
- loring one of the East Bay’s most eclectic little towns. Friday\, Novemb
- er 27 Night Trip: 6–11 PM EnSpirits at Monarch: 7–9 PM 1308 Pomona Str
- eet\, Crockett\, CA Free show. All are welcome.
-LOCATION:east bay
-URL:https://sf.funcheap.com/black-friday-night-live-crockett/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Fleetwood Macramé
 DTSTART:20261129T040000Z
 DTEND:20261129T060000Z
-DTSTAMP:20261128T010230Z
+DTSTAMP:20261128T145900Z
 UID:rZ7HnEZ1AfJ9rK
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/fleetwood-macram-bimbos-365-cl
@@ -113,7 +26,7 @@ BEGIN:VEVENT
 SUMMARY:(((folkYEAH))) Presents: JESSICA LEA MAYFIELD\, HORSEPOWER
 DTSTART:20261203T030000Z
 DTEND:20261203T050000Z
-DTSTAMP:20261128T010230Z
+DTSTAMP:20261128T145900Z
 UID:rZ7HnEZ1Afa_FV
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/folkyeah-presents-jessica-lea-
@@ -129,7 +42,7 @@ BEGIN:VEVENT
 SUMMARY:The Womack Sisters\, DJ Harry Duncan
 DTSTART:20261204T040000Z
 DTEND:20261204T060000Z
-DTSTAMP:20261128T010230Z
+DTSTAMP:20261128T145900Z
 UID:rZ7HnEZ1A4ZgoN
 CATEGORIES:edm,free
 DESCRIPTION:https://www.ticketweb.com/event/the-womack-sisters-dj-harry-bi
@@ -148,7 +61,7 @@ BEGIN:VEVENT
 SUMMARY:LIFE OF THE PARTY - Oakland's Top First Friday Party!
 DTSTART:20261205T060000Z
 DTEND:20261205T080000Z
-DTSTAMP:20261128T010230Z
+DTSTAMP:20261128T145900Z
 UID:rZ7HnEZ1Af-VjN
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/life-of-the-party-crybaby-tick
@@ -172,7 +85,7 @@ BEGIN:VEVENT
 SUMMARY:East Bay Open Studios 2026 (Dec 5-13)
 DTSTART;TZID=America/Los_Angeles:20261205T190000
 DTEND;TZID=America/Los_Angeles:20261205T210000
-DTSTAMP:20261128T010230Z
+DTSTAMP:20261128T145900Z
 UID:funcheap-20261205-eastbayopenstudios2026de
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/east-bay-open-studios-2026-dec-513/\nV
@@ -201,7 +114,7 @@ BEGIN:VEVENT
 SUMMARY:Free 2026 East Bay Open Studios: 200+ Artists (Dec 5-6 + 12-13)
 DTSTART;TZID=America/Los_Angeles:20261205T190000
 DTEND;TZID=America/Los_Angeles:20261205T210000
-DTSTAMP:20261128T010230Z
+DTSTAMP:20261128T145900Z
 UID:funcheap-20261205-free2026eastbayopenstudi
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/free-2026-east-bay-open-studios-200-ar
@@ -229,11 +142,36 @@ URL:https://sf.funcheap.com/free-2026-east-bay-open-studios-200-artists-de
  c-56-1213-2/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:San Francisco Clothing Swap in 18\,000 sqft Industrial Space (SoMa
+ )
+DTSTART;TZID=America/Los_Angeles:20261205T190000
+DTEND;TZID=America/Los_Angeles:20261205T210000
+DTSTAMP:20261128T145900Z
+UID:funcheap-20261205-sanfranciscoclothingswap
+CATEGORIES:community,free
+DESCRIPTION:https://sf.funcheap.com/san-francisco-clothing-swap-18000-sqft
+ -industrial-space-soma/\nLocation: san francisco\nPrice: Free\nCategories:
+  community\, free\nSource: funcheap/san-francisco\n\nJoin us on December 5
+  in SoMa for a free\, community-driven San Francisco Clothing Swap focused
+  on circular fashion\, sustainability\, and meeting new people! Bring clot
+ hes you’re ready to pass along and discover new-to-you pieces from other
+  attendees\, all while helping extend the life of clothing and keep great 
+ items in circulation. The event will take place in an 18\,000-square-foot 
+ industrial space and will also feature a handful of sustainability- and fa
+ shion-focused brand activations\, giveaways \, and other experiences throu
+ ghout the day. Whether you’re an avid thrifter or just looking to refres
+ h your closet in a more sustainable way\, the goal is simple: trade clothe
+ s\, meet people\, and give your wardrobe a second life.
+LOCATION:san francisco
+URL:https://sf.funcheap.com/san-francisco-clothing-swap-18000-sqft-industr
+ ial-space-soma/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Kwentuhan Sunday: Free Filipino-Alaskan Film + Meet Filipino Creat
  ors\, Builders & Founders
 DTSTART;TZID=America/Los_Angeles:20261206T150000
 DTEND;TZID=America/Los_Angeles:20261207T123000
-DTSTAMP:20261128T010230Z
+DTSTAMP:20261128T145900Z
 UID:funcheap-20261206-kwentuhansundayfreefilip
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/kwentuhan-sunday-free-filipinoalaskan-
@@ -257,7 +195,7 @@ BEGIN:VEVENT
 SUMMARY:THE FLAMIN' GROOVIES
 DTSTART:20261212T040000Z
 DTEND:20261212T060000Z
-DTSTAMP:20261128T010230Z
+DTSTAMP:20261128T145900Z
 UID:rZ7HnEZ1AfayOf
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/the-flamin-groovies-the-crepe-
@@ -272,7 +210,7 @@ BEGIN:VEVENT
 SUMMARY:Merry Shipmas: Free Christmas AI Hackathon (San Francisco)
 DTSTART;TZID=America/Los_Angeles:20261212T100000
 DTEND;TZID=America/Los_Angeles:20261212T180000
-DTSTAMP:20261128T010230Z
+DTSTAMP:20261128T145900Z
 UID:funcheap-20261212-merryshipmasfreechristma
 CATEGORIES:ai,free
 DESCRIPTION:https://sf.funcheap.com/merry-shipmas-free-christmas-ai-hackat
@@ -298,7 +236,7 @@ SUMMARY:“Colors of India” Free Holiday Pop-Up Indian Food Fest + Dance
   Party (San José)
 DTSTART;TZID=America/Los_Angeles:20261212T170000
 DTEND;TZID=America/Los_Angeles:20261212T190000
-DTSTAMP:20261128T010230Z
+DTSTAMP:20261128T145900Z
 UID:funcheap-20261212-colorsofindiafreeholiday
 CATEGORIES:concert,free
 DESCRIPTION:https://sf.funcheap.com/colors-india-free-holiday-popup-indian
@@ -331,7 +269,7 @@ SUMMARY:Patchwork Show Makers Market & Community Festival (Jack London Squ
  are)
 DTSTART;TZID=America/Los_Angeles:20261212T230000
 DTEND;TZID=America/Los_Angeles:20261213T170000
-DTSTAMP:20261128T010230Z
+DTSTAMP:20261128T145900Z
 UID:funcheap-20261212-patchworkshowmakersmarke
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/patchwork-show-makers-market-community
