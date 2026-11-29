@@ -5,40 +5,29 @@ X-WR-CALDESC:Kyros EDM — edm events\, San Jose first.
 X-WR-CALNAME:Kyros EDM
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-SUMMARY:Vessbroz
-DTSTART:20261129T060000Z
-DTEND:20261129T080000Z
-DTSTAMP:20261129T052629Z
-UID:G5vYZ_KLQ1qwG
+SUMMARY:The Womack Sisters\, DJ Harry Duncan
+DTSTART:20261203T040000Z
+DTEND:20261203T060000Z
+DTSTAMP:20261129T145841Z
+UID:rZ7HnEZ1Af1AA7
 CATEGORIES:edm
-DESCRIPTION:https://www.ticketmaster.com/vessbroz-san-francisco-california
- -11-28-2026/event/1C006537DA29DC8C\nVenue: August Hall\nLocation: 420 Maso
- n St\, San Francisco\, CA\nGenres: Music\, Pop\, Electro Pop\nHost: LIVE N
- ATION MUSIC\nCategories: edm\nSource: ticketmaster/music\n\nFor the first 
- time ever? VESSBROZ is bringing its signature Persian House experience to 
- the US. LA 11/25\, Seattle 11/27 and SF 11/28 After sold out nights across
-  Amsterdam\, Germany\, Ibiza\, Dubai\, Armenia\, Oslo\, London and their C
- anada and Australia tour\, we're excited to bring our show to Los Angeles.
-  This isn't just another DJ set. It's our chance to share the music\, cult
- ure and energy we've been building over the last few years with you for th
- e very first time. Expect a high-energy experience where Persian melodies 
- meet modern electronic music. Our signature sound blends Middle Eastern-in
- spired instruments and vocals with House\, Tech House and global electroni
- c music to create something truly unique. Whether you've been following us
-  for years or you're discovering us for the first time\, one thing is cert
- ain: We're going to leave everything on that stage. *For Bottle Service & 
- Table reservations\, please reach out to Bar@augusthallsf.com Age Restrict
- ion: 21 and Over *For Bottle Service & Table reservations\, please reach o
- ut to Bar@augusthallsf.com
-LOCATION:420 Mason St\, San Francisco\, CA
-URL:https://www.ticketmaster.com/vessbroz-san-francisco-california-11-28-2
- 026/event/1C006537DA29DC8C
+DESCRIPTION:https://www.ticketweb.com/event/the-womack-sisters-dj-harry-bi
+ mbos-365-club-tickets/14285144\nVenue: Bimbo's 365 Club\nLocation: 1025 Co
+ lumbus Avenue\, San Francisco\, CA\nPrice: $36\nGenres: Music\, R&B\, Soul
+ \, Alternative\nCategories: edm\nSource: ticketmaster/music\n\nALL AGES. P
+ lease note - there is a delivery delay set for 2 weeks prior to show. Anot
+ her Planet Entertainment is committed to producing safe events. Please rev
+ iew our most up-to-date COVID-19 policy requirements for entry at https://
+ apeconcerts.com/health-safety * Policy is subject to change
+LOCATION:1025 Columbus Avenue\, San Francisco\, CA
+URL:https://www.ticketweb.com/event/the-womack-sisters-dj-harry-bimbos-365
+ -club-tickets/14285144
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Womack Sisters\, DJ Harry Duncan
 DTSTART:20261204T040000Z
 DTEND:20261204T060000Z
-DTSTAMP:20261129T052629Z
+DTSTAMP:20261129T145841Z
 UID:rZ7HnEZ1A4ZgoN
 CATEGORIES:edm,free
 DESCRIPTION:https://www.ticketweb.com/event/the-womack-sisters-dj-harry-bi
@@ -57,7 +46,7 @@ BEGIN:VEVENT
 SUMMARY:JOHN SUMMIT - CTRL ESCAPE ARENA TOUR
 DTSTART:20261205T030000Z
 DTEND:20261205T050000Z
-DTSTAMP:20261129T052629Z
+DTSTAMP:20261129T145841Z
 UID:G5vYZ_5CHDJie
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/john-summit-ctrl-escape-arena-tou
@@ -74,7 +63,7 @@ BEGIN:VEVENT
 SUMMARY:Tara Yummy - Ages 21+
 DTSTART:20261205T060000Z
 DTEND:20261205T080000Z
-DTSTAMP:20261129T052629Z
+DTSTAMP:20261129T145841Z
 UID:Z7r9jZ1AAekAK
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAekAK\nVenue: 1015 
@@ -87,7 +76,7 @@ BEGIN:VEVENT
 SUMMARY:Earlybirds Club
 DTSTART:20261206T020000Z
 DTEND:20261206T040000Z
-DTSTAMP:20261129T052629Z
+DTSTAMP:20261129T145841Z
 UID:G5vYZ_KgWoMQ2
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/earlybirds-club-san-francisco-cal
@@ -116,7 +105,7 @@ BEGIN:VEVENT
 SUMMARY:JOHN SUMMIT - CTRL ESCAPE ARENA TOUR
 DTSTART:20261206T030000Z
 DTEND:20261206T050000Z
-DTSTAMP:20261129T052629Z
+DTSTAMP:20261129T145841Z
 UID:G5vYZ_5925f5N
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/john-summit-ctrl-escape-arena-tou
@@ -133,7 +122,7 @@ BEGIN:VEVENT
 SUMMARY:it's murph (18+)
 DTSTART:20261206T040000Z
 DTEND:20261206T060000Z
-DTSTAMP:20261129T052629Z
+DTSTAMP:20261129T145841Z
 UID:G5vYZ_88s7zuR
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/its-murph-18-san-francisco-califo
@@ -155,7 +144,7 @@ BEGIN:VEVENT
 SUMMARY:Gracie Abrams: The Look at My Life Tour presented by Capital One
 DTSTART:20261207T040000Z
 DTEND:20261207T060000Z
-DTSTAMP:20261129T052629Z
+DTSTAMP:20261129T145841Z
 UID:G5vYZ_1UDxFhX
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/gracie-abrams-the-look-at-my-oakl
@@ -171,7 +160,7 @@ BEGIN:VEVENT
 SUMMARY:Gracie Abrams: The Look at My Life Tour presented by Capital One
 DTSTART:20261208T040000Z
 DTEND:20261208T060000Z
-DTSTAMP:20261129T052629Z
+DTSTAMP:20261129T145841Z
 UID:G5vYZ_5mq0w7N
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/gracie-abrams-the-look-at-my-oakl
@@ -187,7 +176,7 @@ BEGIN:VEVENT
 SUMMARY:Strawberry Guy
 DTSTART:20261211T040000Z
 DTEND:20261211T060000Z
-DTSTAMP:20261129T052629Z
+DTSTAMP:20261129T145841Z
 UID:G5vYZ_53UKNHh
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/strawberry-guy-san-francisco-cali
@@ -204,7 +193,7 @@ BEGIN:VEVENT
 SUMMARY:Olivia Rodrigo: The Unraveled Tour
 DTSTART:20261212T030000Z
 DTEND:20261212T050000Z
-DTSTAMP:20261129T052629Z
+DTSTAMP:20261129T145841Z
 UID:G5vYZ_aMbKo0B
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour
@@ -221,7 +210,7 @@ BEGIN:VEVENT
 SUMMARY:Olivia Rodrigo: The Unraveled Tour
 DTSTART:20261213T030000Z
 DTEND:20261213T050000Z
-DTSTAMP:20261129T052629Z
+DTSTAMP:20261129T145841Z
 UID:G5vYZ_aMbfsP1
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour
@@ -238,7 +227,7 @@ BEGIN:VEVENT
 SUMMARY:Virtual Riot & Blanke - Far From Home Tour
 DTSTART:20261213T040000Z
 DTEND:20261213T060000Z
-DTSTAMP:20261129T052629Z
+DTSTAMP:20261129T145841Z
 UID:G5vYZ_uk9C1cy
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/virtual-riot-blanke-far-from-home
@@ -254,7 +243,7 @@ BEGIN:VEVENT
 SUMMARY:The Polish Ambassador
 DTSTART:20261218T040000Z
 DTEND:20261218T060000Z
-DTSTAMP:20261129T052629Z
+DTSTAMP:20261129T145841Z
 UID:rZ7HnEZ1AfuIO7
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/the-polish-ambassador-the-inde
@@ -274,7 +263,7 @@ BEGIN:VEVENT
 SUMMARY:Victoria Monét: Frequency Of Love Tour
 DTSTART:20261218T050000Z
 DTEND:20261218T070000Z
-DTSTAMP:20261129T052629Z
+DTSTAMP:20261129T145841Z
 UID:G5vYZ_320sgVQ
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/victoria-monet-frequency-of-love-
