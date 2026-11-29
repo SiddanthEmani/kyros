@@ -5,48 +5,10 @@ X-WR-CALDESC:Kyros EDM — edm events\, San Jose first.
 X-WR-CALNAME:Kyros EDM
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-SUMMARY:Broadway Rave
-DTSTART:20261129T043000Z
-DTEND:20261129T063000Z
-DTSTAMP:20261128T231826Z
-UID:rZ7HnEZ1AfGvZ7
-CATEGORIES:edm
-DESCRIPTION:https://www.ticketweb.com/event/broadway-rave-the-ritz-tickets
- /14301004\nVenue: The Ritz\nLocation: 400 S 1st St\, San Jose\, CA\nPrice:
-  $21-$521\nGenres: Music\, Dance/Electronic\, Dance Pop\nCategories: edm\n
- Source: ticketmaster/music\n\nThis event is 18 and over. Any ticket holder
-  unable to present valid identification indicating that they are at least 
- 18 years of age will not be admitted to this event\, and will not be eligi
- ble for a refund.
-LOCATION:400 S 1st St\, San Jose\, CA
-URL:https://www.ticketweb.com/event/broadway-rave-the-ritz-tickets/1430100
- 4
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Oden & Fatzo Live
-DTSTART:20261129T050000Z
-DTEND:20261129T070000Z
-DTSTAMP:20261128T231826Z
-UID:rZ7HnEZ1AfGYqf
-CATEGORIES:edm
-DESCRIPTION:https://www.ticketweb.com/event/oden-fatzo-live-the-independen
- t-tickets/14330754\nVenue: The Independent\nLocation: 628 Divisadero St\, 
- San Francisco\, CA\nPrice: $38\nGenres: Music\, Dance/Electronic\, House\,
-  Alternative\nCategories: edm\nSource: ticketmaster/music\n\nPlease note -
-  there is a delivery delay set for 2 weeks prior to show. This event is 21
-  and over. Any ticket holder unable to present valid identification indica
- ting that they are at least 21 years of age will not be admitted to this e
- vent\, and will not be eligible for a refund. Support acts subject to chan
- ge without refund.
-LOCATION:628 Divisadero St\, San Francisco\, CA
-URL:https://www.ticketweb.com/event/oden-fatzo-live-the-independent-ticket
- s/14330754
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Vessbroz
 DTSTART:20261129T060000Z
 DTEND:20261129T080000Z
-DTSTAMP:20261128T231826Z
+DTSTAMP:20261129T052629Z
 UID:G5vYZ_KLQ1qwG
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/vessbroz-san-francisco-california
@@ -76,7 +38,7 @@ BEGIN:VEVENT
 SUMMARY:The Womack Sisters\, DJ Harry Duncan
 DTSTART:20261204T040000Z
 DTEND:20261204T060000Z
-DTSTAMP:20261128T231826Z
+DTSTAMP:20261129T052629Z
 UID:rZ7HnEZ1A4ZgoN
 CATEGORIES:edm,free
 DESCRIPTION:https://www.ticketweb.com/event/the-womack-sisters-dj-harry-bi
@@ -95,7 +57,7 @@ BEGIN:VEVENT
 SUMMARY:JOHN SUMMIT - CTRL ESCAPE ARENA TOUR
 DTSTART:20261205T030000Z
 DTEND:20261205T050000Z
-DTSTAMP:20261128T231826Z
+DTSTAMP:20261129T052629Z
 UID:G5vYZ_5CHDJie
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/john-summit-ctrl-escape-arena-tou
@@ -112,7 +74,7 @@ BEGIN:VEVENT
 SUMMARY:Tara Yummy - Ages 21+
 DTSTART:20261205T060000Z
 DTEND:20261205T080000Z
-DTSTAMP:20261128T231826Z
+DTSTAMP:20261129T052629Z
 UID:Z7r9jZ1AAekAK
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAekAK\nVenue: 1015 
@@ -125,7 +87,7 @@ BEGIN:VEVENT
 SUMMARY:Earlybirds Club
 DTSTART:20261206T020000Z
 DTEND:20261206T040000Z
-DTSTAMP:20261128T231826Z
+DTSTAMP:20261129T052629Z
 UID:G5vYZ_KgWoMQ2
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/earlybirds-club-san-francisco-cal
@@ -154,7 +116,7 @@ BEGIN:VEVENT
 SUMMARY:JOHN SUMMIT - CTRL ESCAPE ARENA TOUR
 DTSTART:20261206T030000Z
 DTEND:20261206T050000Z
-DTSTAMP:20261128T231826Z
+DTSTAMP:20261129T052629Z
 UID:G5vYZ_5925f5N
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/john-summit-ctrl-escape-arena-tou
@@ -171,7 +133,7 @@ BEGIN:VEVENT
 SUMMARY:it's murph (18+)
 DTSTART:20261206T040000Z
 DTEND:20261206T060000Z
-DTSTAMP:20261128T231826Z
+DTSTAMP:20261129T052629Z
 UID:G5vYZ_88s7zuR
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/its-murph-18-san-francisco-califo
@@ -193,7 +155,7 @@ BEGIN:VEVENT
 SUMMARY:Gracie Abrams: The Look at My Life Tour presented by Capital One
 DTSTART:20261207T040000Z
 DTEND:20261207T060000Z
-DTSTAMP:20261128T231826Z
+DTSTAMP:20261129T052629Z
 UID:G5vYZ_1UDxFhX
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/gracie-abrams-the-look-at-my-oakl
@@ -209,7 +171,7 @@ BEGIN:VEVENT
 SUMMARY:Gracie Abrams: The Look at My Life Tour presented by Capital One
 DTSTART:20261208T040000Z
 DTEND:20261208T060000Z
-DTSTAMP:20261128T231826Z
+DTSTAMP:20261129T052629Z
 UID:G5vYZ_5mq0w7N
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/gracie-abrams-the-look-at-my-oakl
@@ -222,10 +184,27 @@ URL:https://www.ticketmaster.com/gracie-abrams-the-look-at-my-oakland-cali
  fornia-12-07-2026/event/1C0064BB9D932123
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Strawberry Guy
+DTSTART:20261211T040000Z
+DTEND:20261211T060000Z
+DTSTAMP:20261129T052629Z
+UID:G5vYZ_53UKNHh
+CATEGORIES:edm
+DESCRIPTION:https://www.ticketmaster.com/strawberry-guy-san-francisco-cali
+ fornia-12-10-2026/event/1C0064B4B64E3F1B\nVenue: The Fillmore\nLocation: 1
+ 805 Geary Boulevard\, San Francisco\, CA\nGenres: Music\, Pop\, Electro Po
+ p\nHost: LIVE NATION MUSIC\nCategories: edm\nSource: ticketmaster/music\n\
+ nOPEN DANCE FLOOR / STANDING ROOM ONLY Doors 7:00pm / Show 8:00pm OPEN DAN
+ CE FLOOR / STANDING ROOM ONLY Doors 7:00pm / Show 8:00pm
+LOCATION:1805 Geary Boulevard\, San Francisco\, CA
+URL:https://www.ticketmaster.com/strawberry-guy-san-francisco-california-1
+ 2-10-2026/event/1C0064B4B64E3F1B
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Olivia Rodrigo: The Unraveled Tour
 DTSTART:20261212T030000Z
 DTEND:20261212T050000Z
-DTSTAMP:20261128T231826Z
+DTSTAMP:20261129T052629Z
 UID:G5vYZ_aMbKo0B
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour
@@ -242,7 +221,7 @@ BEGIN:VEVENT
 SUMMARY:Olivia Rodrigo: The Unraveled Tour
 DTSTART:20261213T030000Z
 DTEND:20261213T050000Z
-DTSTAMP:20261128T231826Z
+DTSTAMP:20261129T052629Z
 UID:G5vYZ_aMbfsP1
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour
@@ -259,7 +238,7 @@ BEGIN:VEVENT
 SUMMARY:Virtual Riot & Blanke - Far From Home Tour
 DTSTART:20261213T040000Z
 DTEND:20261213T060000Z
-DTSTAMP:20261128T231826Z
+DTSTAMP:20261129T052629Z
 UID:G5vYZ_uk9C1cy
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/virtual-riot-blanke-far-from-home
@@ -272,10 +251,30 @@ URL:https://www.ticketmaster.com/virtual-riot-blanke-far-from-home-san-jos
  e-california-12-12-2026/event/1C0064D19738AB79
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:The Polish Ambassador
+DTSTART:20261218T040000Z
+DTEND:20261218T060000Z
+DTSTAMP:20261129T052629Z
+UID:rZ7HnEZ1AfuIO7
+CATEGORIES:edm
+DESCRIPTION:https://www.ticketweb.com/event/the-polish-ambassador-the-inde
+ pendent-tickets/14368804\nVenue: The Independent\nLocation: 628 Divisadero
+  St\, San Francisco\, CA\nPrice: $45\nGenres: Music\, Dance/Electronic\, A
+ lternative\nCategories: edm\nSource: ticketmaster/music\n\nPlease note - t
+ here is a delivery delay set for 2 weeks prior to show. This event is 21 a
+ nd over. Any ticket holder unable to present valid identification indicati
+ ng that they are at least 21 years of age will not be admitted to this eve
+ nt\, and will not be eligible for a refund. Support acts subject to change
+  without refund.
+LOCATION:628 Divisadero St\, San Francisco\, CA
+URL:https://www.ticketweb.com/event/the-polish-ambassador-the-independent-
+ tickets/14368804
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Victoria Monét: Frequency Of Love Tour
 DTSTART:20261218T050000Z
 DTEND:20261218T070000Z
-DTSTAMP:20261128T231826Z
+DTSTAMP:20261129T052629Z
 UID:G5vYZ_320sgVQ
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/victoria-monet-frequency-of-love-
