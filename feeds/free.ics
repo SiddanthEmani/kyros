@@ -8,7 +8,7 @@ BEGIN:VEVENT
 SUMMARY:(((folkYEAH))) Presents: JESSICA LEA MAYFIELD\, HORSEPOWER
 DTSTART:20261203T030000Z
 DTEND:20261203T050000Z
-DTSTAMP:20261130T055750Z
+DTSTAMP:20261130T184450Z
 UID:rZ7HnEZ1Afa_FV
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/folkyeah-presents-jessica-lea-
@@ -24,7 +24,7 @@ BEGIN:VEVENT
 SUMMARY:The Womack Sisters\, DJ Harry Duncan
 DTSTART:20261204T040000Z
 DTEND:20261204T060000Z
-DTSTAMP:20261130T055750Z
+DTSTAMP:20261130T184450Z
 UID:rZ7HnEZ1A4ZgoN
 CATEGORIES:edm,free
 DESCRIPTION:https://www.ticketweb.com/event/the-womack-sisters-dj-harry-bi
@@ -40,10 +40,30 @@ URL:https://www.ticketweb.com/event/the-womack-sisters-dj-harry-bimbos-365
  -club-tickets/15035463
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Free Holiday Market w/ 40+ SF Makers (Gap Inc. Headquarters)
+DTSTART;TZID=America/Los_Angeles:20261204T170000
+DTEND;TZID=America/Los_Angeles:20261204T200000
+DTSTAMP:20261130T184450Z
+UID:funcheap-20261204-freeholidaymarketw40sfma
+CATEGORIES:community,free
+DESCRIPTION:https://sf.funcheap.com/free-holiday-market-40-sf-makers-gap-h
+ eadquarters/\nLocation: san francisco\nPrice: Free\nCategories: community\
+ , free\nSource: funcheap/san-francisco\n\nShop with purpose\, discover uni
+ que handcrafted goods\, and support San Francisco’s vibrant creative com
+ munity this holiday season. Nest and Gap Inc. are teaming up to host their
+  third annual Holiday Market\, an opportunity to shop and craft with 40+ l
+ ocal makers\, artists\, and creative entrepreneurs. Join us in celebrating
+  the creative spirit of San Francisco! We’ll See You There December 4 | 
+ 5 PM – 8 PM December 5 | 10 AM – 5 PM
+LOCATION:san francisco
+URL:https://sf.funcheap.com/free-holiday-market-40-sf-makers-gap-headquart
+ ers/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:LIFE OF THE PARTY - Oakland's Top First Friday Party!
 DTSTART:20261205T060000Z
 DTEND:20261205T080000Z
-DTSTAMP:20261130T055750Z
+DTSTAMP:20261130T184450Z
 UID:rZ7HnEZ1Af-VjN
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/life-of-the-party-crybaby-tick
@@ -64,10 +84,28 @@ URL:https://www.ticketweb.com/event/life-of-the-party-crybaby-tickets/1487
  4723
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:East Bay Open Studios at Frank Bette Center for the Arts
+DTSTART;TZID=America/Los_Angeles:20261205T110000
+DTEND;TZID=America/Los_Angeles:20261205T170000
+DTSTAMP:20261130T184450Z
+UID:funcheap-20261205-eastbayopenstudiosatfran
+CATEGORIES:community,free
+DESCRIPTION:https://sf.funcheap.com/east-bay-open-studios-frank-bette-cent
+ er-arts/\nLocation: east bay\nPrice: Free\nCategories: community\, free\nS
+ ource: funcheap/east-bay\n\nMeet local artists and explore work by Rebecca
+  Silvers\, Marissa Caputo\, Alla Anew and Wenda Pyman at Frank Bette Cente
+ r for the Arts. Visit during East Bay Open Studios on December 5–6 and D
+ ecember 12–13\, 2026\, 11 a.m.–5 p.m. A reception will be held Saturda
+ y\, December 12\, 3–5 p.m. Free and open to all. 1601 Paru Street\, Alam
+ eda\, CA 94501 Graphic courtesy of Frank Bette Center for the Arts.
+LOCATION:east bay
+URL:https://sf.funcheap.com/east-bay-open-studios-frank-bette-center-arts/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:East Bay Open Studios 2026 (Dec 5-13)
 DTSTART;TZID=America/Los_Angeles:20261205T190000
 DTEND;TZID=America/Los_Angeles:20261205T210000
-DTSTAMP:20261130T055750Z
+DTSTAMP:20261130T184450Z
 UID:funcheap-20261205-eastbayopenstudios2026de
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/east-bay-open-studios-2026-dec-513/\nV
@@ -96,7 +134,7 @@ BEGIN:VEVENT
 SUMMARY:Free 2026 East Bay Open Studios: 200+ Artists (Dec 5-6 + 12-13)
 DTSTART;TZID=America/Los_Angeles:20261205T190000
 DTEND;TZID=America/Los_Angeles:20261205T210000
-DTSTAMP:20261130T055750Z
+DTSTAMP:20261130T184450Z
 UID:funcheap-20261205-free2026eastbayopenstudi
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/free-2026-east-bay-open-studios-200-ar
@@ -128,7 +166,7 @@ SUMMARY:San Francisco Clothing Swap in 18\,000 sqft Industrial Space (SoMa
  )
 DTSTART;TZID=America/Los_Angeles:20261205T190000
 DTEND;TZID=America/Los_Angeles:20261205T210000
-DTSTAMP:20261130T055750Z
+DTSTAMP:20261130T184450Z
 UID:funcheap-20261205-sanfranciscoclothingswap
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/san-francisco-clothing-swap-18000-sqft
@@ -153,7 +191,7 @@ SUMMARY:Kwentuhan Sunday: Free Filipino-Alaskan Film + Meet Filipino Creat
  ors\, Builders & Founders
 DTSTART;TZID=America/Los_Angeles:20261206T150000
 DTEND;TZID=America/Los_Angeles:20261207T123000
-DTSTAMP:20261130T055750Z
+DTSTAMP:20261130T184450Z
 UID:funcheap-20261206-kwentuhansundayfreefilip
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/kwentuhan-sunday-free-filipinoalaskan-
@@ -177,7 +215,7 @@ BEGIN:VEVENT
 SUMMARY:THE FLAMIN' GROOVIES
 DTSTART:20261212T040000Z
 DTEND:20261212T060000Z
-DTSTAMP:20261130T055750Z
+DTSTAMP:20261130T184450Z
 UID:rZ7HnEZ1AfayOf
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/the-flamin-groovies-the-crepe-
@@ -192,7 +230,7 @@ BEGIN:VEVENT
 SUMMARY:Merry Shipmas: Free Christmas AI Hackathon (San Francisco)
 DTSTART;TZID=America/Los_Angeles:20261212T100000
 DTEND;TZID=America/Los_Angeles:20261212T180000
-DTSTAMP:20261130T055750Z
+DTSTAMP:20261130T184450Z
 UID:funcheap-20261212-merryshipmasfreechristma
 CATEGORIES:ai,free
 DESCRIPTION:https://sf.funcheap.com/merry-shipmas-free-christmas-ai-hackat
@@ -218,7 +256,7 @@ SUMMARY:“Colors of India” Free Holiday Pop-Up Indian Food Fest + Dance
   Party (San José)
 DTSTART;TZID=America/Los_Angeles:20261212T170000
 DTEND;TZID=America/Los_Angeles:20261212T190000
-DTSTAMP:20261130T055750Z
+DTSTAMP:20261130T184450Z
 UID:funcheap-20261212-colorsofindiafreeholiday
 CATEGORIES:concert,free
 DESCRIPTION:https://sf.funcheap.com/colors-india-free-holiday-popup-indian
@@ -247,29 +285,11 @@ URL:https://sf.funcheap.com/colors-india-free-holiday-popup-indian-food-fe
  st-dance-party-san-jos/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Daine/ Eilish Constance
-DTSTART:20261213T040000Z
-DTEND:20261213T060000Z
-DTSTAMP:20261130T055750Z
-UID:rZ7HnEZ1A4ZYPS
-CATEGORIES:concert,free
-DESCRIPTION:https://www.ticketweb.com/event/daine-eilish-constance-neck-of
- -the-woods-tickets/15030973\nVenue: Neck of the Woods\nLocation: 406 Cleme
- nt St\, San Francisco\, CA\nPrice: Free\nGenres: Music\, Pop\nCategories: 
- concert\, free\nSource: ticketmaster/music\n\nThrowin' Bo's Presents: Dain
- e Eilish Constance Saturday Decemeber 12th 2026 Neck of the Woods 406 Clem
- ent St San Francisco\, CA 94118 $20 in adv $25 at the door Doors at 7pm AL
- L AGES
-LOCATION:406 Clement St\, San Francisco\, CA
-URL:https://www.ticketweb.com/event/daine-eilish-constance-neck-of-the-woo
- ds-tickets/15030973
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Patchwork Show Makers Market & Community Festival (Jack London Squ
  are)
 DTSTART;TZID=America/Los_Angeles:20261212T230000
 DTEND;TZID=America/Los_Angeles:20261213T170000
-DTSTAMP:20261130T055750Z
+DTSTAMP:20261130T184450Z
 UID:funcheap-20261212-patchworkshowmakersmarke
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/patchwork-show-makers-market-community
