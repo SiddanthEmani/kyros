@@ -8,7 +8,7 @@ BEGIN:VEVENT
 SUMMARY:(((folkYEAH))) Presents: JESSICA LEA MAYFIELD\, HORSEPOWER
 DTSTART:20261203T030000Z
 DTEND:20261203T050000Z
-DTSTAMP:20261130T184450Z
+DTSTAMP:20261201T140348Z
 UID:rZ7HnEZ1Afa_FV
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/folkyeah-presents-jessica-lea-
@@ -21,29 +21,10 @@ URL:https://www.ticketweb.com/event/folkyeah-presents-jessica-lea-mayfield
  -the-crepe-place-tickets/14259234
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:The Womack Sisters\, DJ Harry Duncan
-DTSTART:20261204T040000Z
-DTEND:20261204T060000Z
-DTSTAMP:20261130T184450Z
-UID:rZ7HnEZ1A4ZgoN
-CATEGORIES:edm,free
-DESCRIPTION:https://www.ticketweb.com/event/the-womack-sisters-dj-harry-bi
- mbos-365-club-tickets/15035463\nVenue: Bimbo's 365 Club\nLocation: 1025 Co
- lumbus Avenue\, San Francisco\, CA\nPrice: Free\nGenres: Music\, R&B\, Sou
- l\, Alternative\nCategories: edm\, free\nSource: ticketmaster/music\n\nALL
-  AGES. Please note - there is a delivery delay set for 2 weeks prior to sh
- ow. Another Planet Entertainment is committed to producing safe events. Pl
- ease review our most up-to-date COVID-19 policy requirements for entry at 
- https://apeconcerts.com/health-safety * Policy is subject to change
-LOCATION:1025 Columbus Avenue\, San Francisco\, CA
-URL:https://www.ticketweb.com/event/the-womack-sisters-dj-harry-bimbos-365
- -club-tickets/15035463
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Free Holiday Market w/ 40+ SF Makers (Gap Inc. Headquarters)
 DTSTART;TZID=America/Los_Angeles:20261204T170000
 DTEND;TZID=America/Los_Angeles:20261204T200000
-DTSTAMP:20261130T184450Z
+DTSTAMP:20261201T140348Z
 UID:funcheap-20261204-freeholidaymarketw40sfma
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/free-holiday-market-40-sf-makers-gap-h
@@ -63,7 +44,7 @@ BEGIN:VEVENT
 SUMMARY:LIFE OF THE PARTY - Oakland's Top First Friday Party!
 DTSTART:20261205T060000Z
 DTEND:20261205T080000Z
-DTSTAMP:20261130T184450Z
+DTSTAMP:20261201T140348Z
 UID:rZ7HnEZ1Af-VjN
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/life-of-the-party-crybaby-tick
@@ -87,7 +68,7 @@ BEGIN:VEVENT
 SUMMARY:East Bay Open Studios at Frank Bette Center for the Arts
 DTSTART;TZID=America/Los_Angeles:20261205T110000
 DTEND;TZID=America/Los_Angeles:20261205T170000
-DTSTAMP:20261130T184450Z
+DTSTAMP:20261201T140348Z
 UID:funcheap-20261205-eastbayopenstudiosatfran
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/east-bay-open-studios-frank-bette-cent
@@ -105,7 +86,7 @@ BEGIN:VEVENT
 SUMMARY:East Bay Open Studios 2026 (Dec 5-13)
 DTSTART;TZID=America/Los_Angeles:20261205T190000
 DTEND;TZID=America/Los_Angeles:20261205T210000
-DTSTAMP:20261130T184450Z
+DTSTAMP:20261201T140348Z
 UID:funcheap-20261205-eastbayopenstudios2026de
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/east-bay-open-studios-2026-dec-513/\nV
@@ -134,7 +115,7 @@ BEGIN:VEVENT
 SUMMARY:Free 2026 East Bay Open Studios: 200+ Artists (Dec 5-6 + 12-13)
 DTSTART;TZID=America/Los_Angeles:20261205T190000
 DTEND;TZID=America/Los_Angeles:20261205T210000
-DTSTAMP:20261130T184450Z
+DTSTAMP:20261201T140348Z
 UID:funcheap-20261205-free2026eastbayopenstudi
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/free-2026-east-bay-open-studios-200-ar
@@ -166,7 +147,7 @@ SUMMARY:San Francisco Clothing Swap in 18\,000 sqft Industrial Space (SoMa
  )
 DTSTART;TZID=America/Los_Angeles:20261205T190000
 DTEND;TZID=America/Los_Angeles:20261205T210000
-DTSTAMP:20261130T184450Z
+DTSTAMP:20261201T140348Z
 UID:funcheap-20261205-sanfranciscoclothingswap
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/san-francisco-clothing-swap-18000-sqft
@@ -191,7 +172,7 @@ SUMMARY:Kwentuhan Sunday: Free Filipino-Alaskan Film + Meet Filipino Creat
  ors\, Builders & Founders
 DTSTART;TZID=America/Los_Angeles:20261206T150000
 DTEND;TZID=America/Los_Angeles:20261207T123000
-DTSTAMP:20261130T184450Z
+DTSTAMP:20261201T140348Z
 UID:funcheap-20261206-kwentuhansundayfreefilip
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/kwentuhan-sunday-free-filipinoalaskan-
@@ -215,7 +196,7 @@ BEGIN:VEVENT
 SUMMARY:THE FLAMIN' GROOVIES
 DTSTART:20261212T040000Z
 DTEND:20261212T060000Z
-DTSTAMP:20261130T184450Z
+DTSTAMP:20261201T140348Z
 UID:rZ7HnEZ1AfayOf
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/the-flamin-groovies-the-crepe-
@@ -230,7 +211,7 @@ BEGIN:VEVENT
 SUMMARY:Merry Shipmas: Free Christmas AI Hackathon (San Francisco)
 DTSTART;TZID=America/Los_Angeles:20261212T100000
 DTEND;TZID=America/Los_Angeles:20261212T180000
-DTSTAMP:20261130T184450Z
+DTSTAMP:20261201T140348Z
 UID:funcheap-20261212-merryshipmasfreechristma
 CATEGORIES:ai,free
 DESCRIPTION:https://sf.funcheap.com/merry-shipmas-free-christmas-ai-hackat
@@ -256,7 +237,7 @@ SUMMARY:“Colors of India” Free Holiday Pop-Up Indian Food Fest + Dance
   Party (San José)
 DTSTART;TZID=America/Los_Angeles:20261212T170000
 DTEND;TZID=America/Los_Angeles:20261212T190000
-DTSTAMP:20261130T184450Z
+DTSTAMP:20261201T140348Z
 UID:funcheap-20261212-colorsofindiafreeholiday
 CATEGORIES:concert,free
 DESCRIPTION:https://sf.funcheap.com/colors-india-free-holiday-popup-indian
@@ -289,7 +270,7 @@ SUMMARY:Patchwork Show Makers Market & Community Festival (Jack London Squ
  are)
 DTSTART;TZID=America/Los_Angeles:20261212T230000
 DTEND;TZID=America/Los_Angeles:20261213T170000
-DTSTAMP:20261130T184450Z
+DTSTAMP:20261201T140348Z
 UID:funcheap-20261212-patchworkshowmakersmarke
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/patchwork-show-makers-market-community
@@ -315,5 +296,41 @@ DESCRIPTION:https://sf.funcheap.com/patchwork-show-makers-market-community
 LOCATION:east bay
 URL:https://sf.funcheap.com/patchwork-show-makers-market-community-festiva
  l-jack-london-square/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:(((folkYEAH!))) Presents - The Lemon Twigs w/ Tchotchke
+DTSTART:20261231T040000Z
+DTEND:20261231T060000Z
+DTSTAMP:20261201T140348Z
+UID:rZ7HnEZ1AfugbV
+CATEGORIES:concert,free
+DESCRIPTION:https://www.ticketweb.com/event/folkyeah-presents-the-moes-all
+ ey-tickets/14375634\nVenue: Moe's Alley\nLocation: 1535 Commercial Way\, S
+ anta Cruz\, CA\nPrice: Free\nGenres: Music\, Alternative\, Alternative Roc
+ k\nCategories: concert\, free\nSource: ticketmaster/music\n\n(((folkYEAH!)
+ )) Presents The Lemon Twigs with special guests Tchotchke! Wednesday\, Dec
+ ember 30\, 2026 Doors: 7pm // Show: 8pm $32 in advance // $36 day of the s
+ how 21+ * Tickets on sale Friday\, Oct. 16th at 9am PT * * No Refunds | Al
+ l sales are final * Avoid scams! Only purchase tickets from moesalley.com 
+ or ticketweb.com * Tickets requested by email will be delivered 3 days pri
+ or to the event * Will Call tickets will be available at the door on the d
+ ay of the event ==== THE LEMON TWIGS The New York City rock band fronted b
+ y brothers Brian and Michael D'Addario\, have been steadily capturing atte
+ ntion with their unique blend of youthful energy and seasoned songwriting.
+  Drawing on nearly a decade of experience since their debut as teenagers\,
+  they combine rock\, California harmony\, power pop and baroque pop into a
+  distinctive\, joyously inventive sound. Their work is marked by intricate
+  arrangements\, multilayered harmonies\, and adventurous instrumentation -
+ -- all self-produced in their Brooklyn studio. The brothers craft songs th
+ at balance escapist pop with moments of introspection\, seamlessly shiftin
+ g between styles while communicating their ideas with emotional resonance\
+ , setting them apart in modem rock music TCHOTCHKE Like Pop Rocks hitting 
+ the tongue\, New York's Tchotchke is classic candy-coated rock'n'roll. Swe
+ et on the outside but filled with surprises once properly ingested\, the t
+ hree-piece have been winning over audiences with their Rundgren-tinged sou
+ nd and masterful harm
+LOCATION:1535 Commercial Way\, Santa Cruz\, CA
+URL:https://www.ticketweb.com/event/folkyeah-presents-the-moes-alley-ticke
+ ts/14375634
 END:VEVENT
 END:VCALENDAR
