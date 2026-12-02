@@ -8,7 +8,7 @@ BEGIN:VEVENT
 SUMMARY:The Womack Sisters\, DJ Harry Duncan
 DTSTART:20261204T040000Z
 DTEND:20261204T060000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:rZ7HnEZ1A4ZgoN
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/the-womack-sisters-dj-harry-bi
@@ -27,7 +27,7 @@ BEGIN:VEVENT
 SUMMARY:JOHN SUMMIT - CTRL ESCAPE ARENA TOUR
 DTSTART:20261205T030000Z
 DTEND:20261205T050000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:G5vYZ_5CHDJie
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/john-summit-ctrl-escape-arena-tou
@@ -44,7 +44,7 @@ BEGIN:VEVENT
 SUMMARY:Tara Yummy - Ages 21+
 DTSTART:20261205T060000Z
 DTEND:20261205T080000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:Z7r9jZ1AAekAK
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAekAK\nVenue: 1015 
@@ -57,7 +57,7 @@ BEGIN:VEVENT
 SUMMARY:Earlybirds Club
 DTSTART:20261206T020000Z
 DTEND:20261206T040000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:G5vYZ_KgWoMQ2
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/earlybirds-club-san-francisco-cal
@@ -86,7 +86,7 @@ BEGIN:VEVENT
 SUMMARY:JOHN SUMMIT - CTRL ESCAPE ARENA TOUR
 DTSTART:20261206T030000Z
 DTEND:20261206T050000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:G5vYZ_5925f5N
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/john-summit-ctrl-escape-arena-tou
@@ -103,7 +103,7 @@ BEGIN:VEVENT
 SUMMARY:it's murph (18+)
 DTSTART:20261206T040000Z
 DTEND:20261206T060000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:G5vYZ_88s7zuR
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/its-murph-18-san-francisco-califo
@@ -125,7 +125,7 @@ BEGIN:VEVENT
 SUMMARY:Gracie Abrams: The Look at My Life Tour presented by Capital One
 DTSTART:20261207T040000Z
 DTEND:20261207T060000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:G5vYZ_1UDxFhX
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/gracie-abrams-the-look-at-my-oakl
@@ -141,7 +141,7 @@ BEGIN:VEVENT
 SUMMARY:Gracie Abrams: The Look at My Life Tour presented by Capital One
 DTSTART:20261208T040000Z
 DTEND:20261208T060000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:G5vYZ_5mq0w7N
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/gracie-abrams-the-look-at-my-oakl
@@ -154,27 +154,10 @@ URL:https://www.ticketmaster.com/gracie-abrams-the-look-at-my-oakland-cali
  fornia-12-07-2026/event/1C0064BB9D932123
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Strawberry Guy
-DTSTART:20261211T040000Z
-DTEND:20261211T060000Z
-DTSTAMP:20261201T140348Z
-UID:G5vYZ_53UKNHh
-CATEGORIES:edm
-DESCRIPTION:https://www.ticketmaster.com/strawberry-guy-san-francisco-cali
- fornia-12-10-2026/event/1C0064B4B64E3F1B\nVenue: The Fillmore\nLocation: 1
- 805 Geary Boulevard\, San Francisco\, CA\nGenres: Music\, Pop\, Electro Po
- p\nHost: LIVE NATION MUSIC\nCategories: edm\nSource: ticketmaster/music\n\
- nOPEN DANCE FLOOR / STANDING ROOM ONLY Doors 7:00pm / Show 8:00pm OPEN DAN
- CE FLOOR / STANDING ROOM ONLY Doors 7:00pm / Show 8:00pm
-LOCATION:1805 Geary Boulevard\, San Francisco\, CA
-URL:https://www.ticketmaster.com/strawberry-guy-san-francisco-california-1
- 2-10-2026/event/1C0064B4B64E3F1B
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Olivia Rodrigo: The Unraveled Tour
 DTSTART:20261212T030000Z
 DTEND:20261212T050000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:G5vYZ_aMbKo0B
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour
@@ -191,7 +174,7 @@ BEGIN:VEVENT
 SUMMARY:Olivia Rodrigo: The Unraveled Tour
 DTSTART:20261213T030000Z
 DTEND:20261213T050000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:G5vYZ_aMbfsP1
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour
@@ -208,7 +191,7 @@ BEGIN:VEVENT
 SUMMARY:Virtual Riot & Blanke - Far From Home Tour
 DTSTART:20261213T040000Z
 DTEND:20261213T060000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:G5vYZ_uk9C1cy
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/virtual-riot-blanke-far-from-home
@@ -221,30 +204,10 @@ URL:https://www.ticketmaster.com/virtual-riot-blanke-far-from-home-san-jos
  e-california-12-12-2026/event/1C0064D19738AB79
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:The Polish Ambassador
-DTSTART:20261218T040000Z
-DTEND:20261218T060000Z
-DTSTAMP:20261201T140348Z
-UID:rZ7HnEZ1AfuIO7
-CATEGORIES:edm
-DESCRIPTION:https://www.ticketweb.com/event/the-polish-ambassador-the-inde
- pendent-tickets/14368804\nVenue: The Independent\nLocation: 628 Divisadero
-  St\, San Francisco\, CA\nPrice: $45\nGenres: Music\, Dance/Electronic\, A
- lternative\nCategories: edm\nSource: ticketmaster/music\n\nPlease note - t
- here is a delivery delay set for 2 weeks prior to show. This event is 21 a
- nd over. Any ticket holder unable to present valid identification indicati
- ng that they are at least 21 years of age will not be admitted to this eve
- nt\, and will not be eligible for a refund. Support acts subject to change
-  without refund.
-LOCATION:628 Divisadero St\, San Francisco\, CA
-URL:https://www.ticketweb.com/event/the-polish-ambassador-the-independent-
- tickets/14368804
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Victoria Monét: Frequency Of Love Tour
 DTSTART:20261218T050000Z
 DTEND:20261218T070000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:G5vYZ_320sgVQ
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/victoria-monet-frequency-of-love-
@@ -262,7 +225,7 @@ BEGIN:VEVENT
 SUMMARY:ILLENIUM (18+)
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:G5vYZ_Kj0LtB6
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -282,5 +245,44 @@ DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
 LOCATION:99 Grove Street\, San Francisco\, CA
 URL:https://www.ticketmaster.com/illenium-18-san-francisco-california-12-3
  0-2026/event/1C006537247E9E87
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Above & Beyond NYE - Celebrating 40 Years of 1015 - Ages 21+
+DTSTART:20270101T040000Z
+DTEND:20270101T060000Z
+DTSTAMP:20261202T145227Z
+UID:Z7r9jZ1AA7oJZ
+CATEGORIES:edm
+DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AA7oJZ\nVenue: 1015 
+ Folsom\nLocation: 1015 Folsom Street\, San Francisco\, CA\nGenres: Music\,
+  Dance/Electronic\nCategories: edm\nSource: ticketmaster/music
+LOCATION:1015 Folsom Street\, San Francisco\, CA
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7oJZ
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ILLENIUM (18+)
+DTSTART:20270101T040000Z
+DTEND:20270101T060000Z
+DTSTAMP:20261202T145227Z
+UID:G5vYZ_KjPaQe2
+CATEGORIES:edm
+DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
+ nia-12-31-2026/event/1C0065372525A08F\nVenue: Bill Graham Civic Auditorium
+ \nLocation: 99 Grove Street\, San Francisco\, CA\nGenres: Music\, Dance/El
+ ectronic\, Amapiano\nHost: ANOTHER PLANET\nCategories: edm\nSource: ticket
+ master/music\n\nPlease be sure to select the lowest available price level 
+ first. There are a limited number of tickets available at each price level
+ . All price levels provide the same concert experience. All tickets for th
+ is show are general admission\, standing on floor level or seated upstairs
+  on a first come\, first serve basis. 18 & Over Only. A physical drivers l
+ icense or passport will be required for entry. Do not bring a photo or dig
+ ital copy. VIP Ticket Includes: preferred viewing\, exclusive VIP bar and 
+ New Year's Champagne Toast for those 21 and over. Ages 18+: 18 & Over Only
+ . A physical drivers license or passport will be required for entry. Do no
+ t bring a photo or digital copy. VIP Ticket Includes: preferred viewing\, 
+ exclusive VIP bar and New Year's Champagne Toast for those 21 and over.
+LOCATION:99 Grove Street\, San Francisco\, CA
+URL:https://www.ticketmaster.com/illenium-18-san-francisco-california-12-3
+ 1-2026/event/1C0065372525A08F
 END:VEVENT
 END:VCALENDAR

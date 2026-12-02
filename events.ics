@@ -5,24 +5,10 @@ X-WR-CALDESC:Bay Area events curated by Kyros (San Jose first).
 X-WR-CALNAME:Kyros Bay Area Events
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-SUMMARY:[AI] When Agents Compete: The Hidden Bottlenecks of Scale | Rocket
- Ride × Hotdata Fireside
-DTSTART:20261202T013000Z
-DTEND:20261202T033000Z
-DTSTAMP:20261201T140348Z
-UID:evt-InRSaPvH2QMiJtC
-CATEGORIES:ai
-DESCRIPTION:https://lu.ma/rocket-79qt\nLocation: 360 Post St\, San Francis
- co\, CA 94108\, USA\nHost: RocketRide\nCategories: ai\nSource: luma-html/s
- an-francisco
-LOCATION:360 Post St\, San Francisco\, CA 94108\, USA
-URL:https://lu.ma/rocket-79qt
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[AI] Meet the Lab: Mistral
 DTSTART:20261203T020000Z
 DTEND:20261203T050000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:evt-kuEvIAdVfelEYqH
 CATEGORIES:ai
 DESCRIPTION:https://lu.ma/mistral-meet-the-lab-sf-12-2026\nLocation: San F
@@ -36,7 +22,7 @@ SUMMARY:[Live/Free] (((folkYEAH))) Presents: JESSICA LEA MAYFIELD\, HORSEP
  OWER
 DTSTART:20261203T030000Z
 DTEND:20261203T050000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:rZ7HnEZ1Afa_FV
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/folkyeah-presents-jessica-lea-
@@ -52,7 +38,7 @@ BEGIN:VEVENT
 SUMMARY:[Bay] Polar Play Days at The Tech Interactive
 DTSTART;TZID=America/Los_Angeles:20261202T190000
 DTEND;TZID=America/Los_Angeles:20261202T210000
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:funcheap-20261202-polarplaydaysatthetechin
 CATEGORIES:community
 DESCRIPTION:https://sf.funcheap.com/polar-play-days-tech-interactive/\nVen
@@ -83,7 +69,7 @@ BEGIN:VEVENT
 SUMMARY:[AI] Agentic Code Review Demo Night
 DTSTART:20261204T010000Z
 DTEND:20261204T040000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:evt-VEi2piKx5Cw63l1
 CATEGORIES:ai
 DESCRIPTION:https://lu.ma/posthog-review-demos\nLocation: San Francisco\, 
@@ -96,7 +82,7 @@ SUMMARY:[AI] Physical AI Networking and Launch Party - General Intelligenc
  e Labs
 DTSTART:20261204T010000Z
 DTEND:20261204T040000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:evt-MVmb4ZrULijvV6p
 CATEGORIES:ai
 DESCRIPTION:https://lu.ma/gin14akr\nLocation: San Francisco\, CA\nHost: Ge
@@ -108,7 +94,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] Punk Software Hack Night: AI for Consumer Rights
 DTSTART:20261204T020000Z
 DTEND:20261204T060000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:evt-tDfWPwT8LPDnW8S
 CATEGORIES:ai,concert
 DESCRIPTION:https://lu.ma/l1pe09it\nLocation: San Francisco\, CA\nHost: Im
@@ -120,7 +106,7 @@ BEGIN:VEVENT
 SUMMARY:[EDM] The Womack Sisters\, DJ Harry Duncan
 DTSTART:20261204T040000Z
 DTEND:20261204T060000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:rZ7HnEZ1A4ZgoN
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/the-womack-sisters-dj-harry-bi
@@ -140,7 +126,7 @@ SUMMARY:[Bay/Free] Free Holiday Market w/ 40+ SF Makers (Gap Inc. Headquar
  ters)
 DTSTART;TZID=America/Los_Angeles:20261204T170000
 DTEND;TZID=America/Los_Angeles:20261204T200000
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:funcheap-20261204-freeholidaymarketw40sfma
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/free-holiday-market-40-sf-makers-gap-h
@@ -160,7 +146,7 @@ BEGIN:VEVENT
 SUMMARY:[EDM] JOHN SUMMIT - CTRL ESCAPE ARENA TOUR
 DTSTART:20261205T030000Z
 DTEND:20261205T050000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:G5vYZ_5CHDJie
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/john-summit-ctrl-escape-arena-tou
@@ -178,7 +164,7 @@ SUMMARY:[Bay] 23rd “Another Hole in The Head” Horror/Sci-Fi Film Festi
  val (Dec. 4-17)
 DTSTART;TZID=America/Los_Angeles:20261204T190000
 DTEND;TZID=America/Los_Angeles:20261204T210000
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:funcheap-20261204-23rdanotherholeinthehead
 CATEGORIES:community
 DESCRIPTION:https://sf.funcheap.com/23rd-hole-head-horrorscifi-film-festiv
@@ -209,7 +195,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] Mannheim Steamroller Christmas
 DTSTART:20261205T040000Z
 DTEND:20261205T060000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:G5vYZ_CjHxbFf
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/mannheim-steamroller-christmas-sa
@@ -224,7 +210,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] Gimme Gimme Disco
 DTSTART:20261205T043000Z
 DTEND:20261205T063000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:rZ7HnEZ1Afu8fV
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/gimme-gimme-disco-the-ritz-tic
@@ -242,7 +228,7 @@ BEGIN:VEVENT
 SUMMARY:[EDM] Tara Yummy - Ages 21+
 DTSTART:20261205T060000Z
 DTEND:20261205T080000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:Z7r9jZ1AAekAK
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAekAK\nVenue: 1015 
@@ -255,7 +241,7 @@ BEGIN:VEVENT
 SUMMARY:[Live/Free] LIFE OF THE PARTY - Oakland's Top First Friday Party!
 DTSTART:20261205T060000Z
 DTEND:20261205T080000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:rZ7HnEZ1Af-VjN
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/life-of-the-party-crybaby-tick
@@ -280,7 +266,7 @@ SUMMARY:[Bay/Free] East Bay Open Studios at Frank Bette Center for the Art
  s
 DTSTART;TZID=America/Los_Angeles:20261205T110000
 DTEND;TZID=America/Los_Angeles:20261205T170000
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:funcheap-20261205-eastbayopenstudiosatfran
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/east-bay-open-studios-frank-bette-cent
@@ -298,7 +284,7 @@ BEGIN:VEVENT
 SUMMARY:[Bay] District 10 Bayview Family Summit
 DTSTART;TZID=America/Los_Angeles:20261205T110000
 DTEND;TZID=America/Los_Angeles:20261205T133000
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:funcheap-20261205-district10bayviewfamilys
 CATEGORIES:community
 DESCRIPTION:https://sf.funcheap.com/district-10-bayview-family-summit/\nLo
@@ -327,7 +313,7 @@ BEGIN:VEVENT
 SUMMARY:[EDM] Earlybirds Club
 DTSTART:20261206T020000Z
 DTEND:20261206T040000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:G5vYZ_KgWoMQ2
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/earlybirds-club-san-francisco-cal
@@ -356,7 +342,7 @@ BEGIN:VEVENT
 SUMMARY:[EDM] JOHN SUMMIT - CTRL ESCAPE ARENA TOUR
 DTSTART:20261206T030000Z
 DTEND:20261206T050000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:G5vYZ_5925f5N
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/john-summit-ctrl-escape-arena-tou
@@ -373,7 +359,7 @@ BEGIN:VEVENT
 SUMMARY:[Bay/Free] East Bay Open Studios 2026 (Dec 5-13)
 DTSTART;TZID=America/Los_Angeles:20261205T190000
 DTEND;TZID=America/Los_Angeles:20261205T210000
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:funcheap-20261205-eastbayopenstudios2026de
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/east-bay-open-studios-2026-dec-513/\nV
@@ -403,7 +389,7 @@ SUMMARY:[Bay/Free] Free 2026 East Bay Open Studios: 200+ Artists (Dec 5-6
  + 12-13)
 DTSTART;TZID=America/Los_Angeles:20261205T190000
 DTEND;TZID=America/Los_Angeles:20261205T210000
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:funcheap-20261205-free2026eastbayopenstudi
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/free-2026-east-bay-open-studios-200-ar
@@ -431,35 +417,10 @@ URL:https://sf.funcheap.com/free-2026-east-bay-open-studios-200-artists-de
  c-56-1213-2/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Bay/Free] San Francisco Clothing Swap in 18\,000 sqft Industrial 
- Space (SoMa)
-DTSTART;TZID=America/Los_Angeles:20261205T190000
-DTEND;TZID=America/Los_Angeles:20261205T210000
-DTSTAMP:20261201T140348Z
-UID:funcheap-20261205-sanfranciscoclothingswap
-CATEGORIES:community,free
-DESCRIPTION:https://sf.funcheap.com/san-francisco-clothing-swap-18000-sqft
- -industrial-space-soma/\nLocation: san francisco\nPrice: Free\nCategories:
-  community\, free\nSource: funcheap/san-francisco\n\nJoin us on December 5
-  in SoMa for a free\, community-driven San Francisco Clothing Swap focused
-  on circular fashion\, sustainability\, and meeting new people! Bring clot
- hes you’re ready to pass along and discover new-to-you pieces from other
-  attendees\, all while helping extend the life of clothing and keep great 
- items in circulation. The event will take place in an 18\,000-square-foot 
- industrial space and will also feature a handful of sustainability- and fa
- shion-focused brand activations\, giveaways \, and other experiences throu
- ghout the day. Whether you’re an avid thrifter or just looking to refres
- h your closet in a more sustainable way\, the goal is simple: trade clothe
- s\, meet people\, and give your wardrobe a second life.
-LOCATION:san francisco
-URL:https://sf.funcheap.com/san-francisco-clothing-swap-18000-sqft-industr
- ial-space-soma/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[EDM] it's murph (18+)
 DTSTART:20261206T040000Z
 DTEND:20261206T060000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:G5vYZ_88s7zuR
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/its-murph-18-san-francisco-califo
@@ -481,7 +442,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] House of Heavy
 DTSTART:20261206T043000Z
 DTEND:20261206T063000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:rZ7HnEZ1Afu84f
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/house-of-heavy-the-ritz-ticket
@@ -499,7 +460,7 @@ SUMMARY:[Bay/Free] Kwentuhan Sunday: Free Filipino-Alaskan Film + Meet Fil
  ipino Creators\, Builders & Founders
 DTSTART;TZID=America/Los_Angeles:20261206T150000
 DTEND;TZID=America/Los_Angeles:20261207T123000
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:funcheap-20261206-kwentuhansundayfreefilip
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/kwentuhan-sunday-free-filipinoalaskan-
@@ -523,7 +484,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] Slow Joy\, aWannabe\, Casino Youth
 DTSTART:20261207T023000Z
 DTEND:20261207T043000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:rZ7HnEZ1AfCoPV
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/slow-joy-awannabe-casino-youth
@@ -538,7 +499,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] RUSH: Fifty Something
 DTSTART:20261207T033000Z
 DTEND:20261207T053000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:G5vYZbg9ir1-u
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/rush-fifty-something-san-jose-cal
@@ -563,7 +524,7 @@ SUMMARY:[EDM] Gracie Abrams: The Look at My Life Tour presented by Capital
   One
 DTSTART:20261207T040000Z
 DTEND:20261207T060000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:G5vYZ_1UDxFhX
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/gracie-abrams-the-look-at-my-oakl
@@ -579,7 +540,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] Alicia Villarreal - Bendita Locura Tour 2026
 DTSTART:20261207T040000Z
 DTEND:20261207T060000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:G5vYZ_GEbY5kj
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/alicia-villarreal-bendita-locura-
@@ -596,7 +557,7 @@ SUMMARY:[EDM] Gracie Abrams: The Look at My Life Tour presented by Capital
   One
 DTSTART:20261208T040000Z
 DTEND:20261208T060000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:G5vYZ_5mq0w7N
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/gracie-abrams-the-look-at-my-oakl
@@ -612,7 +573,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] Jamey Johnson - Traveling Truebadour Tour
 DTSTART:20261210T040000Z
 DTEND:20261210T060000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:G5vYZ_GkymCSV
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/jamey-johnson-traveling-truebadou
@@ -628,7 +589,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] El Vez
 DTSTART:20261211T030000Z
 DTEND:20261211T050000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:rZ7HnEZ1AfC7OV
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/el-vez-the-ritz-tickets/143848
@@ -639,27 +600,10 @@ LOCATION:400 S 1st St\, San Jose\, CA
 URL:https://www.ticketweb.com/event/el-vez-the-ritz-tickets/14384834
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[EDM] Strawberry Guy
-DTSTART:20261211T040000Z
-DTEND:20261211T060000Z
-DTSTAMP:20261201T140348Z
-UID:G5vYZ_53UKNHh
-CATEGORIES:edm
-DESCRIPTION:https://www.ticketmaster.com/strawberry-guy-san-francisco-cali
- fornia-12-10-2026/event/1C0064B4B64E3F1B\nVenue: The Fillmore\nLocation: 1
- 805 Geary Boulevard\, San Francisco\, CA\nGenres: Music\, Pop\, Electro Po
- p\nHost: LIVE NATION MUSIC\nCategories: edm\nSource: ticketmaster/music\n\
- nOPEN DANCE FLOOR / STANDING ROOM ONLY Doors 7:00pm / Show 8:00pm OPEN DAN
- CE FLOOR / STANDING ROOM ONLY Doors 7:00pm / Show 8:00pm
-LOCATION:1805 Geary Boulevard\, San Francisco\, CA
-URL:https://www.ticketmaster.com/strawberry-guy-san-francisco-california-1
- 2-10-2026/event/1C0064B4B64E3F1B
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[EDM] Olivia Rodrigo: The Unraveled Tour
 DTSTART:20261212T030000Z
 DTEND:20261212T050000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:G5vYZ_aMbKo0B
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour
@@ -676,7 +620,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] The Slackers\, Monkey\, The Hellas
 DTSTART:20261212T030000Z
 DTEND:20261212T050000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:rZ7HnEZ1A4veaK
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/the-slackers-monkey-the-hellas
@@ -691,7 +635,7 @@ BEGIN:VEVENT
 SUMMARY:[Live/Free] THE FLAMIN' GROOVIES
 DTSTART:20261212T040000Z
 DTEND:20261212T060000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:rZ7HnEZ1AfayOf
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/the-flamin-groovies-the-crepe-
@@ -703,37 +647,11 @@ URL:https://www.ticketweb.com/event/the-flamin-groovies-the-crepe-place-ti
  ckets/14279814
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[AI/Free] Merry Shipmas: Free Christmas AI Hackathon (San Francisc
- o)
-DTSTART;TZID=America/Los_Angeles:20261212T100000
-DTEND;TZID=America/Los_Angeles:20261212T180000
-DTSTAMP:20261201T140348Z
-UID:funcheap-20261212-merryshipmasfreechristma
-CATEGORIES:ai,free
-DESCRIPTION:https://sf.funcheap.com/merry-shipmas-free-christmas-ai-hackat
- hon-san-francisco/\nVenue: goes out to registered guests. More at merryshi
- pmas.com\nPrice: Free\nCategories: ai\, free\nSource: funcheap/san-francis
- co\n\nMerry Shipmas is a free Christmas AI hackathon by NERDCONF. The ques
- tion is simple: what will you ship before Christmas? The San Francisco day
-  is Saturday\, December 12\, from 10am to 6pm. Come build with AI next to 
- other builders\, get help from mentors and sponsor teams\, and leave with 
- something real that people can use. You can come solo or bring a team. Aft
- er the in-person day\, the hackathon keeps going online until December 19.
-  The goal is to find your first users in a week\, not just to demo. Sponso
- rs include OpenAI\, Lovable and Nebius. Last season\, our Halloween hackat
- hon Stranger Builds had 1\,280+ builders sign up and 100+ projects shipped
- . Free to attend. RSVP is required on Luma\, and the exact venue goes out 
- to registered guests. More at merryshipmas.com
-LOCATION:goes out to registered guests. More at merryshipmas.com
-URL:https://sf.funcheap.com/merry-shipmas-free-christmas-ai-hackathon-san-
- francisco/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[Live/Free] “Colors of India” Free Holiday Pop-Up Indian Food 
  Fest + Dance Party (San José)
 DTSTART;TZID=America/Los_Angeles:20261212T170000
 DTEND;TZID=America/Los_Angeles:20261212T190000
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:funcheap-20261212-colorsofindiafreeholiday
 CATEGORIES:concert,free
 DESCRIPTION:https://sf.funcheap.com/colors-india-free-holiday-popup-indian
@@ -765,7 +683,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] Suicide Silence\, Emmure\, AngelMaker\, Synestia
 DTSTART:20261213T020000Z
 DTEND:20261213T040000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:rZ7HnEZ1Afa7O7
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/suicide-silence-emmure-angelma
@@ -781,7 +699,7 @@ BEGIN:VEVENT
 SUMMARY:[EDM] Olivia Rodrigo: The Unraveled Tour
 DTSTART:20261213T030000Z
 DTEND:20261213T050000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:G5vYZ_aMbfsP1
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour
@@ -798,7 +716,7 @@ BEGIN:VEVENT
 SUMMARY:[EDM] Virtual Riot & Blanke - Far From Home Tour
 DTSTART:20261213T040000Z
 DTEND:20261213T060000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:G5vYZ_uk9C1cy
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/virtual-riot-blanke-far-from-home
@@ -815,7 +733,7 @@ SUMMARY:[Bay/Free] Patchwork Show Makers Market & Community Festival (Jack
   London Square)
 DTSTART;TZID=America/Los_Angeles:20261212T230000
 DTEND;TZID=America/Los_Angeles:20261213T170000
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:funcheap-20261212-patchworkshowmakersmarke
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/patchwork-show-makers-market-community
@@ -846,7 +764,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] Silvestre Dangond - El Baile de Todos
 DTSTART:20261214T040000Z
 DTEND:20261214T060000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:G5vYZ_8jd0kWO
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/silvestre-dangond-el-baile-de-tod
@@ -858,30 +776,10 @@ URL:https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-san-j
  ose-california-12-13-2026/event/1C00650703906F60
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[EDM] The Polish Ambassador
-DTSTART:20261218T040000Z
-DTEND:20261218T060000Z
-DTSTAMP:20261201T140348Z
-UID:rZ7HnEZ1AfuIO7
-CATEGORIES:edm
-DESCRIPTION:https://www.ticketweb.com/event/the-polish-ambassador-the-inde
- pendent-tickets/14368804\nVenue: The Independent\nLocation: 628 Divisadero
-  St\, San Francisco\, CA\nPrice: $45\nGenres: Music\, Dance/Electronic\, A
- lternative\nCategories: edm\nSource: ticketmaster/music\n\nPlease note - t
- here is a delivery delay set for 2 weeks prior to show. This event is 21 a
- nd over. Any ticket holder unable to present valid identification indicati
- ng that they are at least 21 years of age will not be admitted to this eve
- nt\, and will not be eligible for a refund. Support acts subject to change
-  without refund.
-LOCATION:628 Divisadero St\, San Francisco\, CA
-URL:https://www.ticketweb.com/event/the-polish-ambassador-the-independent-
- tickets/14368804
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[EDM] Victoria Monét: Frequency Of Love Tour
 DTSTART:20261218T050000Z
 DTEND:20261218T070000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:G5vYZ_320sgVQ
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/victoria-monet-frequency-of-love-
@@ -899,7 +797,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] Wang Leehom  The Best Place II World Tour
 DTSTART:20261220T040000Z
 DTEND:20261220T060000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:G5vYZ_8KPzcMP
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/wang-leehom-the-best-place-ii-san
@@ -923,7 +821,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] Divorced Dad Rock Night
 DTSTART:20261220T050000Z
 DTEND:20261220T070000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:rZ7HnEZ1Afofo0
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/divorced-dad-rock-night-the-ri
@@ -946,7 +844,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] 29th Annual Dave Koz & Friends Christmas Tour 2026
 DTSTART:20261223T040000Z
 DTEND:20261223T060000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:G5vYZ_CnBCS6b
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/29th-annual-dave-koz-friends-chri
@@ -962,7 +860,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] Sunami
 DTSTART:20261227T023000Z
 DTEND:20261227T043000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:G5vYZ_4dBauT9
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/sunami-san-jose-california-12-26-
@@ -977,7 +875,7 @@ BEGIN:VEVENT
 SUMMARY:[EDM] ILLENIUM (18+)
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:G5vYZ_Kj0LtB6
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -1003,7 +901,7 @@ SUMMARY:[Live/Free] (((folkYEAH!))) Presents - The Lemon Twigs w/ Tchotchk
  e
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:rZ7HnEZ1AfugbV
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/folkyeah-presents-the-moes-all
@@ -1034,5 +932,76 @@ DESCRIPTION:https://www.ticketweb.com/event/folkyeah-presents-the-moes-all
 LOCATION:1535 Commercial Way\, Santa Cruz\, CA
 URL:https://www.ticketweb.com/event/folkyeah-presents-the-moes-alley-ticke
  ts/14375634
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[EDM] Above & Beyond NYE - Celebrating 40 Years of 1015 - Ages 21+
+DTSTART:20270101T040000Z
+DTEND:20270101T060000Z
+DTSTAMP:20261202T145227Z
+UID:Z7r9jZ1AA7oJZ
+CATEGORIES:edm
+DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AA7oJZ\nVenue: 1015 
+ Folsom\nLocation: 1015 Folsom Street\, San Francisco\, CA\nGenres: Music\,
+  Dance/Electronic\nCategories: edm\nSource: ticketmaster/music
+LOCATION:1015 Folsom Street\, San Francisco\, CA
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7oJZ
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[EDM] ILLENIUM (18+)
+DTSTART:20270101T040000Z
+DTEND:20270101T060000Z
+DTSTAMP:20261202T145227Z
+UID:G5vYZ_KjPaQe2
+CATEGORIES:edm
+DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
+ nia-12-31-2026/event/1C0065372525A08F\nVenue: Bill Graham Civic Auditorium
+ \nLocation: 99 Grove Street\, San Francisco\, CA\nGenres: Music\, Dance/El
+ ectronic\, Amapiano\nHost: ANOTHER PLANET\nCategories: edm\nSource: ticket
+ master/music\n\nPlease be sure to select the lowest available price level 
+ first. There are a limited number of tickets available at each price level
+ . All price levels provide the same concert experience. All tickets for th
+ is show are general admission\, standing on floor level or seated upstairs
+  on a first come\, first serve basis. 18 & Over Only. A physical drivers l
+ icense or passport will be required for entry. Do not bring a photo or dig
+ ital copy. VIP Ticket Includes: preferred viewing\, exclusive VIP bar and 
+ New Year's Champagne Toast for those 21 and over. Ages 18+: 18 & Over Only
+ . A physical drivers license or passport will be required for entry. Do no
+ t bring a photo or digital copy. VIP Ticket Includes: preferred viewing\, 
+ exclusive VIP bar and New Year's Champagne Toast for those 21 and over.
+LOCATION:99 Grove Street\, San Francisco\, CA
+URL:https://www.ticketmaster.com/illenium-18-san-francisco-california-12-3
+ 1-2026/event/1C0065372525A08F
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Bay/Free] San Francisco New Year’s Eve Fireworks at Midnight (2
+ 026/2027)
+DTSTART;TZID=America/Los_Angeles:20261231T235900
+DTEND;TZID=America/Los_Angeles:20270101T233000
+DTSTAMP:20261202T145227Z
+UID:funcheap-20261231-sanfrancisconewyearsevef
+CATEGORIES:community,free
+DESCRIPTION:https://sf.funcheap.com/san-francisco-new-years-eve-fireworks/
+ \nVenue: The fireworks typically launch from barges located 1\,000 feet ou
+ t in the bay\, ju\nPrice: Free\nCategories: community\, free\nSource: func
+ heap/south-bay\n\nRing in 2027 with San Francisco’s annual fireworks sho
+ w over the Bay. The big fireworks show will take place at midnight this ye
+ ar (December 31\, 2026) on New Year’s Eve 2026/2027 . Say goodbye to 202
+ 6 and ring in the 2027 new year with 200\,000 fellow bundled-up San Franci
+ scans for an annual tradition as the city once again hosts a free waterfro
+ nt midnight fireworks show on New Year’s Eve. San Francisco New Year’s
+  Eve Fireworks Thursday\, December 31\, 2026 | 11:59 pm Embarcadero from M
+ ission to Folsom FREE Arrive by 11:30 pm and head south of the Ferry Build
+ ing along the Embarcadero for the best view. Fireworks kick off right at t
+ he stroke of midnight. The info below is from past years\, but this is wha
+ t typically happens at SF’s NYE fireworks. We will update this post as s
+ oon as we have the confirmed details. Best SF Fireworks Viewing Location: 
+ The fireworks typically launch from barges located 1\,000 feet out in the 
+ bay\, just south of the Ferry Building near Pier 14 (Mission Street and Th
+ e Embarcadero) \, so the best viewing spots will be south of the Ferry Bui
+ lding along the Embarcadero between Mission and Folsom Street . Please not
+ e that standing in front of the Ferry Building will
+LOCATION:The fireworks typically launch from barges located 1\,000 feet ou
+ t in the bay\, ju
+URL:https://sf.funcheap.com/san-francisco-new-years-eve-fireworks/
 END:VEVENT
 END:VCALENDAR

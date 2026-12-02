@@ -8,7 +8,7 @@ BEGIN:VEVENT
 SUMMARY:(((folkYEAH))) Presents: JESSICA LEA MAYFIELD\, HORSEPOWER
 DTSTART:20261203T030000Z
 DTEND:20261203T050000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:rZ7HnEZ1Afa_FV
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/folkyeah-presents-jessica-lea-
@@ -24,7 +24,7 @@ BEGIN:VEVENT
 SUMMARY:Free Holiday Market w/ 40+ SF Makers (Gap Inc. Headquarters)
 DTSTART;TZID=America/Los_Angeles:20261204T170000
 DTEND;TZID=America/Los_Angeles:20261204T200000
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:funcheap-20261204-freeholidaymarketw40sfma
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/free-holiday-market-40-sf-makers-gap-h
@@ -44,7 +44,7 @@ BEGIN:VEVENT
 SUMMARY:LIFE OF THE PARTY - Oakland's Top First Friday Party!
 DTSTART:20261205T060000Z
 DTEND:20261205T080000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:rZ7HnEZ1Af-VjN
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/life-of-the-party-crybaby-tick
@@ -68,7 +68,7 @@ BEGIN:VEVENT
 SUMMARY:East Bay Open Studios at Frank Bette Center for the Arts
 DTSTART;TZID=America/Los_Angeles:20261205T110000
 DTEND;TZID=America/Los_Angeles:20261205T170000
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:funcheap-20261205-eastbayopenstudiosatfran
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/east-bay-open-studios-frank-bette-cent
@@ -86,7 +86,7 @@ BEGIN:VEVENT
 SUMMARY:East Bay Open Studios 2026 (Dec 5-13)
 DTSTART;TZID=America/Los_Angeles:20261205T190000
 DTEND;TZID=America/Los_Angeles:20261205T210000
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:funcheap-20261205-eastbayopenstudios2026de
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/east-bay-open-studios-2026-dec-513/\nV
@@ -115,7 +115,7 @@ BEGIN:VEVENT
 SUMMARY:Free 2026 East Bay Open Studios: 200+ Artists (Dec 5-6 + 12-13)
 DTSTART;TZID=America/Los_Angeles:20261205T190000
 DTEND;TZID=America/Los_Angeles:20261205T210000
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:funcheap-20261205-free2026eastbayopenstudi
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/free-2026-east-bay-open-studios-200-ar
@@ -143,36 +143,11 @@ URL:https://sf.funcheap.com/free-2026-east-bay-open-studios-200-artists-de
  c-56-1213-2/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:San Francisco Clothing Swap in 18\,000 sqft Industrial Space (SoMa
- )
-DTSTART;TZID=America/Los_Angeles:20261205T190000
-DTEND;TZID=America/Los_Angeles:20261205T210000
-DTSTAMP:20261201T140348Z
-UID:funcheap-20261205-sanfranciscoclothingswap
-CATEGORIES:community,free
-DESCRIPTION:https://sf.funcheap.com/san-francisco-clothing-swap-18000-sqft
- -industrial-space-soma/\nLocation: san francisco\nPrice: Free\nCategories:
-  community\, free\nSource: funcheap/san-francisco\n\nJoin us on December 5
-  in SoMa for a free\, community-driven San Francisco Clothing Swap focused
-  on circular fashion\, sustainability\, and meeting new people! Bring clot
- hes you’re ready to pass along and discover new-to-you pieces from other
-  attendees\, all while helping extend the life of clothing and keep great 
- items in circulation. The event will take place in an 18\,000-square-foot 
- industrial space and will also feature a handful of sustainability- and fa
- shion-focused brand activations\, giveaways \, and other experiences throu
- ghout the day. Whether you’re an avid thrifter or just looking to refres
- h your closet in a more sustainable way\, the goal is simple: trade clothe
- s\, meet people\, and give your wardrobe a second life.
-LOCATION:san francisco
-URL:https://sf.funcheap.com/san-francisco-clothing-swap-18000-sqft-industr
- ial-space-soma/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Kwentuhan Sunday: Free Filipino-Alaskan Film + Meet Filipino Creat
  ors\, Builders & Founders
 DTSTART;TZID=America/Los_Angeles:20261206T150000
 DTEND;TZID=America/Los_Angeles:20261207T123000
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:funcheap-20261206-kwentuhansundayfreefilip
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/kwentuhan-sunday-free-filipinoalaskan-
@@ -196,7 +171,7 @@ BEGIN:VEVENT
 SUMMARY:THE FLAMIN' GROOVIES
 DTSTART:20261212T040000Z
 DTEND:20261212T060000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:rZ7HnEZ1AfayOf
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/the-flamin-groovies-the-crepe-
@@ -208,36 +183,11 @@ URL:https://www.ticketweb.com/event/the-flamin-groovies-the-crepe-place-ti
  ckets/14279814
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Merry Shipmas: Free Christmas AI Hackathon (San Francisco)
-DTSTART;TZID=America/Los_Angeles:20261212T100000
-DTEND;TZID=America/Los_Angeles:20261212T180000
-DTSTAMP:20261201T140348Z
-UID:funcheap-20261212-merryshipmasfreechristma
-CATEGORIES:ai,free
-DESCRIPTION:https://sf.funcheap.com/merry-shipmas-free-christmas-ai-hackat
- hon-san-francisco/\nVenue: goes out to registered guests. More at merryshi
- pmas.com\nPrice: Free\nCategories: ai\, free\nSource: funcheap/san-francis
- co\n\nMerry Shipmas is a free Christmas AI hackathon by NERDCONF. The ques
- tion is simple: what will you ship before Christmas? The San Francisco day
-  is Saturday\, December 12\, from 10am to 6pm. Come build with AI next to 
- other builders\, get help from mentors and sponsor teams\, and leave with 
- something real that people can use. You can come solo or bring a team. Aft
- er the in-person day\, the hackathon keeps going online until December 19.
-  The goal is to find your first users in a week\, not just to demo. Sponso
- rs include OpenAI\, Lovable and Nebius. Last season\, our Halloween hackat
- hon Stranger Builds had 1\,280+ builders sign up and 100+ projects shipped
- . Free to attend. RSVP is required on Luma\, and the exact venue goes out 
- to registered guests. More at merryshipmas.com
-LOCATION:goes out to registered guests. More at merryshipmas.com
-URL:https://sf.funcheap.com/merry-shipmas-free-christmas-ai-hackathon-san-
- francisco/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:“Colors of India” Free Holiday Pop-Up Indian Food Fest + Dance
   Party (San José)
 DTSTART;TZID=America/Los_Angeles:20261212T170000
 DTEND;TZID=America/Los_Angeles:20261212T190000
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:funcheap-20261212-colorsofindiafreeholiday
 CATEGORIES:concert,free
 DESCRIPTION:https://sf.funcheap.com/colors-india-free-holiday-popup-indian
@@ -270,7 +220,7 @@ SUMMARY:Patchwork Show Makers Market & Community Festival (Jack London Squ
  are)
 DTSTART;TZID=America/Los_Angeles:20261212T230000
 DTEND;TZID=America/Los_Angeles:20261213T170000
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:funcheap-20261212-patchworkshowmakersmarke
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/patchwork-show-makers-market-community
@@ -301,7 +251,7 @@ BEGIN:VEVENT
 SUMMARY:(((folkYEAH!))) Presents - The Lemon Twigs w/ Tchotchke
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:rZ7HnEZ1AfugbV
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/folkyeah-presents-the-moes-all
@@ -332,5 +282,36 @@ DESCRIPTION:https://www.ticketweb.com/event/folkyeah-presents-the-moes-all
 LOCATION:1535 Commercial Way\, Santa Cruz\, CA
 URL:https://www.ticketweb.com/event/folkyeah-presents-the-moes-alley-ticke
  ts/14375634
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:San Francisco New Year’s Eve Fireworks at Midnight (2026/2027)
+DTSTART;TZID=America/Los_Angeles:20261231T235900
+DTEND;TZID=America/Los_Angeles:20270101T233000
+DTSTAMP:20261202T145227Z
+UID:funcheap-20261231-sanfrancisconewyearsevef
+CATEGORIES:community,free
+DESCRIPTION:https://sf.funcheap.com/san-francisco-new-years-eve-fireworks/
+ \nVenue: The fireworks typically launch from barges located 1\,000 feet ou
+ t in the bay\, ju\nPrice: Free\nCategories: community\, free\nSource: func
+ heap/south-bay\n\nRing in 2027 with San Francisco’s annual fireworks sho
+ w over the Bay. The big fireworks show will take place at midnight this ye
+ ar (December 31\, 2026) on New Year’s Eve 2026/2027 . Say goodbye to 202
+ 6 and ring in the 2027 new year with 200\,000 fellow bundled-up San Franci
+ scans for an annual tradition as the city once again hosts a free waterfro
+ nt midnight fireworks show on New Year’s Eve. San Francisco New Year’s
+  Eve Fireworks Thursday\, December 31\, 2026 | 11:59 pm Embarcadero from M
+ ission to Folsom FREE Arrive by 11:30 pm and head south of the Ferry Build
+ ing along the Embarcadero for the best view. Fireworks kick off right at t
+ he stroke of midnight. The info below is from past years\, but this is wha
+ t typically happens at SF’s NYE fireworks. We will update this post as s
+ oon as we have the confirmed details. Best SF Fireworks Viewing Location: 
+ The fireworks typically launch from barges located 1\,000 feet out in the 
+ bay\, just south of the Ferry Building near Pier 14 (Mission Street and Th
+ e Embarcadero) \, so the best viewing spots will be south of the Ferry Bui
+ lding along the Embarcadero between Mission and Folsom Street . Please not
+ e that standing in front of the Ferry Building will
+LOCATION:The fireworks typically launch from barges located 1\,000 feet ou
+ t in the bay\, ju
+URL:https://sf.funcheap.com/san-francisco-new-years-eve-fireworks/
 END:VEVENT
 END:VCALENDAR

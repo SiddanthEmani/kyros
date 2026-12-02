@@ -5,24 +5,10 @@ X-WR-CALDESC:Kyros AI — ai events\, San Jose first.
 X-WR-CALNAME:Kyros AI
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-SUMMARY:When Agents Compete: The Hidden Bottlenecks of Scale | RocketRide 
- × Hotdata Fireside
-DTSTART:20261202T013000Z
-DTEND:20261202T033000Z
-DTSTAMP:20261201T140348Z
-UID:evt-InRSaPvH2QMiJtC
-CATEGORIES:ai
-DESCRIPTION:https://lu.ma/rocket-79qt\nLocation: 360 Post St\, San Francis
- co\, CA 94108\, USA\nHost: RocketRide\nCategories: ai\nSource: luma-html/s
- an-francisco
-LOCATION:360 Post St\, San Francisco\, CA 94108\, USA
-URL:https://lu.ma/rocket-79qt
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Meet the Lab: Mistral
 DTSTART:20261203T020000Z
 DTEND:20261203T050000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:evt-kuEvIAdVfelEYqH
 CATEGORIES:ai
 DESCRIPTION:https://lu.ma/mistral-meet-the-lab-sf-12-2026\nLocation: San F
@@ -35,7 +21,7 @@ BEGIN:VEVENT
 SUMMARY:Agentic Code Review Demo Night
 DTSTART:20261204T010000Z
 DTEND:20261204T040000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:evt-VEi2piKx5Cw63l1
 CATEGORIES:ai
 DESCRIPTION:https://lu.ma/posthog-review-demos\nLocation: San Francisco\, 
@@ -48,7 +34,7 @@ SUMMARY:Physical AI Networking and Launch Party - General Intelligence Lab
  s
 DTSTART:20261204T010000Z
 DTEND:20261204T040000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:evt-MVmb4ZrULijvV6p
 CATEGORIES:ai
 DESCRIPTION:https://lu.ma/gin14akr\nLocation: San Francisco\, CA\nHost: Ge
@@ -60,37 +46,12 @@ BEGIN:VEVENT
 SUMMARY:Punk Software Hack Night: AI for Consumer Rights
 DTSTART:20261204T020000Z
 DTEND:20261204T060000Z
-DTSTAMP:20261201T140348Z
+DTSTAMP:20261202T145227Z
 UID:evt-tDfWPwT8LPDnW8S
 CATEGORIES:ai,concert
 DESCRIPTION:https://lu.ma/l1pe09it\nLocation: San Francisco\, CA\nHost: Im
  bue Events\nCategories: ai\, concert\nSource: luma-html/san-francisco
 LOCATION:San Francisco\, CA
 URL:https://lu.ma/l1pe09it
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Merry Shipmas: Free Christmas AI Hackathon (San Francisco)
-DTSTART;TZID=America/Los_Angeles:20261212T100000
-DTEND;TZID=America/Los_Angeles:20261212T180000
-DTSTAMP:20261201T140348Z
-UID:funcheap-20261212-merryshipmasfreechristma
-CATEGORIES:ai,free
-DESCRIPTION:https://sf.funcheap.com/merry-shipmas-free-christmas-ai-hackat
- hon-san-francisco/\nVenue: goes out to registered guests. More at merryshi
- pmas.com\nPrice: Free\nCategories: ai\, free\nSource: funcheap/san-francis
- co\n\nMerry Shipmas is a free Christmas AI hackathon by NERDCONF. The ques
- tion is simple: what will you ship before Christmas? The San Francisco day
-  is Saturday\, December 12\, from 10am to 6pm. Come build with AI next to 
- other builders\, get help from mentors and sponsor teams\, and leave with 
- something real that people can use. You can come solo or bring a team. Aft
- er the in-person day\, the hackathon keeps going online until December 19.
-  The goal is to find your first users in a week\, not just to demo. Sponso
- rs include OpenAI\, Lovable and Nebius. Last season\, our Halloween hackat
- hon Stranger Builds had 1\,280+ builders sign up and 100+ projects shipped
- . Free to attend. RSVP is required on Luma\, and the exact venue goes out 
- to registered guests. More at merryshipmas.com
-LOCATION:goes out to registered guests. More at merryshipmas.com
-URL:https://sf.funcheap.com/merry-shipmas-free-christmas-ai-hackathon-san-
- francisco/
 END:VEVENT
 END:VCALENDAR
