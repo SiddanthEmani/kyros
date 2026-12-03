@@ -5,26 +5,10 @@ X-WR-CALDESC:Kyros Music — edm\, concert events\, San Jose first.
 X-WR-CALNAME:Kyros Music
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-SUMMARY:(((folkYEAH))) Presents: JESSICA LEA MAYFIELD\, HORSEPOWER
-DTSTART:20261203T030000Z
-DTEND:20261203T050000Z
-DTSTAMP:20261202T145227Z
-UID:rZ7HnEZ1Afa_FV
-CATEGORIES:concert,free
-DESCRIPTION:https://www.ticketweb.com/event/folkyeah-presents-jessica-lea-
- mayfield-the-crepe-place-tickets/14259234\nVenue: The Crepe Place\nLocatio
- n: 1134 Soquel Ave.\, Santa Cruz\, CA\nPrice: Free\nGenres: Music\, Altern
- ative\, Alternative Rock\nCategories: concert\, free\nSource: ticketmaster
- /music
-LOCATION:1134 Soquel Ave.\, Santa Cruz\, CA
-URL:https://www.ticketweb.com/event/folkyeah-presents-jessica-lea-mayfield
- -the-crepe-place-tickets/14259234
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Punk Software Hack Night: AI for Consumer Rights
 DTSTART:20261204T020000Z
 DTEND:20261204T060000Z
-DTSTAMP:20261202T145227Z
+DTSTAMP:20261203T191719Z
 UID:evt-tDfWPwT8LPDnW8S
 CATEGORIES:ai,concert
 DESCRIPTION:https://lu.ma/l1pe09it\nLocation: San Francisco\, CA\nHost: Im
@@ -33,29 +17,10 @@ LOCATION:San Francisco\, CA
 URL:https://lu.ma/l1pe09it
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:The Womack Sisters\, DJ Harry Duncan
-DTSTART:20261204T040000Z
-DTEND:20261204T060000Z
-DTSTAMP:20261202T145227Z
-UID:rZ7HnEZ1A4ZgoN
-CATEGORIES:edm
-DESCRIPTION:https://www.ticketweb.com/event/the-womack-sisters-dj-harry-bi
- mbos-365-club-tickets/15035463\nVenue: Bimbo's 365 Club\nLocation: 1025 Co
- lumbus Avenue\, San Francisco\, CA\nGenres: Music\, R&B\, Soul\, Alternati
- ve\nCategories: edm\nSource: ticketmaster/music\n\nALL AGES. Please note -
-  there is a delivery delay set for 2 weeks prior to show. Another Planet E
- ntertainment is committed to producing safe events. Please review our most
-  up-to-date COVID-19 policy requirements for entry at https://apeconcerts.
- com/health-safety * Policy is subject to change
-LOCATION:1025 Columbus Avenue\, San Francisco\, CA
-URL:https://www.ticketweb.com/event/the-womack-sisters-dj-harry-bimbos-365
- -club-tickets/15035463
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:JOHN SUMMIT - CTRL ESCAPE ARENA TOUR
 DTSTART:20261205T030000Z
 DTEND:20261205T050000Z
-DTSTAMP:20261202T145227Z
+DTSTAMP:20261203T191719Z
 UID:G5vYZ_5CHDJie
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/john-summit-ctrl-escape-arena-tou
@@ -72,7 +37,7 @@ BEGIN:VEVENT
 SUMMARY:Mannheim Steamroller Christmas
 DTSTART:20261205T040000Z
 DTEND:20261205T060000Z
-DTSTAMP:20261202T145227Z
+DTSTAMP:20261203T191719Z
 UID:G5vYZ_CjHxbFf
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/mannheim-steamroller-christmas-sa
@@ -87,7 +52,7 @@ BEGIN:VEVENT
 SUMMARY:Gimme Gimme Disco
 DTSTART:20261205T043000Z
 DTEND:20261205T063000Z
-DTSTAMP:20261202T145227Z
+DTSTAMP:20261203T191719Z
 UID:rZ7HnEZ1Afu8fV
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/gimme-gimme-disco-the-ritz-tic
@@ -105,7 +70,7 @@ BEGIN:VEVENT
 SUMMARY:Tara Yummy - Ages 21+
 DTSTART:20261205T060000Z
 DTEND:20261205T080000Z
-DTSTAMP:20261202T145227Z
+DTSTAMP:20261203T191719Z
 UID:Z7r9jZ1AAekAK
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAekAK\nVenue: 1015 
@@ -118,7 +83,7 @@ BEGIN:VEVENT
 SUMMARY:LIFE OF THE PARTY - Oakland's Top First Friday Party!
 DTSTART:20261205T060000Z
 DTEND:20261205T080000Z
-DTSTAMP:20261202T145227Z
+DTSTAMP:20261203T191719Z
 UID:rZ7HnEZ1Af-VjN
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/life-of-the-party-crybaby-tick
@@ -139,39 +104,10 @@ URL:https://www.ticketweb.com/event/life-of-the-party-crybaby-tickets/1487
  4723
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Earlybirds Club
-DTSTART:20261206T020000Z
-DTEND:20261206T040000Z
-DTSTAMP:20261202T145227Z
-UID:G5vYZ_KgWoMQ2
-CATEGORIES:edm
-DESCRIPTION:https://www.ticketmaster.com/earlybirds-club-san-francisco-cal
- ifornia-12-05-2026/event/1C00653D7D47768F\nVenue: August Hall\nLocation: 4
- 20 Mason St\, San Francisco\, CA\nGenres: Music\, Dance/Electronic\, Amapi
- ano\nHost: LIVE NATION MUSIC\nCategories: edm\nSource: ticketmaster/music\
- n\nLadies leave your man at home! A dance party for women and gender-expan
- sive folks that have shit to do in the morning! For Disco\, Soul & Funk Ni
- ght\, our DJ is bringing the glitter\, groove\, horns\, basslines\, and fu
- ll-body joy of songs built to make people move Expect: DJ LadyRyan spinnin
- g disco classics\, soul anthems\, funk favorites\, and dance-floor legends
-  A judgment-free dance floor built on joy\, soul\, sparkle\, and connectio
- n Come solo\, with your crew\, in sequins\, fringe\, gold\, platforms\, or
-  whatever makes you feel joy Doors at 6pm\, done by 10pm 10% of ticket pro
- ceeds benefit the Susie Lee Legacy Fund\, supporting nonprofits that uplif
- t women\, gender-expansive people\, and communities that need it most Note
- : While we don?t police identity at the door\, we ask that everyone who pu
- rchases a ticket respects this as a safe space for women and gender-expans
- ive folks By purchasing tickets\, you consent to event photography and vid
- eo for promotional use. Age Restriction: 21 and Over
-LOCATION:420 Mason St\, San Francisco\, CA
-URL:https://www.ticketmaster.com/earlybirds-club-san-francisco-california-
- 12-05-2026/event/1C00653D7D47768F
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:JOHN SUMMIT - CTRL ESCAPE ARENA TOUR
 DTSTART:20261206T030000Z
 DTEND:20261206T050000Z
-DTSTAMP:20261202T145227Z
+DTSTAMP:20261203T191719Z
 UID:G5vYZ_5925f5N
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/john-summit-ctrl-escape-arena-tou
@@ -188,7 +124,7 @@ BEGIN:VEVENT
 SUMMARY:it's murph (18+)
 DTSTART:20261206T040000Z
 DTEND:20261206T060000Z
-DTSTAMP:20261202T145227Z
+DTSTAMP:20261203T191719Z
 UID:G5vYZ_88s7zuR
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/its-murph-18-san-francisco-califo
@@ -210,7 +146,7 @@ BEGIN:VEVENT
 SUMMARY:House of Heavy
 DTSTART:20261206T043000Z
 DTEND:20261206T063000Z
-DTSTAMP:20261202T145227Z
+DTSTAMP:20261203T191719Z
 UID:rZ7HnEZ1Afu84f
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/house-of-heavy-the-ritz-ticket
@@ -227,7 +163,7 @@ BEGIN:VEVENT
 SUMMARY:Slow Joy\, aWannabe\, Casino Youth
 DTSTART:20261207T023000Z
 DTEND:20261207T043000Z
-DTSTAMP:20261202T145227Z
+DTSTAMP:20261203T191719Z
 UID:rZ7HnEZ1AfCoPV
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/slow-joy-awannabe-casino-youth
@@ -242,7 +178,7 @@ BEGIN:VEVENT
 SUMMARY:RUSH: Fifty Something
 DTSTART:20261207T033000Z
 DTEND:20261207T053000Z
-DTSTAMP:20261202T145227Z
+DTSTAMP:20261203T191719Z
 UID:G5vYZbg9ir1-u
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/rush-fifty-something-san-jose-cal
@@ -266,7 +202,7 @@ BEGIN:VEVENT
 SUMMARY:Gracie Abrams: The Look at My Life Tour presented by Capital One
 DTSTART:20261207T040000Z
 DTEND:20261207T060000Z
-DTSTAMP:20261202T145227Z
+DTSTAMP:20261203T191719Z
 UID:G5vYZ_1UDxFhX
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/gracie-abrams-the-look-at-my-oakl
@@ -282,7 +218,7 @@ BEGIN:VEVENT
 SUMMARY:Alicia Villarreal - Bendita Locura Tour 2026
 DTSTART:20261207T040000Z
 DTEND:20261207T060000Z
-DTSTAMP:20261202T145227Z
+DTSTAMP:20261203T191719Z
 UID:G5vYZ_GEbY5kj
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/alicia-villarreal-bendita-locura-
@@ -298,7 +234,7 @@ BEGIN:VEVENT
 SUMMARY:Gracie Abrams: The Look at My Life Tour presented by Capital One
 DTSTART:20261208T040000Z
 DTEND:20261208T060000Z
-DTSTAMP:20261202T145227Z
+DTSTAMP:20261203T191719Z
 UID:G5vYZ_5mq0w7N
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/gracie-abrams-the-look-at-my-oakl
@@ -311,10 +247,23 @@ URL:https://www.ticketmaster.com/gracie-abrams-the-look-at-my-oakland-cali
  fornia-12-07-2026/event/1C0064BB9D932123
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Frost Children - DJ Set (21+ Event)
+DTSTART:20261209T060000Z
+DTEND:20261209T080000Z
+DTSTAMP:20261203T191719Z
+UID:Z7r9jZ1AAAsxe
+CATEGORIES:edm
+DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAAsxe\nVenue: 1015 
+ Folsom\nLocation: 1015 Folsom Street\, San Francisco\, CA\nGenres: Music\,
+  Pop\, Pop Rock\nCategories: edm\nSource: ticketmaster/music
+LOCATION:1015 Folsom Street\, San Francisco\, CA
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAsxe
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Jamey Johnson - Traveling Truebadour Tour
 DTSTART:20261210T040000Z
 DTEND:20261210T060000Z
-DTSTAMP:20261202T145227Z
+DTSTAMP:20261203T191719Z
 UID:G5vYZ_GkymCSV
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/jamey-johnson-traveling-truebadou
@@ -330,7 +279,7 @@ BEGIN:VEVENT
 SUMMARY:El Vez
 DTSTART:20261211T030000Z
 DTEND:20261211T050000Z
-DTSTAMP:20261202T145227Z
+DTSTAMP:20261203T191719Z
 UID:rZ7HnEZ1AfC7OV
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/el-vez-the-ritz-tickets/143848
@@ -344,7 +293,7 @@ BEGIN:VEVENT
 SUMMARY:Olivia Rodrigo: The Unraveled Tour
 DTSTART:20261212T030000Z
 DTEND:20261212T050000Z
-DTSTAMP:20261202T145227Z
+DTSTAMP:20261203T191719Z
 UID:G5vYZ_aMbKo0B
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour
@@ -361,7 +310,7 @@ BEGIN:VEVENT
 SUMMARY:The Slackers\, Monkey\, The Hellas
 DTSTART:20261212T030000Z
 DTEND:20261212T050000Z
-DTSTAMP:20261202T145227Z
+DTSTAMP:20261203T191719Z
 UID:rZ7HnEZ1A4veaK
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/the-slackers-monkey-the-hellas
@@ -376,7 +325,7 @@ BEGIN:VEVENT
 SUMMARY:THE FLAMIN' GROOVIES
 DTSTART:20261212T040000Z
 DTEND:20261212T060000Z
-DTSTAMP:20261202T145227Z
+DTSTAMP:20261203T191719Z
 UID:rZ7HnEZ1AfayOf
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/the-flamin-groovies-the-crepe-
@@ -392,7 +341,7 @@ SUMMARY:“Colors of India” Free Holiday Pop-Up Indian Food Fest + Dance
   Party (San José)
 DTSTART;TZID=America/Los_Angeles:20261212T170000
 DTEND;TZID=America/Los_Angeles:20261212T190000
-DTSTAMP:20261202T145227Z
+DTSTAMP:20261203T191719Z
 UID:funcheap-20261212-colorsofindiafreeholiday
 CATEGORIES:concert,free
 DESCRIPTION:https://sf.funcheap.com/colors-india-free-holiday-popup-indian
@@ -424,7 +373,7 @@ BEGIN:VEVENT
 SUMMARY:Suicide Silence\, Emmure\, AngelMaker\, Synestia
 DTSTART:20261213T020000Z
 DTEND:20261213T040000Z
-DTSTAMP:20261202T145227Z
+DTSTAMP:20261203T191719Z
 UID:rZ7HnEZ1Afa7O7
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/suicide-silence-emmure-angelma
@@ -440,7 +389,7 @@ BEGIN:VEVENT
 SUMMARY:Olivia Rodrigo: The Unraveled Tour
 DTSTART:20261213T030000Z
 DTEND:20261213T050000Z
-DTSTAMP:20261202T145227Z
+DTSTAMP:20261203T191719Z
 UID:G5vYZ_aMbfsP1
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour
@@ -457,7 +406,7 @@ BEGIN:VEVENT
 SUMMARY:Virtual Riot & Blanke - Far From Home Tour
 DTSTART:20261213T040000Z
 DTEND:20261213T060000Z
-DTSTAMP:20261202T145227Z
+DTSTAMP:20261203T191719Z
 UID:G5vYZ_uk9C1cy
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/virtual-riot-blanke-far-from-home
@@ -473,7 +422,7 @@ BEGIN:VEVENT
 SUMMARY:Silvestre Dangond - El Baile de Todos
 DTSTART:20261214T040000Z
 DTEND:20261214T060000Z
-DTSTAMP:20261202T145227Z
+DTSTAMP:20261203T191719Z
 UID:G5vYZ_8jd0kWO
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/silvestre-dangond-el-baile-de-tod
@@ -488,7 +437,7 @@ BEGIN:VEVENT
 SUMMARY:Victoria Monét: Frequency Of Love Tour
 DTSTART:20261218T050000Z
 DTEND:20261218T070000Z
-DTSTAMP:20261202T145227Z
+DTSTAMP:20261203T191719Z
 UID:G5vYZ_320sgVQ
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/victoria-monet-frequency-of-love-
@@ -506,7 +455,7 @@ BEGIN:VEVENT
 SUMMARY:Wang Leehom  The Best Place II World Tour
 DTSTART:20261220T040000Z
 DTEND:20261220T060000Z
-DTSTAMP:20261202T145227Z
+DTSTAMP:20261203T191719Z
 UID:G5vYZ_8KPzcMP
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/wang-leehom-the-best-place-ii-san
@@ -530,7 +479,7 @@ BEGIN:VEVENT
 SUMMARY:Divorced Dad Rock Night
 DTSTART:20261220T050000Z
 DTEND:20261220T070000Z
-DTSTAMP:20261202T145227Z
+DTSTAMP:20261203T191719Z
 UID:rZ7HnEZ1Afofo0
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/divorced-dad-rock-night-the-ri
@@ -553,7 +502,7 @@ BEGIN:VEVENT
 SUMMARY:29th Annual Dave Koz & Friends Christmas Tour 2026
 DTSTART:20261223T040000Z
 DTEND:20261223T060000Z
-DTSTAMP:20261202T145227Z
+DTSTAMP:20261203T191719Z
 UID:G5vYZ_CnBCS6b
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/29th-annual-dave-koz-friends-chri
@@ -569,7 +518,7 @@ BEGIN:VEVENT
 SUMMARY:Sunami
 DTSTART:20261227T023000Z
 DTEND:20261227T043000Z
-DTSTAMP:20261202T145227Z
+DTSTAMP:20261203T191719Z
 UID:G5vYZ_4dBauT9
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/sunami-san-jose-california-12-26-
@@ -584,7 +533,7 @@ BEGIN:VEVENT
 SUMMARY:ILLENIUM (18+)
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261202T145227Z
+DTSTAMP:20261203T191719Z
 UID:G5vYZ_Kj0LtB6
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -609,7 +558,7 @@ BEGIN:VEVENT
 SUMMARY:(((folkYEAH!))) Presents - The Lemon Twigs w/ Tchotchke
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261202T145227Z
+DTSTAMP:20261203T191719Z
 UID:rZ7HnEZ1AfugbV
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/folkyeah-presents-the-moes-all
@@ -645,7 +594,7 @@ BEGIN:VEVENT
 SUMMARY:Above & Beyond NYE - Celebrating 40 Years of 1015 - Ages 21+
 DTSTART:20270101T040000Z
 DTEND:20270101T060000Z
-DTSTAMP:20261202T145227Z
+DTSTAMP:20261203T191719Z
 UID:Z7r9jZ1AA7oJZ
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AA7oJZ\nVenue: 1015 
@@ -658,7 +607,7 @@ BEGIN:VEVENT
 SUMMARY:ILLENIUM (18+)
 DTSTART:20270101T040000Z
 DTEND:20270101T060000Z
-DTSTAMP:20261202T145227Z
+DTSTAMP:20261203T191719Z
 UID:G5vYZ_KjPaQe2
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -679,5 +628,30 @@ DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
 LOCATION:99 Grove Street\, San Francisco\, CA
 URL:https://www.ticketmaster.com/illenium-18-san-francisco-california-12-3
  1-2026/event/1C0065372525A08F
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ILLENIUM (18+)
+DTSTART:20270102T040000Z
+DTEND:20270102T060000Z
+DTSTAMP:20261203T191719Z
+UID:G5vYZ_KUqZNDV
+CATEGORIES:edm
+DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
+ nia-01-01-2027/event/1C00653D9D023EF4\nVenue: Bill Graham Civic Auditorium
+ \nLocation: 99 Grove Street\, San Francisco\, CA\nGenres: Music\, Dance/El
+ ectronic\, Amapiano\nHost: ANOTHER PLANET\nCategories: edm\nSource: ticket
+ master/music\n\nPlease be sure to select the lowest available price level 
+ first. There are a limited number of tickets available at each price level
+ . All price levels provide the same concert experience. All tickets for th
+ is show are general admission\, standing on floor level or seated upstairs
+  on a first come\, first serve basis. 18 & Over Only. A physical drivers l
+ icense or passport will be required for entry. Do not bring a photo or dig
+ ital copy. VIP Ticket Includes: preferred viewing\, exclusive VIP bar Ages
+  18+: 18 & Over Only. A physical drivers license or passport will be requi
+ red for entry. Do not bring a photo or digital copy. VIP Ticket Includes: 
+ preferred viewing\, exclusive VIP bar
+LOCATION:99 Grove Street\, San Francisco\, CA
+URL:https://www.ticketmaster.com/illenium-18-san-francisco-california-01-0
+ 1-2027/event/1C00653D9D023EF4
 END:VEVENT
 END:VCALENDAR
