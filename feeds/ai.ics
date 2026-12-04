@@ -5,47 +5,10 @@ X-WR-CALDESC:Kyros AI — ai events\, San Jose first.
 X-WR-CALNAME:Kyros AI
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-SUMMARY:Agentic Code Review Demo Night
-DTSTART:20261204T010000Z
-DTEND:20261204T040000Z
-DTSTAMP:20261203T191719Z
-UID:evt-VEi2piKx5Cw63l1
-CATEGORIES:ai
-DESCRIPTION:https://lu.ma/posthog-review-demos\nLocation: San Francisco\, 
- CA\nHost: PostHog\nCategories: ai\nSource: luma-html/san-francisco
-LOCATION:San Francisco\, CA
-URL:https://lu.ma/posthog-review-demos
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Physical AI Networking and Launch Party - General Intelligence Lab
- s
-DTSTART:20261204T010000Z
-DTEND:20261204T040000Z
-DTSTAMP:20261203T191719Z
-UID:evt-MVmb4ZrULijvV6p
-CATEGORIES:ai
-DESCRIPTION:https://lu.ma/gin14akr\nLocation: San Francisco\, CA\nHost: Ge
- neral Intelligence Labs\nCategories: ai\nSource: luma-html/san-francisco
-LOCATION:San Francisco\, CA
-URL:https://lu.ma/gin14akr
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Punk Software Hack Night: AI for Consumer Rights
-DTSTART:20261204T020000Z
-DTEND:20261204T060000Z
-DTSTAMP:20261203T191719Z
-UID:evt-tDfWPwT8LPDnW8S
-CATEGORIES:ai,concert
-DESCRIPTION:https://lu.ma/l1pe09it\nLocation: San Francisco\, CA\nHost: Im
- bue Events\nCategories: ai\, concert\nSource: luma-html/san-francisco
-LOCATION:San Francisco\, CA
-URL:https://lu.ma/l1pe09it
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:San Francisco | Claude Community x Release Before Ready
 DTSTART:20261205T170000Z
 DTEND:20261206T050000Z
-DTSTAMP:20261203T191719Z
+DTSTAMP:20261204T124855Z
 UID:evt-3bQw2UAWnHghTh0
 CATEGORIES:ai
 DESCRIPTION:https://lu.ma/clauderbr\nLocation: San Francisco\, CA\nHost: C
@@ -57,12 +20,36 @@ BEGIN:VEVENT
 SUMMARY:San Francisco Claude Meetup | Physical AI for Science Demo Night
 DTSTART:20261206T003000Z
 DTEND:20261206T030000Z
-DTSTAMP:20261203T191719Z
+DTSTAMP:20261204T124855Z
 UID:evt-pDX51oAO5bAquFR
 CATEGORIES:ai
 DESCRIPTION:https://lu.ma/claude-9us2\nLocation: San Francisco\, CA\nHost:
   Claude Community Events\nCategories: ai\nSource: luma-html/san-francisco
 LOCATION:San Francisco\, CA
 URL:https://lu.ma/claude-9us2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Degrees of Freedom: Embodied AI Builders Night @ Mission Robotics
+DTSTART:20261208T020000Z
+DTEND:20261208T050000Z
+DTSTAMP:20261204T124855Z
+UID:evt-ys4jOrhHZ61KCEU
+CATEGORIES:ai
+DESCRIPTION:https://lu.ma/mission-khoj\nLocation: San Francisco\, CA\nHost
+ : Mission Robotics\nCategories: ai\nSource: luma-html/san-francisco
+LOCATION:San Francisco\, CA
+URL:https://lu.ma/mission-khoj
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Building with Jev: Applied AI at EliseAI & TypeSafe AI
+DTSTART:20261208T020000Z
+DTEND:20261208T043000Z
+DTSTAMP:20261204T124855Z
+UID:evt-Aqo9doxD7sniOHd
+CATEGORIES:ai
+DESCRIPTION:https://lu.ma/ach582pi\nLocation: San Francisco\, CA\nHost: El
+ iseAI\nCategories: ai\nSource: luma-html/san-francisco
+LOCATION:San Francisco\, CA
+URL:https://lu.ma/ach582pi
 END:VEVENT
 END:VCALENDAR
