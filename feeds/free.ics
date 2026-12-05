@@ -5,46 +5,10 @@ X-WR-CALDESC:Kyros Free — free events\, San Jose first.
 X-WR-CALNAME:Kyros Free
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-SUMMARY:East Bay Open Studios at Frank Bette Center for the Arts
-DTSTART;TZID=America/Los_Angeles:20261205T110000
-DTEND;TZID=America/Los_Angeles:20261205T170000
-DTSTAMP:20261205T151042Z
-UID:funcheap-20261205-eastbayopenstudiosatfran
-CATEGORIES:community,free
-DESCRIPTION:https://sf.funcheap.com/east-bay-open-studios-frank-bette-cent
- er-arts/\nLocation: east bay\nPrice: Free\nCategories: community\, free\nS
- ource: funcheap/east-bay\n\nMeet local artists and explore work by Rebecca
-  Silvers\, Marissa Caputo\, Alla Anew and Wenda Pyman at Frank Bette Cente
- r for the Arts. Visit during East Bay Open Studios on December 5–6 and D
- ecember 12–13\, 2026\, 11 a.m.–5 p.m. A reception will be held Saturda
- y\, December 12\, 3–5 p.m. Free and open to all. 1601 Paru Street\, Alam
- eda\, CA 94501 Graphic courtesy of Frank Bette Center for the Arts.
-LOCATION:east bay
-URL:https://sf.funcheap.com/east-bay-open-studios-frank-bette-center-arts/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:One-Day-Only Goorin Bros. HQ Holiday Hat Shop w/ Rare Finds (SF)
-DTSTART;TZID=America/Los_Angeles:20261205T110000
-DTEND;TZID=America/Los_Angeles:20261205T170000
-DTSTAMP:20261205T151042Z
-UID:funcheap-20261205-onedayonlygoorinbroshqho
-CATEGORIES:free
-DESCRIPTION:https://sf.funcheap.com/onedayonly-goorin-bros-hq-holiday-hat-
- shop-rare-finds-sf/\nLocation: san francisco\nPrice: Free\nCategories: fre
- e\nSource: funcheap/san-francisco\n\nGoorin Bros. opens its Mission HQ for
-  one day only. Shop rare Goorin hats and products you won’t find online\
- , pick up holiday gifts\, and hang out with coffee\, cookies\, and live mu
- sic. Family-run hatmakers since 1895 in San Francisco. Free and open to th
- e public. Sat\, Dec 5\, 11 AM–5 PM\, 583 Shotwell St\, SF.
-LOCATION:san francisco
-URL:https://sf.funcheap.com/onedayonly-goorin-bros-hq-holiday-hat-shop-rar
- e-finds-sf/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Gospel and Giggles\, Free Family Comedy Night in Oakland
 DTSTART;TZID=America/Los_Angeles:20261205T180000
 DTEND;TZID=America/Los_Angeles:20261205T200000
-DTSTAMP:20261205T151042Z
+DTSTAMP:20261205T234826Z
 UID:funcheap-20261205-gospelandgigglesfreefami
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/gospel-giggles-free-family-comedy-nigh
@@ -65,7 +29,7 @@ BEGIN:VEVENT
 SUMMARY:East Bay Open Studios 2026 (Dec 5-13)
 DTSTART;TZID=America/Los_Angeles:20261205T190000
 DTEND;TZID=America/Los_Angeles:20261205T210000
-DTSTAMP:20261205T151042Z
+DTSTAMP:20261205T234826Z
 UID:funcheap-20261205-eastbayopenstudios2026de
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/east-bay-open-studios-2026-dec-513/\nV
@@ -94,7 +58,7 @@ BEGIN:VEVENT
 SUMMARY:Free 2026 East Bay Open Studios: 200+ Artists (Dec 5-6 + 12-13)
 DTSTART;TZID=America/Los_Angeles:20261205T190000
 DTEND;TZID=America/Los_Angeles:20261205T210000
-DTSTAMP:20261205T151042Z
+DTSTAMP:20261205T234826Z
 UID:funcheap-20261205-free2026eastbayopenstudi
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/free-2026-east-bay-open-studios-200-ar
@@ -125,7 +89,7 @@ BEGIN:VEVENT
 SUMMARY:SF Neo-Futurists Holiday Market 2026
 DTSTART;TZID=America/Los_Angeles:20261206T190000
 DTEND;TZID=America/Los_Angeles:20261206T210000
-DTSTAMP:20261205T151042Z
+DTSTAMP:20261205T234826Z
 UID:funcheap-20261206-sfneofuturistsholidaymar
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/sf-neofuturists-holiday-market/\nLocat
@@ -146,7 +110,7 @@ BEGIN:VEVENT
 SUMMARY:Free “Standout” Documentary Screening + Director Q&A (SF)
 DTSTART;TZID=America/Los_Angeles:20261207T190000
 DTEND;TZID=America/Los_Angeles:20261207T210000
-DTSTAMP:20261205T151042Z
+DTSTAMP:20261205T234826Z
 UID:funcheap-20261207-freestandoutdocumentarys
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/free-standout-documentary-screening-di
@@ -168,7 +132,7 @@ BEGIN:VEVENT
 SUMMARY:THE FLAMIN' GROOVIES
 DTSTART:20261212T040000Z
 DTEND:20261212T060000Z
-DTSTAMP:20261205T151042Z
+DTSTAMP:20261205T234826Z
 UID:rZ7HnEZ1AfayOf
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/the-flamin-groovies-the-crepe-
@@ -184,7 +148,7 @@ SUMMARY:“Colors of India” Free Holiday Pop-Up Indian Food Fest + Dance
   Party (San José)
 DTSTART;TZID=America/Los_Angeles:20261212T170000
 DTEND;TZID=America/Los_Angeles:20261212T190000
-DTSTAMP:20261205T151042Z
+DTSTAMP:20261205T234826Z
 UID:funcheap-20261212-colorsofindiafreeholiday
 CATEGORIES:concert,free
 DESCRIPTION:https://sf.funcheap.com/colors-india-free-holiday-popup-indian
@@ -213,11 +177,65 @@ URL:https://sf.funcheap.com/colors-india-free-holiday-popup-indian-food-fe
  st-dance-party-san-jos/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Daine/ Eilish Constance
+DTSTART:20261213T040000Z
+DTEND:20261213T060000Z
+DTSTAMP:20261205T234826Z
+UID:rZ7HnEZ1A4ZYPS
+CATEGORIES:concert,free
+DESCRIPTION:https://www.ticketweb.com/event/daine-eilish-constance-neck-of
+ -the-woods-tickets/15030973\nVenue: Neck of the Woods\nLocation: 406 Cleme
+ nt St\, San Francisco\, CA\nPrice: Free\nGenres: Music\, Pop\nCategories: 
+ concert\, free\nSource: ticketmaster/music\n\nThrowin' Bo's Presents: Dain
+ e Eilish Constance Saturday Decemeber 12th 2026 Neck of the Woods 406 Clem
+ ent St San Francisco\, CA 94118 $20 in adv $25 at the door Doors at 7pm AL
+ L AGES
+LOCATION:406 Clement St\, San Francisco\, CA
+URL:https://www.ticketweb.com/event/daine-eilish-constance-neck-of-the-woo
+ ds-tickets/15030973
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:KATYA! A Holiday Spectacular
+DTSTART:20261213T040000Z
+DTEND:20261213T060000Z
+DTSTAMP:20261205T234826Z
+UID:rZ7HnEZ1Af13e7
+CATEGORIES:concert,free
+DESCRIPTION:https://www.ticketweb.com/event/katya-a-holiday-spectacular-fe
+ insteins-at-the-nikko-tickets/14292084\nVenue: Feinstein's at The Nikko\nL
+ ocation: 222 Mason Street\, San Francisco\, CA\nPrice: Free\nGenres: Music
+ \, Other\nCategories: concert\, free\nSource: ticketmaster/music\n\nTIX AV
+ AILABLE FOR FRIDAY DECEMBER 11TH: CLICK HERE KATYA\, A HOLIDAY SPECTACULAR
+ \, one of San Francisco's most beloved and cherished holiday traditions\, 
+ returns for an unprecedented 19th year as the Countess Katya Smirnoff-Skyy
+  makes her annual swoop down Feinstein's chimney with a bag -- Birkin\, of
+  course -- brimming with madcap melodies and mirth\, with songs ranging fr
+ om classic holiday fare to full-on disco Klezmer lunacy. Certified by Sant
+ a himself as expert when it comes to making the Yuletide gay and fueled wi
+ th freely flowing cocktails\, join your Auntie Katya for an evening guaran
+ teed to fill you and yours with the intoxicating joy of the holiday season
+ ! TikTok & Instagram: @Katya-Smirnoffskyy What You Need to Know We have pa
+ rtnered with the Mason / O'Farrell garage\, located 1/2-block across the s
+ treet from Hotel Nikko with entrances on both Mason and O'Farrell. They of
+ fer Feinstein's patrons a validated rate of $15 for five-hours of parking 
+ when your ticket is stamped by a Feinstein's host! There are no refunds or
+  exchanges except in specific circumstance. Please email Feinsteins@hoteni
+ kkosf.com with questions. We charge $10 for ticket exchanges to a differen
+ t day of a specific performers run\, if exchanging for another time we wil
+ l issue a refund to you\, we do not transfer OR store credit\, either the 
+ value of tickets or actual tickets\, To exchange your ticket: Please "purc
+ hase" the amount of tickets you need to exchange. Once completed\, your or
+ iginal order will be excha
+LOCATION:222 Mason Street\, San Francisco\, CA
+URL:https://www.ticketweb.com/event/katya-a-holiday-spectacular-feinsteins
+ -at-the-nikko-tickets/14292084
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Patchwork Show Makers Market & Community Festival (Jack London Squ
  are)
 DTSTART;TZID=America/Los_Angeles:20261212T230000
 DTEND;TZID=America/Los_Angeles:20261213T170000
-DTSTAMP:20261205T151042Z
+DTSTAMP:20261205T234826Z
 UID:funcheap-20261212-patchworkshowmakersmarke
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/patchwork-show-makers-market-community
@@ -248,7 +266,7 @@ BEGIN:VEVENT
 SUMMARY:(((folkYEAH!))) Presents - The Lemon Twigs w/ Tchotchke
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261205T151042Z
+DTSTAMP:20261205T234826Z
 UID:rZ7HnEZ1AfugbV
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/folkyeah-presents-the-moes-all
@@ -284,7 +302,7 @@ BEGIN:VEVENT
 SUMMARY:San Francisco New Year’s Eve Fireworks at Midnight (2026/2027)
 DTSTART;TZID=America/Los_Angeles:20261231T235900
 DTEND;TZID=America/Los_Angeles:20270101T233000
-DTSTAMP:20261205T151042Z
+DTSTAMP:20261205T234826Z
 UID:funcheap-20261231-sanfrancisconewyearsevef
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/san-francisco-new-years-eve-fireworks/
