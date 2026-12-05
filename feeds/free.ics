@@ -8,7 +8,7 @@ BEGIN:VEVENT
 SUMMARY:Free Holiday Market w/ 40+ SF Makers (Gap Inc. Headquarters)
 DTSTART;TZID=America/Los_Angeles:20261204T170000
 DTEND;TZID=America/Los_Angeles:20261204T200000
-DTSTAMP:20261204T124855Z
+DTSTAMP:20261205T003610Z
 UID:funcheap-20261204-freeholidaymarketw40sfma
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/free-holiday-market-40-sf-makers-gap-h
@@ -28,7 +28,7 @@ BEGIN:VEVENT
 SUMMARY:LIFE OF THE PARTY - Oakland's Top First Friday Party!
 DTSTART:20261205T060000Z
 DTEND:20261205T080000Z
-DTSTAMP:20261204T124855Z
+DTSTAMP:20261205T003610Z
 UID:rZ7HnEZ1Af-VjN
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/life-of-the-party-crybaby-tick
@@ -52,7 +52,7 @@ BEGIN:VEVENT
 SUMMARY:East Bay Open Studios at Frank Bette Center for the Arts
 DTSTART;TZID=America/Los_Angeles:20261205T110000
 DTEND;TZID=America/Los_Angeles:20261205T170000
-DTSTAMP:20261204T124855Z
+DTSTAMP:20261205T003610Z
 UID:funcheap-20261205-eastbayopenstudiosatfran
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/east-bay-open-studios-frank-bette-cent
@@ -67,10 +67,31 @@ LOCATION:east bay
 URL:https://sf.funcheap.com/east-bay-open-studios-frank-bette-center-arts/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Gospel and Giggles\, Free Family Comedy Night in Oakland
+DTSTART;TZID=America/Los_Angeles:20261205T180000
+DTEND;TZID=America/Los_Angeles:20261205T200000
+DTSTAMP:20261205T003610Z
+UID:funcheap-20261205-gospelandgigglesfreefami
+CATEGORIES:community,free
+DESCRIPTION:https://sf.funcheap.com/gospel-giggles-free-family-comedy-nigh
+ t-oakland/\nLocation: east bay\nPrice: Free\nCategories: community\, free\
+ nSource: funcheap/east-bay\n\nBelieve Radio Bay Area (BELR-ST)\, the Bay A
+ rea gospel station monitored by Mediabase and a part of the Luminate data 
+ network\, invites families across Oakland and the East Bay to Gospel and G
+ iggles\, a free family comedy night on Saturday\, December 5\, 2026 at 6:0
+ 0 PM at 408 West MacArthur Boulevard in Oakland. Hosted by J-Red\, with Bi
+ shop L. Lawrence Brandon and comedians Ricco Da Great\, Percy Mae\, and Tr
+ istan Johnson. Admission is free. Listen to Believe Radio Bay Area and fin
+ d station news\, shows\, and events at believeradiobayarea.com.
+LOCATION:east bay
+URL:https://sf.funcheap.com/gospel-giggles-free-family-comedy-night-oaklan
+ d/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:East Bay Open Studios 2026 (Dec 5-13)
 DTSTART;TZID=America/Los_Angeles:20261205T190000
 DTEND;TZID=America/Los_Angeles:20261205T210000
-DTSTAMP:20261204T124855Z
+DTSTAMP:20261205T003610Z
 UID:funcheap-20261205-eastbayopenstudios2026de
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/east-bay-open-studios-2026-dec-513/\nV
@@ -99,7 +120,7 @@ BEGIN:VEVENT
 SUMMARY:Free 2026 East Bay Open Studios: 200+ Artists (Dec 5-6 + 12-13)
 DTSTART;TZID=America/Los_Angeles:20261205T190000
 DTEND;TZID=America/Los_Angeles:20261205T210000
-DTSTAMP:20261204T124855Z
+DTSTAMP:20261205T003610Z
 UID:funcheap-20261205-free2026eastbayopenstudi
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/free-2026-east-bay-open-studios-200-ar
@@ -127,56 +148,32 @@ URL:https://sf.funcheap.com/free-2026-east-bay-open-studios-200-artists-de
  c-56-1213-2/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:San Francisco Clothing Swap in 18\,000 sqft Industrial Space (SoMa
- )
-DTSTART;TZID=America/Los_Angeles:20261205T190000
-DTEND;TZID=America/Los_Angeles:20261205T210000
-DTSTAMP:20261204T124855Z
-UID:funcheap-20261205-sanfranciscoclothingswap
+SUMMARY:Free “Standout” Documentary Screening + Director Q&A (SF)
+DTSTART;TZID=America/Los_Angeles:20261207T190000
+DTEND;TZID=America/Los_Angeles:20261207T210000
+DTSTAMP:20261205T003610Z
+UID:funcheap-20261207-freestandoutdocumentarys
 CATEGORIES:community,free
-DESCRIPTION:https://sf.funcheap.com/san-francisco-clothing-swap-18000-sqft
- -industrial-space-soma/\nLocation: san francisco\nPrice: Free\nCategories:
-  community\, free\nSource: funcheap/san-francisco\n\nJoin us on December 5
-  in SoMa for a free\, community-driven San Francisco Clothing Swap focused
-  on circular fashion\, sustainability\, and meeting new people! Bring clot
- hes you’re ready to pass along and discover new-to-you pieces from other
-  attendees\, all while helping extend the life of clothing and keep great 
- items in circulation. The event will take place in an 18\,000-square-foot 
- industrial space and will also feature a handful of sustainability- and fa
- shion-focused brand activations\, giveaways \, and other experiences throu
- ghout the day. Whether you’re an avid thrifter or just looking to refres
- h your closet in a more sustainable way\, the goal is simple: trade clothe
- s\, meet people\, and give your wardrobe a second life.
+DESCRIPTION:https://sf.funcheap.com/free-standout-documentary-screening-di
+ rector-qa-sf/\nLocation: san francisco\nPrice: Free\nCategories: community
+ \, free\nSource: funcheap/san-francisco\n\nSTANDOUT: THE BEN KJAR STORY Mo
+ nday\, December 7 • 7:00 PM New People Cinema 1746 Post Street\, San Fra
+ ncisco Followed by a Q&A with Director Tanner Christensen and DP T.C. Chri
+ stensen\, ASC. Synopsis: Born with a severe facial difference\, a determin
+ ed young man faces overwhelming obstacles preventing him from living an or
+ dinary life. Refusing to be limited by his appearance\, he defies medical 
+ advice and attempts to become a world-champion wrestler. RSVP : https://fo
+ rms.gle/xVShynSmhFSRzZJT9 Film website and trailer: https://standoutfilm.c
+ om
 LOCATION:san francisco
-URL:https://sf.funcheap.com/san-francisco-clothing-swap-18000-sqft-industr
- ial-space-soma/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:SF Neo-Futurists Holiday Market 2026
-DTSTART;TZID=America/Los_Angeles:20261206T190000
-DTEND;TZID=America/Los_Angeles:20261206T210000
-DTSTAMP:20261204T124855Z
-UID:funcheap-20261206-sfneofuturistsholidaymar
-CATEGORIES:community,free
-DESCRIPTION:https://sf.funcheap.com/sf-neofuturists-holiday-market/\nLocat
- ion: san francisco\nPrice: Free\nCategories: community\, free\nSource: fun
- cheap/san-francisco\n\nJoin critically-acclaimed local performance art wei
- rdos The SF Neo-Futurists for a day of art\, food\, FREE live music\, game
- s\, prizes\, tarot readings\, photo booth\, and more! Prizes include props
-  from our shows and other goodies and services donated by our community! M
- usic will be performed by Pussy Whipped\, Wb Pr*s*nc*\, and Peat Fire. It
- ’s going to be a fun-filled day while supporting our cause! SF Neo-Futur
- ists Holiday Market 2026 Sunday\, December 6\, 2026 | 2p 2727 California S
- treet\, Berkeley All ages View this post on Instagram A post shared by San
-  Francisco Neo-Futurists (@sfneofuturists)
-LOCATION:san francisco
-URL:https://sf.funcheap.com/sf-neofuturists-holiday-market/
+URL:https://sf.funcheap.com/free-standout-documentary-screening-director-q
+ a-sf/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:THE FLAMIN' GROOVIES
 DTSTART:20261212T040000Z
 DTEND:20261212T060000Z
-DTSTAMP:20261204T124855Z
+DTSTAMP:20261205T003610Z
 UID:rZ7HnEZ1AfayOf
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/the-flamin-groovies-the-crepe-
@@ -192,7 +189,7 @@ SUMMARY:“Colors of India” Free Holiday Pop-Up Indian Food Fest + Dance
   Party (San José)
 DTSTART;TZID=America/Los_Angeles:20261212T170000
 DTEND;TZID=America/Los_Angeles:20261212T190000
-DTSTAMP:20261204T124855Z
+DTSTAMP:20261205T003610Z
 UID:funcheap-20261212-colorsofindiafreeholiday
 CATEGORIES:concert,free
 DESCRIPTION:https://sf.funcheap.com/colors-india-free-holiday-popup-indian
@@ -225,7 +222,7 @@ SUMMARY:Patchwork Show Makers Market & Community Festival (Jack London Squ
  are)
 DTSTART;TZID=America/Los_Angeles:20261212T230000
 DTEND;TZID=America/Los_Angeles:20261213T170000
-DTSTAMP:20261204T124855Z
+DTSTAMP:20261205T003610Z
 UID:funcheap-20261212-patchworkshowmakersmarke
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/patchwork-show-makers-market-community
@@ -256,7 +253,7 @@ BEGIN:VEVENT
 SUMMARY:(((folkYEAH!))) Presents - The Lemon Twigs w/ Tchotchke
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261204T124855Z
+DTSTAMP:20261205T003610Z
 UID:rZ7HnEZ1AfugbV
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/folkyeah-presents-the-moes-all
@@ -292,7 +289,7 @@ BEGIN:VEVENT
 SUMMARY:San Francisco New Year’s Eve Fireworks at Midnight (2026/2027)
 DTSTART;TZID=America/Los_Angeles:20261231T235900
 DTEND;TZID=America/Los_Angeles:20270101T233000
-DTSTAMP:20261204T124855Z
+DTSTAMP:20261205T003610Z
 UID:funcheap-20261231-sanfrancisconewyearsevef
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/san-francisco-new-years-eve-fireworks/
