@@ -5,54 +5,10 @@ X-WR-CALDESC:Kyros Free — free events\, San Jose first.
 X-WR-CALNAME:Kyros Free
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-SUMMARY:Free Holiday Market w/ 40+ SF Makers (Gap Inc. Headquarters)
-DTSTART;TZID=America/Los_Angeles:20261204T170000
-DTEND;TZID=America/Los_Angeles:20261204T200000
-DTSTAMP:20261205T003610Z
-UID:funcheap-20261204-freeholidaymarketw40sfma
-CATEGORIES:community,free
-DESCRIPTION:https://sf.funcheap.com/free-holiday-market-40-sf-makers-gap-h
- eadquarters/\nLocation: san francisco\nPrice: Free\nCategories: community\
- , free\nSource: funcheap/san-francisco\n\nShop with purpose\, discover uni
- que handcrafted goods\, and support San Francisco’s vibrant creative com
- munity this holiday season. Nest and Gap Inc. are teaming up to host their
-  third annual Holiday Market\, an opportunity to shop and craft with 40+ l
- ocal makers\, artists\, and creative entrepreneurs. Join us in celebrating
-  the creative spirit of San Francisco! We’ll See You There December 4 | 
- 5 PM – 8 PM December 5 | 10 AM – 5 PM
-LOCATION:san francisco
-URL:https://sf.funcheap.com/free-holiday-market-40-sf-makers-gap-headquart
- ers/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:LIFE OF THE PARTY - Oakland's Top First Friday Party!
-DTSTART:20261205T060000Z
-DTEND:20261205T080000Z
-DTSTAMP:20261205T003610Z
-UID:rZ7HnEZ1Af-VjN
-CATEGORIES:concert,free
-DESCRIPTION:https://www.ticketweb.com/event/life-of-the-party-crybaby-tick
- ets/14874723\nVenue: Crybaby\nLocation: 1928 Telegraph Ave\, Oakland\, CA\
- nPrice: Free\nGenres: Music\, Hip-Hop/Rap\nCategories: concert\, free\nSou
- rce: ticketmaster/music\n\nOakland First Friday!Hip-Hop | Turnt Up Rap | C
- lub Bangers | Hyphy | and more First Fridays and LIFE OF THE PARTY go hand
-  and hand\, lit vibes\, good drinks and vibes! The life of the party is wh
- ere you want to be at\, on Oakland First Fridays! Turnt sets\, curated sla
- ps by local DJs\, and a hype dance floor! On the Decks: TBA Free entry for
-  first hour 5 with RSVP. Ticket prices increase at doors. Don't sleep! Hap
- py hour drink specials for the first hour :) 21+ | Doors @ 10pm This event
-  is 21 and over. Any ticket holder unable to present valid identification 
- indicating that they are at least 21 years of age will not be admitted to 
- this event\, and will not be eligible for a refund.
-LOCATION:1928 Telegraph Ave\, Oakland\, CA
-URL:https://www.ticketweb.com/event/life-of-the-party-crybaby-tickets/1487
- 4723
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:East Bay Open Studios at Frank Bette Center for the Arts
 DTSTART;TZID=America/Los_Angeles:20261205T110000
 DTEND;TZID=America/Los_Angeles:20261205T170000
-DTSTAMP:20261205T003610Z
+DTSTAMP:20261205T151042Z
 UID:funcheap-20261205-eastbayopenstudiosatfran
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/east-bay-open-studios-frank-bette-cent
@@ -67,10 +23,28 @@ LOCATION:east bay
 URL:https://sf.funcheap.com/east-bay-open-studios-frank-bette-center-arts/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:One-Day-Only Goorin Bros. HQ Holiday Hat Shop w/ Rare Finds (SF)
+DTSTART;TZID=America/Los_Angeles:20261205T110000
+DTEND;TZID=America/Los_Angeles:20261205T170000
+DTSTAMP:20261205T151042Z
+UID:funcheap-20261205-onedayonlygoorinbroshqho
+CATEGORIES:free
+DESCRIPTION:https://sf.funcheap.com/onedayonly-goorin-bros-hq-holiday-hat-
+ shop-rare-finds-sf/\nLocation: san francisco\nPrice: Free\nCategories: fre
+ e\nSource: funcheap/san-francisco\n\nGoorin Bros. opens its Mission HQ for
+  one day only. Shop rare Goorin hats and products you won’t find online\
+ , pick up holiday gifts\, and hang out with coffee\, cookies\, and live mu
+ sic. Family-run hatmakers since 1895 in San Francisco. Free and open to th
+ e public. Sat\, Dec 5\, 11 AM–5 PM\, 583 Shotwell St\, SF.
+LOCATION:san francisco
+URL:https://sf.funcheap.com/onedayonly-goorin-bros-hq-holiday-hat-shop-rar
+ e-finds-sf/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Gospel and Giggles\, Free Family Comedy Night in Oakland
 DTSTART;TZID=America/Los_Angeles:20261205T180000
 DTEND;TZID=America/Los_Angeles:20261205T200000
-DTSTAMP:20261205T003610Z
+DTSTAMP:20261205T151042Z
 UID:funcheap-20261205-gospelandgigglesfreefami
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/gospel-giggles-free-family-comedy-nigh
@@ -91,7 +65,7 @@ BEGIN:VEVENT
 SUMMARY:East Bay Open Studios 2026 (Dec 5-13)
 DTSTART;TZID=America/Los_Angeles:20261205T190000
 DTEND;TZID=America/Los_Angeles:20261205T210000
-DTSTAMP:20261205T003610Z
+DTSTAMP:20261205T151042Z
 UID:funcheap-20261205-eastbayopenstudios2026de
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/east-bay-open-studios-2026-dec-513/\nV
@@ -120,7 +94,7 @@ BEGIN:VEVENT
 SUMMARY:Free 2026 East Bay Open Studios: 200+ Artists (Dec 5-6 + 12-13)
 DTSTART;TZID=America/Los_Angeles:20261205T190000
 DTEND;TZID=America/Los_Angeles:20261205T210000
-DTSTAMP:20261205T003610Z
+DTSTAMP:20261205T151042Z
 UID:funcheap-20261205-free2026eastbayopenstudi
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/free-2026-east-bay-open-studios-200-ar
@@ -148,10 +122,31 @@ URL:https://sf.funcheap.com/free-2026-east-bay-open-studios-200-artists-de
  c-56-1213-2/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:SF Neo-Futurists Holiday Market 2026
+DTSTART;TZID=America/Los_Angeles:20261206T190000
+DTEND;TZID=America/Los_Angeles:20261206T210000
+DTSTAMP:20261205T151042Z
+UID:funcheap-20261206-sfneofuturistsholidaymar
+CATEGORIES:community,free
+DESCRIPTION:https://sf.funcheap.com/sf-neofuturists-holiday-market/\nLocat
+ ion: san francisco\nPrice: Free\nCategories: community\, free\nSource: fun
+ cheap/san-francisco\n\nJoin critically-acclaimed local performance art wei
+ rdos The SF Neo-Futurists for a day of art\, food\, FREE live music\, game
+ s\, prizes\, tarot readings\, photo booth\, and more! Prizes include props
+  from our shows and other goodies and services donated by our community! M
+ usic will be performed by Pussy Whipped\, Wb Pr*s*nc*\, and Peat Fire. It
+ ’s going to be a fun-filled day while supporting our cause! SF Neo-Futur
+ ists Holiday Market 2026 Sunday\, December 6\, 2026 | 2p 2727 California S
+ treet\, Berkeley All ages View this post on Instagram A post shared by San
+  Francisco Neo-Futurists (@sfneofuturists)
+LOCATION:san francisco
+URL:https://sf.funcheap.com/sf-neofuturists-holiday-market/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Free “Standout” Documentary Screening + Director Q&A (SF)
 DTSTART;TZID=America/Los_Angeles:20261207T190000
 DTEND;TZID=America/Los_Angeles:20261207T210000
-DTSTAMP:20261205T003610Z
+DTSTAMP:20261205T151042Z
 UID:funcheap-20261207-freestandoutdocumentarys
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/free-standout-documentary-screening-di
@@ -173,7 +168,7 @@ BEGIN:VEVENT
 SUMMARY:THE FLAMIN' GROOVIES
 DTSTART:20261212T040000Z
 DTEND:20261212T060000Z
-DTSTAMP:20261205T003610Z
+DTSTAMP:20261205T151042Z
 UID:rZ7HnEZ1AfayOf
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/the-flamin-groovies-the-crepe-
@@ -189,7 +184,7 @@ SUMMARY:“Colors of India” Free Holiday Pop-Up Indian Food Fest + Dance
   Party (San José)
 DTSTART;TZID=America/Los_Angeles:20261212T170000
 DTEND;TZID=America/Los_Angeles:20261212T190000
-DTSTAMP:20261205T003610Z
+DTSTAMP:20261205T151042Z
 UID:funcheap-20261212-colorsofindiafreeholiday
 CATEGORIES:concert,free
 DESCRIPTION:https://sf.funcheap.com/colors-india-free-holiday-popup-indian
@@ -222,7 +217,7 @@ SUMMARY:Patchwork Show Makers Market & Community Festival (Jack London Squ
  are)
 DTSTART;TZID=America/Los_Angeles:20261212T230000
 DTEND;TZID=America/Los_Angeles:20261213T170000
-DTSTAMP:20261205T003610Z
+DTSTAMP:20261205T151042Z
 UID:funcheap-20261212-patchworkshowmakersmarke
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/patchwork-show-makers-market-community
@@ -253,7 +248,7 @@ BEGIN:VEVENT
 SUMMARY:(((folkYEAH!))) Presents - The Lemon Twigs w/ Tchotchke
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261205T003610Z
+DTSTAMP:20261205T151042Z
 UID:rZ7HnEZ1AfugbV
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/folkyeah-presents-the-moes-all
@@ -289,7 +284,7 @@ BEGIN:VEVENT
 SUMMARY:San Francisco New Year’s Eve Fireworks at Midnight (2026/2027)
 DTSTART;TZID=America/Los_Angeles:20261231T235900
 DTEND;TZID=America/Los_Angeles:20270101T233000
-DTSTAMP:20261205T003610Z
+DTSTAMP:20261205T151042Z
 UID:funcheap-20261231-sanfrancisconewyearsevef
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/san-francisco-new-years-eve-fireworks/
