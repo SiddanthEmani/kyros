@@ -5,91 +5,10 @@ X-WR-CALDESC:Kyros Free — free events\, San Jose first.
 X-WR-CALNAME:Kyros Free
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-SUMMARY:Gospel and Giggles\, Free Family Comedy Night in Oakland
-DTSTART;TZID=America/Los_Angeles:20261205T180000
-DTEND;TZID=America/Los_Angeles:20261205T200000
-DTSTAMP:20261205T234826Z
-UID:funcheap-20261205-gospelandgigglesfreefami
-CATEGORIES:community,free
-DESCRIPTION:https://sf.funcheap.com/gospel-giggles-free-family-comedy-nigh
- t-oakland/\nLocation: east bay\nPrice: Free\nCategories: community\, free\
- nSource: funcheap/east-bay\n\nBelieve Radio Bay Area (BELR-ST)\, the Bay A
- rea gospel station monitored by Mediabase and a part of the Luminate data 
- network\, invites families across Oakland and the East Bay to Gospel and G
- iggles\, a free family comedy night on Saturday\, December 5\, 2026 at 6:0
- 0 PM at 408 West MacArthur Boulevard in Oakland. Hosted by J-Red\, with Bi
- shop L. Lawrence Brandon and comedians Ricco Da Great\, Percy Mae\, and Tr
- istan Johnson. Admission is free. Listen to Believe Radio Bay Area and fin
- d station news\, shows\, and events at believeradiobayarea.com.
-LOCATION:east bay
-URL:https://sf.funcheap.com/gospel-giggles-free-family-comedy-night-oaklan
- d/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:East Bay Open Studios 2026 (Dec 5-13)
-DTSTART;TZID=America/Los_Angeles:20261205T190000
-DTEND;TZID=America/Los_Angeles:20261205T210000
-DTSTAMP:20261205T234826Z
-UID:funcheap-20261205-eastbayopenstudios2026de
-CATEGORIES:community,free
-DESCRIPTION:https://sf.funcheap.com/east-bay-open-studios-2026-dec-513/\nV
- enue: it’s made\, and leave inspired. Just in time for the holidays\, it
- ’s also a wonder\nPrice: Free\nCategories: community\, free\nSource: fun
- cheap/east-bay\n\nEast Bay Open Studios returns for two free weekends with
-  over 200 artists opening their studios to the public. This free\, self-gu
- ided event invites you to wander into local studios\, galleries\, and comm
- unity hubs in Oakland\, Berkeley\, and beyond. Come curious — meet the c
- reative minds behind the work\, experience art where it’s made\, and lea
- ve inspired. Just in time for the holidays\, it’s also a wonderful oppor
- tunity to shop locally and find one-of-a-kind gifts directly from the arti
- sts who make them. Not sure where to start? Explore our Emerging Artists \
- , Community Hubs \, or find your favorite artwork using our Artist Directo
- ry ! ️ Open Studios : Dec 5-6 and 12-13\; 11am–5pm daily Art in your n
- eighborhoods across the East Bay Get your free ticket: Eventbrite HOW TO P
- ARTICIPATE: Visit eastbayopenstudios.com Browse artist profiles or use the
-  interactive maps ( Weekend 1 + Weekend 2 ) Don’t know where to start? C
- heck out our Emerging Artists \, Community Hubs \, and Special Events . Ch
- oose your route and hit the studios! Open 11am–5pm each day
-LOCATION:it’s made\, and leave inspired. Just in time for the holidays\,
-  it’s also a wonder
-URL:https://sf.funcheap.com/east-bay-open-studios-2026-dec-513/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Free 2026 East Bay Open Studios: 200+ Artists (Dec 5-6 + 12-13)
-DTSTART;TZID=America/Los_Angeles:20261205T190000
-DTEND;TZID=America/Los_Angeles:20261205T210000
-DTSTAMP:20261205T234826Z
-UID:funcheap-20261205-free2026eastbayopenstudi
-CATEGORIES:community,free
-DESCRIPTION:https://sf.funcheap.com/free-2026-east-bay-open-studios-200-ar
- tists-dec-56-1213-2/\nVenue: it’s made\, and leave inspired. Just in tim
- e for the holidays\, it’s also a wonder\nPrice: Free\nCategories: commun
- ity\, free\nSource: funcheap/east-bay\n\nEast Bay Open Studios returns for
-  two free weekends with over 200 artists opening their studios to the publ
- ic. This free\, self-guided event invites you to wander into local studios
- \, galleries\, and community hubs in Oakland\, Berkeley\, and beyond. Come
-  curious — meet the creative minds behind the work\, experience art wher
- e it’s made\, and leave inspired. Just in time for the holidays\, it’s
-  also a wonderful opportunity to shop locally and find one-of-a-kind gifts
-  directly from the artists who make them. Not sure where to start? Explore
-  our Emerging Artists \, Community Hubs \, or find your favorite artwork u
- sing our Artist Directory ! ️ Open Studios : Dec 5-6 and 12-13\; 11am–
- 5pm daily Art in your neighborhoods across the East Bay Get your free tick
- et: Eventbrite HOW TO PARTICIPATE: Visit eastbayopenstudios.com Browse art
- ist profiles or use the interactive maps ( Weekend 1 + Weekend 2 ) Don’t
-  know where to start? Check out our Emerging Artists \, Community Hubs \, 
- and Special Events . Choose your route and hit the studios! Open 11am–5p
- m each day
-LOCATION:it’s made\, and leave inspired. Just in time for the holidays\,
-  it’s also a wonder
-URL:https://sf.funcheap.com/free-2026-east-bay-open-studios-200-artists-de
- c-56-1213-2/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:SF Neo-Futurists Holiday Market 2026
 DTSTART;TZID=America/Los_Angeles:20261206T190000
 DTEND;TZID=America/Los_Angeles:20261206T210000
-DTSTAMP:20261205T234826Z
+DTSTAMP:20261206T054007Z
 UID:funcheap-20261206-sfneofuturistsholidaymar
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/sf-neofuturists-holiday-market/\nLocat
@@ -110,7 +29,7 @@ BEGIN:VEVENT
 SUMMARY:Free “Standout” Documentary Screening + Director Q&A (SF)
 DTSTART;TZID=America/Los_Angeles:20261207T190000
 DTEND;TZID=America/Los_Angeles:20261207T210000
-DTSTAMP:20261205T234826Z
+DTSTAMP:20261206T054007Z
 UID:funcheap-20261207-freestandoutdocumentarys
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/free-standout-documentary-screening-di
@@ -132,7 +51,7 @@ BEGIN:VEVENT
 SUMMARY:THE FLAMIN' GROOVIES
 DTSTART:20261212T040000Z
 DTEND:20261212T060000Z
-DTSTAMP:20261205T234826Z
+DTSTAMP:20261206T054007Z
 UID:rZ7HnEZ1AfayOf
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/the-flamin-groovies-the-crepe-
@@ -148,7 +67,7 @@ SUMMARY:“Colors of India” Free Holiday Pop-Up Indian Food Fest + Dance
   Party (San José)
 DTSTART;TZID=America/Los_Angeles:20261212T170000
 DTEND;TZID=America/Los_Angeles:20261212T190000
-DTSTAMP:20261205T234826Z
+DTSTAMP:20261206T054007Z
 UID:funcheap-20261212-colorsofindiafreeholiday
 CATEGORIES:concert,free
 DESCRIPTION:https://sf.funcheap.com/colors-india-free-holiday-popup-indian
@@ -180,7 +99,7 @@ BEGIN:VEVENT
 SUMMARY:Daine/ Eilish Constance
 DTSTART:20261213T040000Z
 DTEND:20261213T060000Z
-DTSTAMP:20261205T234826Z
+DTSTAMP:20261206T054007Z
 UID:rZ7HnEZ1A4ZYPS
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/daine-eilish-constance-neck-of
@@ -198,7 +117,7 @@ BEGIN:VEVENT
 SUMMARY:KATYA! A Holiday Spectacular
 DTSTART:20261213T040000Z
 DTEND:20261213T060000Z
-DTSTAMP:20261205T234826Z
+DTSTAMP:20261206T054007Z
 UID:rZ7HnEZ1Af13e7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/katya-a-holiday-spectacular-fe
@@ -235,7 +154,7 @@ SUMMARY:Patchwork Show Makers Market & Community Festival (Jack London Squ
  are)
 DTSTART;TZID=America/Los_Angeles:20261212T230000
 DTEND;TZID=America/Los_Angeles:20261213T170000
-DTSTAMP:20261205T234826Z
+DTSTAMP:20261206T054007Z
 UID:funcheap-20261212-patchworkshowmakersmarke
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/patchwork-show-makers-market-community
@@ -263,10 +182,67 @@ URL:https://sf.funcheap.com/patchwork-show-makers-market-community-festiva
  l-jack-london-square/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Petey USA
+DTSTART:20261219T050000Z
+DTEND:20261219T070000Z
+DTSTAMP:20261206T054007Z
+UID:rZ7HnEZ1AfGN-f
+CATEGORIES:concert,free
+DESCRIPTION:https://www.ticketweb.com/event/petey-usa-the-independent-tick
+ ets/14323854\nVenue: The Independent\nLocation: 628 Divisadero St\, San Fr
+ ancisco\, CA\nPrice: Free\nGenres: Music\, Alternative\nCategories: concer
+ t\, free\nSource: ticketmaster/music\n\nPlease note - there is a delivery 
+ delay set for 2 weeks prior to show. This event is 21 and over. Any ticket
+  holder unable to present valid identification indicating that they are at
+  least 21 years of age will not be admitted to this event\, and will not b
+ e eligible for a refund. Support acts subject to change without refund.
+LOCATION:628 Divisadero St\, San Francisco\, CA
+URL:https://www.ticketweb.com/event/petey-usa-the-independent-tickets/1432
+ 3854
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Nueve Lio - Night 1
+DTSTART:20261219T050000Z
+DTEND:20261219T070000Z
+DTSTAMP:20261206T054007Z
+UID:rZ7HnEZ1AfCZo7
+CATEGORIES:concert,free
+DESCRIPTION:https://www.ticketweb.com/event/nueve-lio-night-brick-and-mort
+ ar-music-hall-tickets/14380444\nVenue: Brick and Mortar Music Hall\nLocati
+ on: 1710 Mission Street \, San Francisco\, CA\nPrice: Free\nGenres: Music\
+ , Hip-Hop/Rap\nCategories: concert\, free\nSource: ticketmaster/music\n\nA
+ nyone under 21 years old must pay an additional $5 at the door in exchange
+  for a non-alcoholic drink ticket FOR ANY SHOW THAT IS ALL AGES or 18 & UP
+ : Anyone under 21 years old must pay an additional $5 at the door in excha
+ nge for a non-alcoholic drink ticket
+LOCATION:1710 Mission Street \, San Francisco\, CA
+URL:https://www.ticketweb.com/event/nueve-lio-night-brick-and-mortar-music
+ -hall-tickets/14380444
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Nueve Lio - Night 2
+DTSTART:20261220T050000Z
+DTEND:20261220T070000Z
+DTSTAMP:20261206T054007Z
+UID:rZ7HnEZ1AfCZof
+CATEGORIES:concert,free
+DESCRIPTION:https://www.ticketweb.com/event/nueve-lio-night-brick-and-mort
+ ar-music-hall-tickets/14380454\nVenue: Brick and Mortar Music Hall\nLocati
+ on: 1710 Mission Street \, San Francisco\, CA\nPrice: Free\nGenres: Music\
+ , Hip-Hop/Rap\nCategories: concert\, free\nSource: ticketmaster/music\n\nA
+ nyone under 21 years old must pay an additional $5 at the door in exchange
+  for a non-alcoholic drink ticket FOR ANY SHOW THAT IS ALL AGES or 18 & UP
+ : Anyone under 21 years old must pay an additional $5 at the door in excha
+ nge for a non-alcoholic drink ticket
+LOCATION:1710 Mission Street \, San Francisco\, CA
+URL:https://www.ticketweb.com/event/nueve-lio-night-brick-and-mortar-music
+ -hall-tickets/14380454
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:(((folkYEAH!))) Presents - The Lemon Twigs w/ Tchotchke
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261205T234826Z
+DTSTAMP:20261206T054007Z
 UID:rZ7HnEZ1AfugbV
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/folkyeah-presents-the-moes-all
@@ -302,7 +278,7 @@ BEGIN:VEVENT
 SUMMARY:San Francisco New Year’s Eve Fireworks at Midnight (2026/2027)
 DTSTART;TZID=America/Los_Angeles:20261231T235900
 DTEND;TZID=America/Los_Angeles:20270101T233000
-DTSTAMP:20261205T234826Z
+DTSTAMP:20261206T054007Z
 UID:funcheap-20261231-sanfrancisconewyearsevef
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/san-francisco-new-years-eve-fireworks/

@@ -5,22 +5,10 @@ X-WR-CALDESC:Kyros AI — ai events\, San Jose first.
 X-WR-CALNAME:Kyros AI
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-SUMMARY:San Francisco Claude Meetup | Physical AI for Science Demo Night
-DTSTART:20261206T003000Z
-DTEND:20261206T030000Z
-DTSTAMP:20261205T234826Z
-UID:evt-pDX51oAO5bAquFR
-CATEGORIES:ai
-DESCRIPTION:https://lu.ma/claude-9us2\nLocation: San Francisco\, CA\nHost:
-  Claude Community Events\nCategories: ai\nSource: luma-html/san-francisco
-LOCATION:San Francisco\, CA
-URL:https://lu.ma/claude-9us2
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Degrees of Freedom: Embodied AI Builders Night @ Mission Robotics
 DTSTART:20261208T020000Z
 DTEND:20261208T050000Z
-DTSTAMP:20261205T234826Z
+DTSTAMP:20261206T054007Z
 UID:evt-ys4jOrhHZ61KCEU
 CATEGORIES:ai
 DESCRIPTION:https://lu.ma/mission-khoj\nLocation: San Francisco\, CA\nHost
@@ -32,7 +20,7 @@ BEGIN:VEVENT
 SUMMARY:Building with Jev: Applied AI at EliseAI & TypeSafe AI
 DTSTART:20261208T020000Z
 DTEND:20261208T043000Z
-DTSTAMP:20261205T234826Z
+DTSTAMP:20261206T054007Z
 UID:evt-Aqo9doxD7sniOHd
 CATEGORIES:ai
 DESCRIPTION:https://lu.ma/ach582pi\nLocation: San Francisco\, CA\nHost: El
@@ -44,12 +32,51 @@ BEGIN:VEVENT
 SUMMARY:Claude Community x Apify | Claude Holiday Build Day
 DTSTART:20261209T010000Z
 DTEND:20261209T060000Z
-DTSTAMP:20261205T234826Z
+DTSTAMP:20261206T054007Z
 UID:evt-Mv0pthzQNO8EAaj
 CATEGORIES:ai
 DESCRIPTION:https://lu.ma/claudesf\nLocation: San Francisco\, CA\nHost: Cl
  aude Community Events\nCategories: ai\nSource: luma-html/san-francisco
 LOCATION:San Francisco\, CA
 URL:https://lu.ma/claudesf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:LangChain Presents: Engineering Persistent Agents
+DTSTART:20261209T020000Z
+DTEND:20261209T050000Z
+DTSTAMP:20261206T054007Z
+UID:evt-4uPegQ1YAaWi84G
+CATEGORIES:ai,concert
+DESCRIPTION:https://lu.ma/213ppkvj\nLocation: Exploratorium\, Pier 15 Emba
+ rcadero at\, Green St\, San Francisco\, CA 94111\, USA\nHost: LangChain Ev
+ ents\nCategories: ai\, concert\nSource: luma-html/san-francisco
+LOCATION:Exploratorium\, Pier 15 Embarcadero at\, Green St\, San Francisco
+ \, CA 94111\, USA
+URL:https://lu.ma/213ppkvj
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cloudflare × Polylane Agentic Primitives Meetup
+DTSTART:20261209T020000Z
+DTEND:20261209T050000Z
+DTSTAMP:20261206T054007Z
+UID:evt-uaaKztWpBuVRHbX
+CATEGORIES:ai
+DESCRIPTION:https://lu.ma/b7dr6tlx\nLocation: 101 Townsend St\, San Franci
+ sco\, CA 94107\, USA\nHost: Polylane\nCategories: ai\nSource: luma-html/sa
+ n-francisco
+LOCATION:101 Townsend St\, San Francisco\, CA 94107\, USA
+URL:https://lu.ma/b7dr6tlx
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:GTM Series #05: Jason Lemkin\, SaaStr AI
+DTSTART:20261209T020000Z
+DTEND:20261209T043000Z
+DTSTAMP:20261206T054007Z
+UID:evt-mnR2cIf4lidFKYn
+CATEGORIES:ai
+DESCRIPTION:https://lu.ma/gtm-series-jason-lemkin\nLocation: San Francisco
+ \, CA\nHost: Granola\nCategories: ai\nSource: luma-html/san-francisco
+LOCATION:San Francisco\, CA
+URL:https://lu.ma/gtm-series-jason-lemkin
 END:VEVENT
 END:VCALENDAR
