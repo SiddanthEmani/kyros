@@ -5,26 +5,10 @@ X-WR-CALDESC:Kyros EDM — edm events\, San Jose first.
 X-WR-CALNAME:Kyros EDM
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-SUMMARY:Gracie Abrams: The Look at My Life Tour presented by Capital One
-DTSTART:20261208T040000Z
-DTEND:20261208T060000Z
-DTSTAMP:20261207T190046Z
-UID:G5vYZ_5mq0w7N
-CATEGORIES:edm
-DESCRIPTION:https://www.ticketmaster.com/gracie-abrams-the-look-at-my-oakl
- and-california-12-07-2026/event/1C0064BB9D932123\nVenue: Oakland Arena\nLo
- cation: 7000 Coliseum Way\, Oakland\, CA\nGenres: Music\, Pop\, Electro Po
- p\nHost: LIVE NATION MUSIC\nCategories: edm\nSource: ticketmaster/music\n\
- n- No refunds\, no exchanges
-LOCATION:7000 Coliseum Way\, Oakland\, CA
-URL:https://www.ticketmaster.com/gracie-abrams-the-look-at-my-oakland-cali
- fornia-12-07-2026/event/1C0064BB9D932123
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Frost Children
 DTSTART:20261209T040000Z
 DTEND:20261209T060000Z
-DTSTAMP:20261207T190046Z
+DTSTAMP:20261208T094102Z
 UID:G5vYZ_8mLA54u
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/frost-children-san-francisco-cali
@@ -41,10 +25,28 @@ URL:https://www.ticketmaster.com/frost-children-san-francisco-california-1
  2-08-2026/event/1C00650B9F14B54D
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Kumo 99\, Begging Dog
+DTSTART:20261209T040000Z
+DTEND:20261209T060000Z
+DTSTAMP:20261208T094102Z
+UID:rZ7HnEZ1AfuvG0
+CATEGORIES:edm
+DESCRIPTION:https://www.ticketweb.com/event/kumo-99-begging-dog-brick-and-
+ mortar-music-hall-tickets/14341324\nVenue: Brick and Mortar Music Hall\nLo
+ cation: 1710 Mission Street \, San Francisco\, CA\nPrice: $34\nGenres: Mus
+ ic\, Dance/Electronic\, Other\nCategories: edm\nSource: ticketmaster/music
+ \n\nFOR ANY SHOW THAT IS ALL AGES or 18 & UP: Anyone under 21 years old mu
+ st pay an additional $5 at the door in exchange for a non-alcoholic drink 
+ ticket
+LOCATION:1710 Mission Street \, San Francisco\, CA
+URL:https://www.ticketweb.com/event/kumo-99-begging-dog-brick-and-mortar-m
+ usic-hall-tickets/14341324
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Frost Children - DJ Set (21+ Event)
 DTSTART:20261209T060000Z
 DTEND:20261209T080000Z
-DTSTAMP:20261207T190046Z
+DTSTAMP:20261208T094102Z
 UID:Z7r9jZ1AAAsxe
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAAsxe\nVenue: 1015 
@@ -57,7 +59,7 @@ BEGIN:VEVENT
 SUMMARY:Strawberry Guy
 DTSTART:20261211T040000Z
 DTEND:20261211T060000Z
-DTSTAMP:20261207T190046Z
+DTSTAMP:20261208T094102Z
 UID:G5vYZ_53UKNHh
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/strawberry-guy-san-francisco-cali
@@ -74,7 +76,7 @@ BEGIN:VEVENT
 SUMMARY:Olivia Rodrigo: The Unraveled Tour
 DTSTART:20261212T030000Z
 DTEND:20261212T050000Z
-DTSTAMP:20261207T190046Z
+DTSTAMP:20261208T094102Z
 UID:G5vYZ_aMbKo0B
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour
@@ -91,7 +93,7 @@ BEGIN:VEVENT
 SUMMARY:Olivia Rodrigo: The Unraveled Tour
 DTSTART:20261213T030000Z
 DTEND:20261213T050000Z
-DTSTAMP:20261207T190046Z
+DTSTAMP:20261208T094102Z
 UID:G5vYZ_aMbfsP1
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour
@@ -108,7 +110,7 @@ BEGIN:VEVENT
 SUMMARY:Virtual Riot & Blanke - Far From Home Tour
 DTSTART:20261213T040000Z
 DTEND:20261213T060000Z
-DTSTAMP:20261207T190046Z
+DTSTAMP:20261208T094102Z
 UID:G5vYZ_uk9C1cy
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/virtual-riot-blanke-far-from-home
@@ -124,7 +126,7 @@ BEGIN:VEVENT
 SUMMARY:The Polish Ambassador
 DTSTART:20261218T040000Z
 DTEND:20261218T060000Z
-DTSTAMP:20261207T190046Z
+DTSTAMP:20261208T094102Z
 UID:rZ7HnEZ1AfuIO7
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/the-polish-ambassador-the-inde
@@ -144,7 +146,7 @@ BEGIN:VEVENT
 SUMMARY:Victoria Monét: Frequency Of Love Tour
 DTSTART:20261218T050000Z
 DTEND:20261218T070000Z
-DTSTAMP:20261207T190046Z
+DTSTAMP:20261208T094102Z
 UID:G5vYZ_320sgVQ
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/victoria-monet-frequency-of-love-
@@ -162,7 +164,7 @@ BEGIN:VEVENT
 SUMMARY:ILLENIUM (18+)
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261207T190046Z
+DTSTAMP:20261208T094102Z
 UID:G5vYZ_Kj0LtB6
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -187,7 +189,7 @@ BEGIN:VEVENT
 SUMMARY:Above & Beyond NYE - Celebrating 40 Years of 1015 - Ages 21+
 DTSTART:20270101T040000Z
 DTEND:20270101T060000Z
-DTSTAMP:20261207T190046Z
+DTSTAMP:20261208T094102Z
 UID:Z7r9jZ1AA7oJZ
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AA7oJZ\nVenue: 1015 
@@ -200,7 +202,7 @@ BEGIN:VEVENT
 SUMMARY:ILLENIUM (18+)
 DTSTART:20270101T040000Z
 DTEND:20270101T060000Z
-DTSTAMP:20261207T190046Z
+DTSTAMP:20261208T094102Z
 UID:G5vYZ_KjPaQe2
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -226,7 +228,7 @@ BEGIN:VEVENT
 SUMMARY:NEW YEAR'S EVE PARTY WITH THE IT'S GOOD TO BE HERE DJ CREW!!!
 DTSTART:20270101T050000Z
 DTEND:20270101T070000Z
-DTSTAMP:20261207T190046Z
+DTSTAMP:20261208T094102Z
 UID:rZ7HnEZ1A4vt7d
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/new-years-eve-party-with-the-c
@@ -241,7 +243,7 @@ BEGIN:VEVENT
 SUMMARY:ILLENIUM (18+)
 DTSTART:20270102T040000Z
 DTEND:20270102T060000Z
-DTSTAMP:20261207T190046Z
+DTSTAMP:20261208T094102Z
 UID:G5vYZ_KUqZNDV
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -266,7 +268,7 @@ BEGIN:VEVENT
 SUMMARY:Four Tet - Club Darc Season 2 NYE Week - Ages 21+
 DTSTART:20270103T040000Z
 DTEND:20270103T060000Z
-DTSTAMP:20261207T190046Z
+DTSTAMP:20261208T094102Z
 UID:Z7r9jZ1AAAZ_N
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAAZ_N\nVenue: Pier 
