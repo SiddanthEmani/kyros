@@ -5,73 +5,10 @@ X-WR-CALDESC:Kyros AI — ai events\, San Jose first.
 X-WR-CALNAME:Kyros AI
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-SUMMARY:San Francisco | Claude Holiday Build Day x Apify
-DTSTART:20261209T010000Z
-DTEND:20261209T060000Z
-DTSTAMP:20261208T230136Z
-UID:evt-Mv0pthzQNO8EAaj
-CATEGORIES:ai
-DESCRIPTION:https://lu.ma/claudesf\nLocation: San Francisco\, CA\nHost: Cl
- aude Community Events\nCategories: ai\nSource: luma-html/san-francisco
-LOCATION:San Francisco\, CA
-URL:https://lu.ma/claudesf
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Resting Pitch Face | Women Building the Future of AI 🚀
-DTSTART:20261209T010000Z
-DTEND:20261209T043000Z
-DTSTAMP:20261208T230136Z
-UID:evt-kxgbnGQtFiJfcXp
-CATEGORIES:ai
-DESCRIPTION:https://lu.ma/4ck9r72g\nLocation: San Francisco\, CA\nHost: Ge
- nerationship\nCategories: ai\nSource: luma-html/san-francisco
-LOCATION:San Francisco\, CA
-URL:https://lu.ma/4ck9r72g
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:LangChain Presents: Engineering Persistent Agents
-DTSTART:20261209T020000Z
-DTEND:20261209T050000Z
-DTSTAMP:20261208T230136Z
-UID:evt-4uPegQ1YAaWi84G
-CATEGORIES:ai,concert
-DESCRIPTION:https://lu.ma/213ppkvj\nLocation: Exploratorium\, Pier 15 Emba
- rcadero at\, Green St\, San Francisco\, CA 94111\, USA\nHost: LangChain Ev
- ents\nCategories: ai\, concert\nSource: luma-html/san-francisco
-LOCATION:Exploratorium\, Pier 15 Embarcadero at\, Green St\, San Francisco
- \, CA 94111\, USA
-URL:https://lu.ma/213ppkvj
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Cloudflare × Polylane Agentic Primitives Meetup
-DTSTART:20261209T020000Z
-DTEND:20261209T050000Z
-DTSTAMP:20261208T230136Z
-UID:evt-uaaKztWpBuVRHbX
-CATEGORIES:ai
-DESCRIPTION:https://lu.ma/b7dr6tlx\nLocation: 101 Townsend St\, San Franci
- sco\, CA 94107\, USA\nHost: Polylane\nCategories: ai\nSource: luma-html/sa
- n-francisco
-LOCATION:101 Townsend St\, San Francisco\, CA 94107\, USA
-URL:https://lu.ma/b7dr6tlx
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:GTM Series #05: Jason Lemkin\, SaaStr AI
-DTSTART:20261209T020000Z
-DTEND:20261209T043000Z
-DTSTAMP:20261208T230136Z
-UID:evt-mnR2cIf4lidFKYn
-CATEGORIES:ai
-DESCRIPTION:https://lu.ma/gtm-series-jason-lemkin\nLocation: San Francisco
- \, CA\nHost: Granola\nCategories: ai\nSource: luma-html/san-francisco
-LOCATION:San Francisco\, CA
-URL:https://lu.ma/gtm-series-jason-lemkin
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:San Francisco | Claude for Investors
 DTSTART:20261210T010000Z
 DTEND:20261210T050000Z
-DTSTAMP:20261208T230136Z
+DTSTAMP:20261209T092556Z
 UID:evt-Ixj20KGdtoPpXfT
 CATEGORIES:ai
 DESCRIPTION:https://lu.ma/claudeforinvestors\nLocation: San Francisco\, CA
@@ -81,10 +18,22 @@ LOCATION:San Francisco\, CA
 URL:https://lu.ma/claudeforinvestors
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:vLLM x AMD Meetup: Agentic Inference
+DTSTART:20261210T020000Z
+DTEND:20261210T050000Z
+DTSTAMP:20261209T092556Z
+UID:evt-QHfVVXnWe3ibtvb
+CATEGORIES:ai
+DESCRIPTION:https://lu.ma/vllm-r0zt\nLocation: San Francisco\, CA\nHost: v
+ LLM Meetups and Events\nCategories: ai\nSource: luma-html/san-francisco
+LOCATION:San Francisco\, CA
+URL:https://lu.ma/vllm-r0zt
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Ethics after AGI: A Conversation with Peter Singer and Rob Reich
 DTSTART:20261210T020000Z
 DTEND:20261210T050000Z
-DTSTAMP:20261208T230136Z
+DTSTAMP:20261209T092556Z
 UID:evt-3U5KlXOEgKTlYR1
 CATEGORIES:ai
 DESCRIPTION:https://lu.ma/6nugn61r\nLocation: Gray Area / Grand Theater\, 
@@ -93,5 +42,31 @@ DESCRIPTION:https://lu.ma/6nugn61r\nLocation: Gray Area / Grand Theater\,
 LOCATION:Gray Area / Grand Theater\, 2665 Mission St\, San Francisco\, CA 
  94110\, USA
 URL:https://lu.ma/6nugn61r
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dinner & Demo Night - Physical AI
+DTSTART:20261210T023000Z
+DTEND:20261210T043000Z
+DTSTAMP:20261209T092556Z
+UID:evt-iczOKO31YekG4JS
+CATEGORIES:ai
+DESCRIPTION:https://lu.ma/k17yeg7d\nLocation: Mortar & Pestle Bar\, 3250 Z
+ anker Rd #30\, San Jose\, CA 95134\, USA\nHost: South Bay Robotics\nCatego
+ ries: ai\nSource: luma-html/san-francisco
+LOCATION:Mortar & Pestle Bar\, 3250 Zanker Rd #30\, San Jose\, CA 95134\, 
+ USA
+URL:https://lu.ma/k17yeg7d
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Assistant Benchmark Presents: Agent Wars
+DTSTART:20261210T030000Z
+DTEND:20261210T060000Z
+DTSTAMP:20261209T092556Z
+UID:evt-MCLGlQFzFD5mvDV
+CATEGORIES:ai,concert
+DESCRIPTION:https://lu.ma/hz1hopu7\nLocation: San Francisco\, CA\nHost: Me
+ rit Systems\nCategories: ai\, concert\nSource: luma-html/san-francisco
+LOCATION:San Francisco\, CA
+URL:https://lu.ma/hz1hopu7
 END:VEVENT
 END:VCALENDAR
