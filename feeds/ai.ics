@@ -5,49 +5,10 @@ X-WR-CALDESC:Kyros AI — ai events\, San Jose first.
 X-WR-CALNAME:Kyros AI
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-SUMMARY:San Francisco | Claude for Investors
-DTSTART:20261210T010000Z
-DTEND:20261210T050000Z
-DTSTAMP:20261209T092556Z
-UID:evt-Ixj20KGdtoPpXfT
-CATEGORIES:ai
-DESCRIPTION:https://lu.ma/claudeforinvestors\nLocation: San Francisco\, CA
- \nHost: Claude Community Events\nCategories: ai\nSource: luma-html/san-fra
- ncisco
-LOCATION:San Francisco\, CA
-URL:https://lu.ma/claudeforinvestors
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:vLLM x AMD Meetup: Agentic Inference
-DTSTART:20261210T020000Z
-DTEND:20261210T050000Z
-DTSTAMP:20261209T092556Z
-UID:evt-QHfVVXnWe3ibtvb
-CATEGORIES:ai
-DESCRIPTION:https://lu.ma/vllm-r0zt\nLocation: San Francisco\, CA\nHost: v
- LLM Meetups and Events\nCategories: ai\nSource: luma-html/san-francisco
-LOCATION:San Francisco\, CA
-URL:https://lu.ma/vllm-r0zt
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ethics after AGI: A Conversation with Peter Singer and Rob Reich
-DTSTART:20261210T020000Z
-DTEND:20261210T050000Z
-DTSTAMP:20261209T092556Z
-UID:evt-3U5KlXOEgKTlYR1
-CATEGORIES:ai
-DESCRIPTION:https://lu.ma/6nugn61r\nLocation: Gray Area / Grand Theater\, 
- 2665 Mission St\, San Francisco\, CA 94110\, USA\nHost: Gray Area\nCategor
- ies: ai\nSource: luma-html/san-francisco
-LOCATION:Gray Area / Grand Theater\, 2665 Mission St\, San Francisco\, CA 
- 94110\, USA
-URL:https://lu.ma/6nugn61r
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Dinner & Demo Night - Physical AI
 DTSTART:20261210T023000Z
 DTEND:20261210T043000Z
-DTSTAMP:20261209T092556Z
+DTSTAMP:20261210T021942Z
 UID:evt-iczOKO31YekG4JS
 CATEGORIES:ai
 DESCRIPTION:https://lu.ma/k17yeg7d\nLocation: Mortar & Pestle Bar\, 3250 Z
@@ -61,12 +22,24 @@ BEGIN:VEVENT
 SUMMARY:Assistant Benchmark Presents: Agent Wars
 DTSTART:20261210T030000Z
 DTEND:20261210T060000Z
-DTSTAMP:20261209T092556Z
+DTSTAMP:20261210T021942Z
 UID:evt-MCLGlQFzFD5mvDV
 CATEGORIES:ai,concert
 DESCRIPTION:https://lu.ma/hz1hopu7\nLocation: San Francisco\, CA\nHost: Me
  rit Systems\nCategories: ai\, concert\nSource: luma-html/san-francisco
 LOCATION:San Francisco\, CA
 URL:https://lu.ma/hz1hopu7
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Physical AI Meet-up: Deployed
+DTSTART:20261211T020000Z
+DTEND:20261211T070000Z
+DTSTAMP:20261210T021942Z
+UID:evt-HbzymdHTZnyk1G0
+CATEGORIES:ai
+DESCRIPTION:https://lu.ma/zkdhrj8m\nLocation: Oakland\, CA\nHost: Personal
+ \nCategories: ai\nSource: luma-html/san-francisco
+LOCATION:Oakland\, CA
+URL:https://lu.ma/zkdhrj8m
 END:VEVENT
 END:VCALENDAR

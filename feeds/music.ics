@@ -8,7 +8,7 @@ BEGIN:VEVENT
 SUMMARY:Assistant Benchmark Presents: Agent Wars
 DTSTART:20261210T030000Z
 DTEND:20261210T060000Z
-DTSTAMP:20261209T092556Z
+DTSTAMP:20261210T021942Z
 UID:evt-MCLGlQFzFD5mvDV
 CATEGORIES:ai,concert
 DESCRIPTION:https://lu.ma/hz1hopu7\nLocation: San Francisco\, CA\nHost: Me
@@ -20,14 +20,22 @@ BEGIN:VEVENT
 SUMMARY:Jamey Johnson - Traveling Truebadour Tour
 DTSTART:20261210T040000Z
 DTEND:20261210T060000Z
-DTSTAMP:20261209T092556Z
+DTSTAMP:20261210T021942Z
 UID:G5vYZ_GkymCSV
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/jamey-johnson-traveling-truebadou
  r-tour-san-jose-california-12-09-2026/event/1C0064C1B9B8ECF4\nVenue: San J
  ose Civic\nLocation: 135 San Carlos St.\, San Jose\, CA\nGenres: Music\, C
  ountry\nHost: LIVE NATION MUSIC\nCategories: concert\nSource: ticketmaster
- /music
+ /music\n\nUnfortunately\, the Event Organizer has had to cancel your event
+ . You don't need to do a thing. We'll issue a refund to the [original meth
+ od of payment](https://help.ticketmaster.com/hc/en-us/articles/96140748690
+ 09) used at time of purchase\, as soon as funds are received from the Even
+ t Organizer. It should appear on your account within 14-21 days. Please No
+ te: If the tickets were transferred to you\, the refund will go to the fan
+  who originally purchased the tickets from Ticketmaster. Please see our [P
+ urchase Policy](https://help.ticketmaster.com/hc/en-us/articles/1046579888
+ 7953-Purchase-Policy) for more information.
 LOCATION:135 San Carlos St.\, San Jose\, CA
 URL:https://www.ticketmaster.com/jamey-johnson-traveling-truebadour-tour-s
  an-jose-california-12-09-2026/event/1C0064C1B9B8ECF4
@@ -36,7 +44,7 @@ BEGIN:VEVENT
 SUMMARY:El Vez
 DTSTART:20261211T030000Z
 DTEND:20261211T050000Z
-DTSTAMP:20261209T092556Z
+DTSTAMP:20261210T021942Z
 UID:rZ7HnEZ1AfC7OV
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/el-vez-the-ritz-tickets/143848
@@ -50,7 +58,7 @@ BEGIN:VEVENT
 SUMMARY:Strawberry Guy
 DTSTART:20261211T040000Z
 DTEND:20261211T060000Z
-DTSTAMP:20261209T092556Z
+DTSTAMP:20261210T021942Z
 UID:G5vYZ_53UKNHh
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/strawberry-guy-san-francisco-cali
@@ -64,10 +72,46 @@ URL:https://www.ticketmaster.com/strawberry-guy-san-francisco-california-1
  2-10-2026/event/1C0064B4B64E3F1B
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Moe's Alley Presents: The Slackers w/ The Hot Takes
+DTSTART:20261211T040000Z
+DTEND:20261211T060000Z
+DTSTAMP:20261210T021942Z
+UID:rZ7HnEZ1Af1Axf
+CATEGORIES:concert
+DESCRIPTION:https://www.ticketweb.com/event/moes-alley-presents-the-slacke
+ rs-moes-alley-tickets/14285894\nVenue: Moe's Alley\nLocation: 1535 Commerc
+ ial Way\, Santa Cruz\, CA\nPrice: $30\nGenres: Music\, Alternative\, Ska\,
+  Rock\, Alternative Rock\nCategories: concert\nSource: ticketmaster/music\
+ n\nMoe's Alley presents the return of Ska\, Reggae and Soul icons The Slac
+ kers with special guests The Hot Takes! Thursday\, December 10\, 2026 Door
+ s: 7pm // Show: 8pm $25 in advance // $30 day of the show 21+ * Tickets on
+  sale Friday\, Aug. 28th at 9am PT * * No Refunds | All sales are final * 
+ Avoid scammers! Only purchase tickets from moesalley.com or ticketweb.com 
+ * Tickets requested by email will be delivered 3 days prior to the event *
+  Will Call tickets will be available at the door on the day of the event =
+ === THE SLACKERS For 35 years\, the NYC-based and critically acclaimed Sla
+ ckers have been touring the world with their blend of Ska\, Reggae\, and S
+ oul. Since 1991\, the Slackers have released fifteen albums and countless 
+ singles\, while their 1000s of live performances feed their fans with ener
+ getic sets of ecstatic music. The Slackers have been called 'the Sound of 
+ New York' by the New York Times. They were described by Brooklyn Vegan as 
+ a \, "rdquo" -> clean mix of Ska\, Reggae\, and Soul that gets dirtied up 
+ by Vic Ruggiero's tough New York accent.' In April 2022\, The Slackers rel
+ eased a new album\, \, "rdquo" -> Dont Let The Sunlight Fool Ya" (Pirates 
+ Press) which quickly shot to the top of the US Billboard charts. The first
+  time that a Slackers' album has charted! Ironically after 30 years as a b
+ and\, they qualified as a Billboard 'new artist!' The Washington Post note
+ d that the Slackers \, "rdquo" -> remain at the top of their game." The ch
+ art topping sales of \, "rdquo" -> Dont L
+LOCATION:1535 Commercial Way\, Santa Cruz\, CA
+URL:https://www.ticketweb.com/event/moes-alley-presents-the-slackers-moes-
+ alley-tickets/14285894
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:The Slackers\, Monkey\, The Hellas\, DJ Docwood
 DTSTART:20261212T030000Z
 DTEND:20261212T050000Z
-DTSTAMP:20261209T092556Z
+DTSTAMP:20261210T021942Z
 UID:rZ7HnEZ1A4veaK
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/the-slackers-monkey-the-hellas
@@ -82,7 +126,7 @@ BEGIN:VEVENT
 SUMMARY:Olivia Rodrigo: The Unraveled Tour
 DTSTART:20261212T030000Z
 DTEND:20261212T050000Z
-DTSTAMP:20261209T092556Z
+DTSTAMP:20261210T021942Z
 UID:G5vYZ_aMbKo0B
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour
@@ -99,7 +143,7 @@ BEGIN:VEVENT
 SUMMARY:THE FLAMIN' GROOVIES
 DTSTART:20261212T040000Z
 DTEND:20261212T060000Z
-DTSTAMP:20261209T092556Z
+DTSTAMP:20261210T021942Z
 UID:rZ7HnEZ1AfayOf
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/the-flamin-groovies-the-crepe-
@@ -115,31 +159,30 @@ SUMMARY:“Colors of India” Free Holiday Pop-Up Indian Food Fest + Dance
   Party (San José)
 DTSTART;TZID=America/Los_Angeles:20261212T170000
 DTEND;TZID=America/Los_Angeles:20261212T190000
-DTSTAMP:20261209T092556Z
+DTSTAMP:20261210T021942Z
 UID:funcheap-20261212-colorsofindiafreeholiday
 CATEGORIES:concert,free
 DESCRIPTION:https://sf.funcheap.com/colors-india-free-holiday-popup-indian
- -food-fest-dance-party-san-jos/\nLocation: san jose\nPrice: Free\nCategori
- es: concert\, free\nSource: funcheap/san-jose+funcheap/south-bay\n\nColors
-  of India is a free\, all-ages holiday pop-up at SPARK Social San José fe
- aturing Indian food vendors\, bars\, chai\, coffee\, sweet treats\, local 
- makers\, holiday shopping\, family activities\, and a dedicated kids area.
-  The program includes a Non Stop Bhangra dance party with DJs\, live dhol\
- , dance lessons\, and performances. Original Event Description: _Is Coming
-  to the South Bay!! 🌻 After 22 years of cultural celebrations\, we’re
-  excited to bring Non Stop Bhangra to San José with Colors of India-A Hol
- iday Pop-Up Experience! ✨ Join us at SPARK Social San José\, a vibrant 
- new outdoor gathering space in the heart of Creekside in downtown San Jos
- é\, for a colorful afternoon of music\, dance\, food\, holiday shopping\,
-  and family-friendly fun! If you’ve been a part of our @bhangraandbeats 
- Night Market celebrations in San Francisco\, you know the energy! And if y
- ou’re new to Non Stop Bhangra\, we can’t wait to celebrate with you! E
- veryone is welcome. 💛 ✨ What to Expect: 🍛 Indian Food Vendors + Ba
- y Area Flavors 🍹 Full Bars + Chai\, Coffee & Sweet Treats 🛍️ Local
-  Makers + Holiday Shopping 🎨 Family-Friendly Activities + Dedicated Kid
- s Area 🎶 Non Stop Bhangra Dance Party(DJ’s\, Live Dhol\, Dance Lesson
-  &
-LOCATION:san jose
+ -food-fest-dance-party-san-jos/\nLocation: south bay\nPrice: Free\nCategor
+ ies: concert\, free\nSource: funcheap/south-bay\n\nColors of India is a fr
+ ee\, all-ages holiday pop-up at SPARK Social San José featuring Indian fo
+ od vendors\, bars\, chai\, coffee\, sweet treats\, local makers\, holiday 
+ shopping\, family activities\, and a dedicated kids area. The program incl
+ udes a Non Stop Bhangra dance party with DJs\, live dhol\, dance lessons\,
+  and performances. Original Event Description: _Is Coming to the South Bay
+ !! 🌻 After 22 years of cultural celebrations\, we’re excited to bring
+  Non Stop Bhangra to San José with Colors of India-A Holiday Pop-Up Exper
+ ience! ✨ Join us at SPARK Social San José\, a vibrant new outdoor gathe
+ ring space in the heart of Creekside in downtown San José\, for a colorfu
+ l afternoon of music\, dance\, food\, holiday shopping\, and family-friend
+ ly fun! If you’ve been a part of our @bhangraandbeats Night Market celeb
+ rations in San Francisco\, you know the energy! And if you’re new to Non
+  Stop Bhangra\, we can’t wait to celebrate with you! Everyone is welcome
+ . 💛 ✨ What to Expect: 🍛 Indian Food Vendors + Bay Area Flavors 
+ 🍹 Full Bars + Chai\, Coffee & Sweet Treats 🛍️ Local Makers + Holid
+ ay Shopping 🎨 Family-Friendly Activities + Dedicated Kids Area 🎶 Non
+  Stop Bhangra Dance Party(DJ’s\, Live Dhol\, Dance Lesson &
+LOCATION:south bay
 URL:https://sf.funcheap.com/colors-india-free-holiday-popup-indian-food-fe
  st-dance-party-san-jos/
 END:VEVENT
@@ -147,7 +190,7 @@ BEGIN:VEVENT
 SUMMARY:Suicide Silence\, Emmure\, AngelMaker\, Synestia
 DTSTART:20261213T020000Z
 DTEND:20261213T040000Z
-DTSTAMP:20261209T092556Z
+DTSTAMP:20261210T021942Z
 UID:rZ7HnEZ1Afa7O7
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/suicide-silence-emmure-angelma
@@ -163,7 +206,7 @@ BEGIN:VEVENT
 SUMMARY:Olivia Rodrigo: The Unraveled Tour
 DTSTART:20261213T030000Z
 DTEND:20261213T050000Z
-DTSTAMP:20261209T092556Z
+DTSTAMP:20261210T021942Z
 UID:G5vYZ_aMbfsP1
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour
@@ -180,7 +223,7 @@ BEGIN:VEVENT
 SUMMARY:Virtual Riot & Blanke - Far From Home Tour
 DTSTART:20261213T040000Z
 DTEND:20261213T060000Z
-DTSTAMP:20261209T092556Z
+DTSTAMP:20261210T021942Z
 UID:G5vYZ_uk9C1cy
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/virtual-riot-blanke-far-from-home
@@ -196,7 +239,7 @@ BEGIN:VEVENT
 SUMMARY:Daine/ Eilish Constance
 DTSTART:20261213T040000Z
 DTEND:20261213T060000Z
-DTSTAMP:20261209T092556Z
+DTSTAMP:20261210T021942Z
 UID:rZ7HnEZ1A4ZYPS
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/daine-eilish-constance-neck-of
@@ -214,7 +257,7 @@ BEGIN:VEVENT
 SUMMARY:KATYA! A Holiday Spectacular
 DTSTART:20261213T040000Z
 DTEND:20261213T060000Z
-DTSTAMP:20261209T092556Z
+DTSTAMP:20261210T021942Z
 UID:rZ7HnEZ1Af13e7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/katya-a-holiday-spectacular-fe
@@ -250,7 +293,7 @@ BEGIN:VEVENT
 SUMMARY:AFTER PARTY FOR DAINE
 DTSTART:20261213T060000Z
 DTEND:20261213T093000Z
-DTSTAMP:20261209T092556Z
+DTSTAMP:20261210T021942Z
 UID:rZ7HnEZ1A4vE1K
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/after-party-for-daine-neck-of-
@@ -277,7 +320,7 @@ BEGIN:VEVENT
 SUMMARY:Silvestre Dangond - El Baile de Todos
 DTSTART:20261214T040000Z
 DTEND:20261214T060000Z
-DTSTAMP:20261209T092556Z
+DTSTAMP:20261210T021942Z
 UID:G5vYZ_8jd0kWO
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/silvestre-dangond-el-baile-de-tod
@@ -292,7 +335,7 @@ BEGIN:VEVENT
 SUMMARY:The Polish Ambassador
 DTSTART:20261218T040000Z
 DTEND:20261218T060000Z
-DTSTAMP:20261209T092556Z
+DTSTAMP:20261210T021942Z
 UID:rZ7HnEZ1AfuIO7
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/the-polish-ambassador-the-inde
@@ -312,7 +355,7 @@ BEGIN:VEVENT
 SUMMARY:Victoria Monét: Frequency Of Love Tour
 DTSTART:20261218T050000Z
 DTEND:20261218T070000Z
-DTSTAMP:20261209T092556Z
+DTSTAMP:20261210T021942Z
 UID:G5vYZ_320sgVQ
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/victoria-monet-frequency-of-love-
@@ -330,7 +373,7 @@ BEGIN:VEVENT
 SUMMARY:Petey USA
 DTSTART:20261219T050000Z
 DTEND:20261219T070000Z
-DTSTAMP:20261209T092556Z
+DTSTAMP:20261210T021942Z
 UID:rZ7HnEZ1AfGN-f
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/petey-usa-the-independent-tick
@@ -349,7 +392,7 @@ BEGIN:VEVENT
 SUMMARY:Nueve Lio - Night 1
 DTSTART:20261219T050000Z
 DTEND:20261219T070000Z
-DTSTAMP:20261209T092556Z
+DTSTAMP:20261210T021942Z
 UID:rZ7HnEZ1AfCZo7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/nueve-lio-night-brick-and-mort
@@ -368,7 +411,7 @@ BEGIN:VEVENT
 SUMMARY:Love Actually Live in Concert
 DTSTART:20261220T030000Z
 DTEND:20261220T050000Z
-DTSTAMP:20261209T092556Z
+DTSTAMP:20261210T021942Z
 UID:G5vYZ_CB5abhn
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/love-actually-live-in-concert-san
@@ -392,7 +435,7 @@ BEGIN:VEVENT
 SUMMARY:Wang Leehom  The Best Place II World Tour
 DTSTART:20261220T040000Z
 DTEND:20261220T060000Z
-DTSTAMP:20261209T092556Z
+DTSTAMP:20261210T021942Z
 UID:G5vYZ_8KPzcMP
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/wang-leehom-the-best-place-ii-san
@@ -416,7 +459,7 @@ BEGIN:VEVENT
 SUMMARY:YG: THE GENTLEMEN'S CLUB TOUR
 DTSTART:20261220T040000Z
 DTEND:20261220T060000Z
-DTSTAMP:20261209T092556Z
+DTSTAMP:20261210T021942Z
 UID:G5vYZ_u2LCDvy
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/yg-the-gentlemens-club-tour-oakla
@@ -432,7 +475,7 @@ BEGIN:VEVENT
 SUMMARY:Franc D'Ambrosio: HOME FOR THE HOLIDAYS
 DTSTART:20261220T040000Z
 DTEND:20261220T060000Z
-DTSTAMP:20261209T092556Z
+DTSTAMP:20261210T021942Z
 UID:rZ7HnEZ1AfGb-7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/franc-dambrosio-home-for-the-f
@@ -468,7 +511,7 @@ BEGIN:VEVENT
 SUMMARY:Divorced Dad Rock Night
 DTSTART:20261220T050000Z
 DTEND:20261220T070000Z
-DTSTAMP:20261209T092556Z
+DTSTAMP:20261210T021942Z
 UID:rZ7HnEZ1Afofo0
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/divorced-dad-rock-night-the-ri
@@ -488,30 +531,11 @@ URL:https://www.ticketweb.com/event/divorced-dad-rock-night-the-ritz-ticke
  ts/14454464
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Nueve Lio - Night 2
-DTSTART:20261220T050000Z
-DTEND:20261220T070000Z
-DTSTAMP:20261209T092556Z
-UID:rZ7HnEZ1AfCZof
-CATEGORIES:concert,free
-DESCRIPTION:https://www.ticketweb.com/event/nueve-lio-night-brick-and-mort
- ar-music-hall-tickets/14380454\nVenue: Brick and Mortar Music Hall\nLocati
- on: 1710 Mission Street \, San Francisco\, CA\nPrice: Free\nGenres: Music\
- , Hip-Hop/Rap\nCategories: concert\, free\nSource: ticketmaster/music\n\nA
- nyone under 21 years old must pay an additional $5 at the door in exchange
-  for a non-alcoholic drink ticket FOR ANY SHOW THAT IS ALL AGES or 18 & UP
- : Anyone under 21 years old must pay an additional $5 at the door in excha
- nge for a non-alcoholic drink ticket
-LOCATION:1710 Mission Street \, San Francisco\, CA
-URL:https://www.ticketweb.com/event/nueve-lio-night-brick-and-mortar-music
- -hall-tickets/14380454
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Set Your Goals\, I Am The Avalanche\, Doomsday\, Bad World\, Givea
  way
 DTSTART:20261221T020000Z
 DTEND:20261221T040000Z
-DTSTAMP:20261209T092556Z
+DTSTAMP:20261210T021942Z
 UID:rZ7HnEZ1Afasv0
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/set-your-goals-i-am-the-ritz-t
@@ -527,7 +551,7 @@ BEGIN:VEVENT
 SUMMARY:29th Annual Dave Koz & Friends Christmas Tour 2026
 DTSTART:20261223T040000Z
 DTEND:20261223T060000Z
-DTSTAMP:20261209T092556Z
+DTSTAMP:20261210T021942Z
 UID:G5vYZ_CnBCS6b
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/29th-annual-dave-koz-friends-chri
@@ -543,7 +567,7 @@ BEGIN:VEVENT
 SUMMARY:Sunami
 DTSTART:20261227T023000Z
 DTEND:20261227T043000Z
-DTSTAMP:20261209T092556Z
+DTSTAMP:20261210T021942Z
 UID:G5vYZ_4dBauT9
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/sunami-san-jose-california-12-26-
@@ -558,7 +582,7 @@ BEGIN:VEVENT
 SUMMARY:ILLENIUM (18+)
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261209T092556Z
+DTSTAMP:20261210T021942Z
 UID:G5vYZ_Kj0LtB6
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -583,7 +607,7 @@ BEGIN:VEVENT
 SUMMARY:(((folkYEAH!))) Presents - The Lemon Twigs w/ Tchotchke
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261209T092556Z
+DTSTAMP:20261210T021942Z
 UID:rZ7HnEZ1AfugbV
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/folkyeah-presents-the-moes-all
@@ -619,7 +643,7 @@ BEGIN:VEVENT
 SUMMARY:Above & Beyond NYE - Celebrating 40 Years of 1015 - Ages 21+
 DTSTART:20270101T040000Z
 DTEND:20270101T060000Z
-DTSTAMP:20261209T092556Z
+DTSTAMP:20261210T021942Z
 UID:Z7r9jZ1AA7oJZ
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AA7oJZ\nVenue: 1015 
@@ -632,7 +656,7 @@ BEGIN:VEVENT
 SUMMARY:ILLENIUM (18+)
 DTSTART:20270101T040000Z
 DTEND:20270101T060000Z
-DTSTAMP:20261209T092556Z
+DTSTAMP:20261210T021942Z
 UID:G5vYZ_KjPaQe2
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -658,7 +682,7 @@ BEGIN:VEVENT
 SUMMARY:Jamie XX - Ages 21+
 DTSTART:20270101T040000Z
 DTEND:20270101T060000Z
-DTSTAMP:20261209T092556Z
+DTSTAMP:20261210T021942Z
 UID:Z7r9jZ1AAeboU
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAeboU\nVenue: Pier 
@@ -671,7 +695,7 @@ BEGIN:VEVENT
 SUMMARY:NEW YEAR'S EVE PARTY WITH THE IT'S GOOD TO BE HERE DJ CREW!!!
 DTSTART:20270101T050000Z
 DTEND:20270101T070000Z
-DTSTAMP:20261209T092556Z
+DTSTAMP:20261210T021942Z
 UID:rZ7HnEZ1A4vt7d
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/new-years-eve-party-with-the-c
@@ -686,7 +710,7 @@ BEGIN:VEVENT
 SUMMARY:The Emo Night Tour
 DTSTART:20270101T050000Z
 DTEND:20270101T070000Z
-DTSTAMP:20261209T092556Z
+DTSTAMP:20261210T021942Z
 UID:rZ7HnEZ1A4vPPS
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/the-emo-night-tour-the-ritz-ti
@@ -715,7 +739,7 @@ BEGIN:VEVENT
 SUMMARY:ILLENIUM (18+)
 DTSTART:20270102T040000Z
 DTEND:20270102T060000Z
-DTSTAMP:20261209T092556Z
+DTSTAMP:20261210T021942Z
 UID:G5vYZ_KUqZNDV
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -740,7 +764,7 @@ BEGIN:VEVENT
 SUMMARY:Four Tet - Club Darc Season 2 NYE Week - Ages 21+
 DTSTART:20270103T040000Z
 DTEND:20270103T060000Z
-DTSTAMP:20261209T092556Z
+DTSTAMP:20261210T021942Z
 UID:Z7r9jZ1AAAZ_N
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAAZ_N\nVenue: Pier 
