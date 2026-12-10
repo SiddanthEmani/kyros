@@ -5,94 +5,10 @@ X-WR-CALDESC:Bay Area events curated by Kyros (San Jose first).
 X-WR-CALNAME:Kyros Bay Area Events
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-SUMMARY:[AI] Dinner & Demo Night - Physical AI
-DTSTART:20261210T023000Z
-DTEND:20261210T043000Z
-DTSTAMP:20261210T021942Z
-UID:evt-iczOKO31YekG4JS
-CATEGORIES:ai
-DESCRIPTION:https://lu.ma/k17yeg7d\nLocation: Mortar & Pestle Bar\, 3250 Z
- anker Rd #30\, San Jose\, CA 95134\, USA\nHost: South Bay Robotics\nCatego
- ries: ai\nSource: luma-html/san-francisco
-LOCATION:Mortar & Pestle Bar\, 3250 Zanker Rd #30\, San Jose\, CA 95134\, 
- USA
-URL:https://lu.ma/k17yeg7d
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Live] Assistant Benchmark Presents: Agent Wars
-DTSTART:20261210T030000Z
-DTEND:20261210T060000Z
-DTSTAMP:20261210T021942Z
-UID:evt-MCLGlQFzFD5mvDV
-CATEGORIES:ai,concert
-DESCRIPTION:https://lu.ma/hz1hopu7\nLocation: San Francisco\, CA\nHost: Me
- rit Systems\nCategories: ai\, concert\nSource: luma-html/san-francisco
-LOCATION:San Francisco\, CA
-URL:https://lu.ma/hz1hopu7
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Bay/Free] Free Talk: Catherine Breed on Swimming California’s E
- ntire Coast (SF)
-DTSTART;TZID=America/Los_Angeles:20261209T190000
-DTEND;TZID=America/Los_Angeles:20261209T210000
-DTSTAMP:20261210T021942Z
-UID:funcheap-20261209-freetalkcatherinebreedon
-CATEGORIES:community,free
-DESCRIPTION:https://sf.funcheap.com/free-talk-catherine-breed-swimming-cal
- ifornias-entire-coast-sf/\nVenue: human performance\, environmental connec
- tion\, and community impact meet. Earlier\nPrice: Free\nCategories: commun
- ity\, free\nSource: funcheap/san-francisco\n\nThe endurance athlete\, ocea
- n explorer & storyteller comes to KALW to discuss her landmark journey swi
- mming California’s coastline. Catherine Breed is redefining what modern 
- adventure can look like — where human performance\, environmental connec
- tion\, and community impact meet. Earlier this year\, she became the first
-  person to swim the length of California’s coast. Join her at KALW on De
- c. 9 for an intimate conversation moderated by Ben Trefny\, live and in pe
- rson at our Community Engagement Studio at 220 Montgomery St. Drawn to the
-  water from an early age\, Catherine’s journey began in elite competitiv
- e swimming\, representing UC Berkeley and the U.S. National Team. Years of
-  disciplined training shaped her understanding of resilience and focus\, b
- ut her true evolution began when she stepped beyond the structure of the p
- ool and into the vast unpredictability of open water. In 2016\, Catherine 
- found her home within San Francisco’s historic open-water swimming commu
- nity at the Dolphin Club\, where cold water\, powerful tides\, and a cultu
- re of bold exploration challenged her to redefine limits. Surrounded by le
- gendary swimmers and lifelong adventurers\, she began pursuing ambitious e
- ndurance sw
-LOCATION:human performance\, environmental connection\, and community impa
- ct meet. Earlier
-URL:https://sf.funcheap.com/free-talk-catherine-breed-swimming-californias
- -entire-coast-sf/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Live] Jamey Johnson - Traveling Truebadour Tour
-DTSTART:20261210T040000Z
-DTEND:20261210T060000Z
-DTSTAMP:20261210T021942Z
-UID:G5vYZ_GkymCSV
-CATEGORIES:concert
-DESCRIPTION:https://www.ticketmaster.com/jamey-johnson-traveling-truebadou
- r-tour-san-jose-california-12-09-2026/event/1C0064C1B9B8ECF4\nVenue: San J
- ose Civic\nLocation: 135 San Carlos St.\, San Jose\, CA\nGenres: Music\, C
- ountry\nHost: LIVE NATION MUSIC\nCategories: concert\nSource: ticketmaster
- /music\n\nUnfortunately\, the Event Organizer has had to cancel your event
- . You don't need to do a thing. We'll issue a refund to the [original meth
- od of payment](https://help.ticketmaster.com/hc/en-us/articles/96140748690
- 09) used at time of purchase\, as soon as funds are received from the Even
- t Organizer. It should appear on your account within 14-21 days. Please No
- te: If the tickets were transferred to you\, the refund will go to the fan
-  who originally purchased the tickets from Ticketmaster. Please see our [P
- urchase Policy](https://help.ticketmaster.com/hc/en-us/articles/1046579888
- 7953-Purchase-Policy) for more information.
-LOCATION:135 San Carlos St.\, San Jose\, CA
-URL:https://www.ticketmaster.com/jamey-johnson-traveling-truebadour-tour-s
- an-jose-california-12-09-2026/event/1C0064C1B9B8ECF4
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[Bay] THE SF DATABASE MEETUP: December
 DTSTART:20261211T013000Z
 DTEND:20261211T050000Z
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:evt-Pr7x5WB1PsSKemc
 CATEGORIES:community
 DESCRIPTION:https://lu.ma/planet-dhx0\nLocation: PlanetScale\, 108 Natoma 
@@ -105,7 +21,7 @@ BEGIN:VEVENT
 SUMMARY:[AI] Physical AI Meet-up: Deployed
 DTSTART:20261211T020000Z
 DTEND:20261211T070000Z
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:evt-HbzymdHTZnyk1G0
 CATEGORIES:ai
 DESCRIPTION:https://lu.ma/zkdhrj8m\nLocation: Oakland\, CA\nHost: Personal
@@ -114,10 +30,38 @@ LOCATION:Oakland\, CA
 URL:https://lu.ma/zkdhrj8m
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[Bay] SF Film Club: VFX & Score (#7)
+DTSTART:20261211T023000Z
+DTEND:20261211T050000Z
+DTSTAMP:20261210T215540Z
+UID:evt-KtBeIue57pkX1J0
+CATEGORIES:community
+DESCRIPTION:https://lu.ma/2xv9khur\nLocation: 2325 3rd St suite 429\, San 
+ Francisco\, CA 94107\, USA\nHost: SF Film Club\nCategories: community\nSou
+ rce: luma-html/san-francisco
+LOCATION:2325 3rd St suite 429\, San Francisco\, CA 94107\, USA
+URL:https://lu.ma/2xv9khur
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[AI] Two Talks at Bay Area Swift — Swift Automation & AI for the
+  App Store in Bitrig
+DTSTART:20261211T030000Z
+DTEND:20261211T050000Z
+DTSTAMP:20261210T215540Z
+UID:evt-RFHUfkkt0Ug61vb
+CATEGORIES:ai
+DESCRIPTION:https://lu.ma/xga430jj\nLocation: 45 Fremont Street\, 45 Fremo
+ nt St\, San Francisco\, CA 94105\, USA\nHost: SF Swift Language User Group
+  (SLUG) x CocoaHeads\nCategories: ai\nSource: luma-html/san-francisco
+LOCATION:45 Fremont Street\, 45 Fremont St\, San Francisco\, CA 94105\, US
+ A
+URL:https://lu.ma/xga430jj
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[Live] El Vez
 DTSTART:20261211T030000Z
 DTEND:20261211T050000Z
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:rZ7HnEZ1AfC7OV
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/el-vez-the-ritz-tickets/143848
@@ -131,7 +75,7 @@ BEGIN:VEVENT
 SUMMARY:[EDM] Strawberry Guy
 DTSTART:20261211T040000Z
 DTEND:20261211T060000Z
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:G5vYZ_53UKNHh
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/strawberry-guy-san-francisco-cali
@@ -145,46 +89,23 @@ URL:https://www.ticketmaster.com/strawberry-guy-san-francisco-california-1
  2-10-2026/event/1C0064B4B64E3F1B
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Live] Moe's Alley Presents: The Slackers w/ The Hot Takes
-DTSTART:20261211T040000Z
-DTEND:20261211T060000Z
-DTSTAMP:20261210T021942Z
-UID:rZ7HnEZ1Af1Axf
-CATEGORIES:concert
-DESCRIPTION:https://www.ticketweb.com/event/moes-alley-presents-the-slacke
- rs-moes-alley-tickets/14285894\nVenue: Moe's Alley\nLocation: 1535 Commerc
- ial Way\, Santa Cruz\, CA\nPrice: $30\nGenres: Music\, Alternative\, Ska\,
-  Rock\, Alternative Rock\nCategories: concert\nSource: ticketmaster/music\
- n\nMoe's Alley presents the return of Ska\, Reggae and Soul icons The Slac
- kers with special guests The Hot Takes! Thursday\, December 10\, 2026 Door
- s: 7pm // Show: 8pm $25 in advance // $30 day of the show 21+ * Tickets on
-  sale Friday\, Aug. 28th at 9am PT * * No Refunds | All sales are final * 
- Avoid scammers! Only purchase tickets from moesalley.com or ticketweb.com 
- * Tickets requested by email will be delivered 3 days prior to the event *
-  Will Call tickets will be available at the door on the day of the event =
- === THE SLACKERS For 35 years\, the NYC-based and critically acclaimed Sla
- ckers have been touring the world with their blend of Ska\, Reggae\, and S
- oul. Since 1991\, the Slackers have released fifteen albums and countless 
- singles\, while their 1000s of live performances feed their fans with ener
- getic sets of ecstatic music. The Slackers have been called 'the Sound of 
- New York' by the New York Times. They were described by Brooklyn Vegan as 
- a \, "rdquo" -> clean mix of Ska\, Reggae\, and Soul that gets dirtied up 
- by Vic Ruggiero's tough New York accent.' In April 2022\, The Slackers rel
- eased a new album\, \, "rdquo" -> Dont Let The Sunlight Fool Ya" (Pirates 
- Press) which quickly shot to the top of the US Billboard charts. The first
-  time that a Slackers' album has charted! Ironically after 30 years as a b
- and\, they qualified as a Billboard 'new artist!' The Washington Post note
- d that the Slackers \, "rdquo" -> remain at the top of their game." The ch
- art topping sales of \, "rdquo" -> Dont L
-LOCATION:1535 Commercial Way\, Santa Cruz\, CA
-URL:https://www.ticketweb.com/event/moes-alley-presents-the-slackers-moes-
- alley-tickets/14285894
+SUMMARY:[AI] Agent Factories: Alpha\, Moats & the Next Wave of AI (Drinks 
+ & Debate)
+DTSTART:20261212T010000Z
+DTEND:20261212T043000Z
+DTSTAMP:20261210T215540Z
+UID:evt-OF0tAAGdv5Hhxqg
+CATEGORIES:ai
+DESCRIPTION:https://lu.ma/tw49f5tt\nLocation: San Francisco\, CA\nHost: Pe
+ rsonal\nCategories: ai\nSource: luma-html/san-francisco
+LOCATION:San Francisco\, CA
+URL:https://lu.ma/tw49f5tt
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[EDM] The Slackers\, Monkey\, The Hellas\, DJ Docwood
 DTSTART:20261212T030000Z
 DTEND:20261212T050000Z
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:rZ7HnEZ1A4veaK
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/the-slackers-monkey-the-hellas
@@ -199,7 +120,7 @@ BEGIN:VEVENT
 SUMMARY:[EDM] Olivia Rodrigo: The Unraveled Tour
 DTSTART:20261212T030000Z
 DTEND:20261212T050000Z
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:G5vYZ_aMbKo0B
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour
@@ -216,7 +137,7 @@ BEGIN:VEVENT
 SUMMARY:[Live/Free] THE FLAMIN' GROOVIES
 DTSTART:20261212T040000Z
 DTEND:20261212T060000Z
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:rZ7HnEZ1AfayOf
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/the-flamin-groovies-the-crepe-
@@ -232,7 +153,7 @@ SUMMARY:[Free] SF’s “Jingle On the Way” 2026: Caroling & Free Train
  Rides at Sunset Dunes
 DTSTART;TZID=America/Los_Angeles:20261212T110000
 DTEND;TZID=America/Los_Angeles:20261212T140000
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:funcheap-20261212-sfsjingleontheway2026car
 CATEGORIES:free
 DESCRIPTION:https://sf.funcheap.com/sfs-jingle-2026-caroling-free-train-ri
@@ -263,7 +184,7 @@ SUMMARY:[Live/Free] “Colors of India” Free Holiday Pop-Up Indian Food
  Fest + Dance Party (San José)
 DTSTART;TZID=America/Los_Angeles:20261212T170000
 DTEND;TZID=America/Los_Angeles:20261212T190000
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:funcheap-20261212-colorsofindiafreeholiday
 CATEGORIES:concert,free
 DESCRIPTION:https://sf.funcheap.com/colors-india-free-holiday-popup-indian
@@ -294,7 +215,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] Suicide Silence\, Emmure\, AngelMaker\, Synestia
 DTSTART:20261213T020000Z
 DTEND:20261213T040000Z
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:rZ7HnEZ1Afa7O7
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/suicide-silence-emmure-angelma
@@ -310,7 +231,7 @@ BEGIN:VEVENT
 SUMMARY:[EDM] Olivia Rodrigo: The Unraveled Tour
 DTSTART:20261213T030000Z
 DTEND:20261213T050000Z
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:G5vYZ_aMbfsP1
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour
@@ -327,7 +248,7 @@ BEGIN:VEVENT
 SUMMARY:[EDM] Virtual Riot & Blanke - Far From Home Tour
 DTSTART:20261213T040000Z
 DTEND:20261213T060000Z
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:G5vYZ_uk9C1cy
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/virtual-riot-blanke-far-from-home
@@ -343,7 +264,7 @@ BEGIN:VEVENT
 SUMMARY:[Live/Free] Daine/ Eilish Constance
 DTSTART:20261213T040000Z
 DTEND:20261213T060000Z
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:rZ7HnEZ1A4ZYPS
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/daine-eilish-constance-neck-of
@@ -361,7 +282,7 @@ BEGIN:VEVENT
 SUMMARY:[Live/Free] KATYA! A Holiday Spectacular
 DTSTART:20261213T040000Z
 DTEND:20261213T060000Z
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:rZ7HnEZ1Af13e7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/katya-a-holiday-spectacular-fe
@@ -394,38 +315,11 @@ URL:https://www.ticketweb.com/event/katya-a-holiday-spectacular-feinsteins
  -at-the-nikko-tickets/14292084
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[EDM] AFTER PARTY FOR DAINE
-DTSTART:20261213T060000Z
-DTEND:20261213T093000Z
-DTSTAMP:20261210T021942Z
-UID:rZ7HnEZ1A4vE1K
-CATEGORIES:edm
-DESCRIPTION:https://www.ticketweb.com/event/after-party-for-daine-neck-of-
- the-woods-tickets/15067293\nVenue: Neck of the Woods\nLocation: 406 Clemen
- t St\, San Francisco\, CA\nPrice: $13\nGenres: Music\, Dance/Electronic\nC
- ategories: edm\nSource: ticketmaster/music\n\n21+ Maja Blast is super hype
- d to host the official afterparty for Daine's Endless Aw and Agony tour st
- op at Neck of the Woods! We're keeping the energy high downstairs in true 
- Maja Blast fashion! Expect a wildly fun\, genre-blended dance floor\, heav
- y cross-pollination of club sounds\, and a few surprises to keep the night
-  going strong. Behind the decks\, Maja Blast is the Bay Area DJ duo and pa
- rty collective of Manny Trevino (nofi) and Neha Jagannath (jaag). Bonded b
- y a shared mission to free form expression in underground spaces\, they've
-  built a vibrant\, queer-inclusive community known for high-energy\, unpre
- dictable sets. Maja Blast is all about bringing people together on the dan
- ce floor. This event is 21 and over. Any ticket holder unable to present v
- alid identification indicating that they are at least 21 years of age will
-  not be admitted to this event\, and will not be eligible for a refund.
-LOCATION:406 Clement St\, San Francisco\, CA
-URL:https://www.ticketweb.com/event/after-party-for-daine-neck-of-the-wood
- s-tickets/15067293
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[Bay/Free] Patchwork Show Makers Market & Community Festival (Jack
   London Square)
 DTSTART;TZID=America/Los_Angeles:20261212T230000
 DTEND;TZID=America/Los_Angeles:20261213T170000
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:funcheap-20261212-patchworkshowmakersmarke
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/patchwork-show-makers-market-community
@@ -456,7 +350,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] Silvestre Dangond - El Baile de Todos
 DTSTART:20261214T040000Z
 DTEND:20261214T060000Z
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:G5vYZ_8jd0kWO
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/silvestre-dangond-el-baile-de-tod
@@ -471,7 +365,7 @@ BEGIN:VEVENT
 SUMMARY:[EDM] The Polish Ambassador
 DTSTART:20261218T040000Z
 DTEND:20261218T060000Z
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:rZ7HnEZ1AfuIO7
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/the-polish-ambassador-the-inde
@@ -491,7 +385,7 @@ BEGIN:VEVENT
 SUMMARY:[EDM] Victoria Monét: Frequency Of Love Tour
 DTSTART:20261218T050000Z
 DTEND:20261218T070000Z
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:G5vYZ_320sgVQ
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/victoria-monet-frequency-of-love-
@@ -510,7 +404,7 @@ SUMMARY:[Bay] 24th Annual “Unsilent Night” SF’s Boombox Xmas Parade
  in The Mission (2026)
 DTSTART;TZID=America/Los_Angeles:20261218T183000
 DTEND;TZID=America/Los_Angeles:20261218T203000
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:funcheap-20261218-24thannualunsilentnights
 CATEGORIES:community
 DESCRIPTION:https://sf.funcheap.com/unsilent-night-sf-mission/\nVenue: and
@@ -542,7 +436,7 @@ SUMMARY:[Bay] UC Berkeley’s 1st “Unsilent Night” Boombox Xmas Parade
   (2026)
 DTSTART;TZID=America/Los_Angeles:20261218T183000
 DTEND;TZID=America/Los_Angeles:20261218T203000
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:funcheap-20261218-ucberkeleys1stunsilentni
 CATEGORIES:community
 DESCRIPTION:https://sf.funcheap.com/unsilent-night-berekley/\nVenue: and M
@@ -574,7 +468,7 @@ SUMMARY:[Bay] Healdsburg’s 1st “Unsilent Night” Boombox Xmas Parade
  (2026)
 DTSTART;TZID=America/Los_Angeles:20261218T183000
 DTEND;TZID=America/Los_Angeles:20261218T203000
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:funcheap-20261218-healdsburgs1stunsilentni
 CATEGORIES:community
 DESCRIPTION:https://sf.funcheap.com/unsilent-night-healdsburg/\nVenue: and
@@ -602,10 +496,28 @@ LOCATION:and Matheson Street\, Healdsburg\, CA FREE Bring a boombox\, phon
 URL:https://sf.funcheap.com/unsilent-night-healdsburg/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[Live] House of Funk
+DTSTART:20261219T050000Z
+DTEND:20261219T070000Z
+DTSTAMP:20261210T215540Z
+UID:rZ7HnEZ1A47Ajd
+CATEGORIES:concert
+DESCRIPTION:https://www.ticketweb.com/event/house-of-funk-the-ritz-tickets
+ /15105703\nVenue: The Ritz\nLocation: 400 S 1st St\, San Jose\, CA\nPrice:
+  $19-$521\nGenres: Music\, R&B\, Funk\nCategories: concert\nSource: ticket
+ master/music\n\nThis event is 21 and over. Any ticket holder unable to pre
+ sent valid identification indicating that they are at least 21 years of ag
+ e will not be admitted to this event\, and will not be eligible for a refu
+ nd.
+LOCATION:400 S 1st St\, San Jose\, CA
+URL:https://www.ticketweb.com/event/house-of-funk-the-ritz-tickets/1510570
+ 3
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[Live/Free] Petey USA
 DTSTART:20261219T050000Z
 DTEND:20261219T070000Z
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:rZ7HnEZ1AfGN-f
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/petey-usa-the-independent-tick
@@ -624,7 +536,7 @@ BEGIN:VEVENT
 SUMMARY:[Live/Free] Nueve Lio - Night 1
 DTSTART:20261219T050000Z
 DTEND:20261219T070000Z
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:rZ7HnEZ1AfCZo7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/nueve-lio-night-brick-and-mort
@@ -643,7 +555,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] Love Actually Live in Concert
 DTSTART:20261220T030000Z
 DTEND:20261220T050000Z
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:G5vYZ_CB5abhn
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/love-actually-live-in-concert-san
@@ -667,7 +579,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] Wang Leehom  The Best Place II World Tour
 DTSTART:20261220T040000Z
 DTEND:20261220T060000Z
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:G5vYZ_8KPzcMP
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/wang-leehom-the-best-place-ii-san
@@ -691,7 +603,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] YG: THE GENTLEMEN'S CLUB TOUR
 DTSTART:20261220T040000Z
 DTEND:20261220T060000Z
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:G5vYZ_u2LCDvy
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/yg-the-gentlemens-club-tour-oakla
@@ -707,7 +619,7 @@ BEGIN:VEVENT
 SUMMARY:[Live/Free] Franc D'Ambrosio: HOME FOR THE HOLIDAYS
 DTSTART:20261220T040000Z
 DTEND:20261220T060000Z
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:rZ7HnEZ1AfGb-7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/franc-dambrosio-home-for-the-f
@@ -743,7 +655,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] Divorced Dad Rock Night
 DTSTART:20261220T050000Z
 DTEND:20261220T070000Z
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:rZ7HnEZ1Afofo0
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/divorced-dad-rock-night-the-ri
@@ -767,7 +679,7 @@ SUMMARY:[Live] Set Your Goals\, I Am The Avalanche\, Doomsday\, Bad World\
  , Giveaway
 DTSTART:20261221T020000Z
 DTEND:20261221T040000Z
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:rZ7HnEZ1Afasv0
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/set-your-goals-i-am-the-ritz-t
@@ -783,7 +695,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] 29th Annual Dave Koz & Friends Christmas Tour 2026
 DTSTART:20261223T040000Z
 DTEND:20261223T060000Z
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:G5vYZ_CnBCS6b
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/29th-annual-dave-koz-friends-chri
@@ -800,7 +712,7 @@ SUMMARY:[Bay/Free] Free Advance Screening Movie Tickets “Mr. Irrelevant
  ” (Century 20 / San Jose)
 DTSTART;TZID=America/Los_Angeles:20261225T190000
 DTEND;TZID=America/Los_Angeles:20261225T210000
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:funcheap-20261225-freeadvancescreeningmovi
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/free-advance-screening-movie-tickets-i
@@ -828,7 +740,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] Sunami
 DTSTART:20261227T023000Z
 DTEND:20261227T043000Z
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:G5vYZ_4dBauT9
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/sunami-san-jose-california-12-26-
@@ -843,7 +755,7 @@ BEGIN:VEVENT
 SUMMARY:[EDM] ILLENIUM (18+)
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:G5vYZ_Kj0LtB6
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -869,7 +781,7 @@ SUMMARY:[Live/Free] (((folkYEAH!))) Presents - The Lemon Twigs w/ Tchotchk
  e
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:rZ7HnEZ1AfugbV
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/folkyeah-presents-the-moes-all
@@ -905,7 +817,7 @@ BEGIN:VEVENT
 SUMMARY:[EDM] Above & Beyond NYE - Celebrating 40 Years of 1015 - Ages 21+
 DTSTART:20270101T040000Z
 DTEND:20270101T060000Z
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:Z7r9jZ1AA7oJZ
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AA7oJZ\nVenue: 1015 
@@ -918,7 +830,7 @@ BEGIN:VEVENT
 SUMMARY:[EDM] ILLENIUM (18+)
 DTSTART:20270101T040000Z
 DTEND:20270101T060000Z
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:G5vYZ_KjPaQe2
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -941,24 +853,11 @@ URL:https://www.ticketmaster.com/illenium-18-san-francisco-california-12-3
  1-2026/event/1C0065372525A08F
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[EDM] Jamie XX - Ages 21+
-DTSTART:20270101T040000Z
-DTEND:20270101T060000Z
-DTSTAMP:20261210T021942Z
-UID:Z7r9jZ1AAeboU
-CATEGORIES:edm
-DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAeboU\nVenue: Pier 
- 48\nLocation: Pier 48\, Shed A\, San Francisco\, CA\nGenres: Music\, Dance
- /Electronic\nCategories: edm\nSource: ticketmaster/music
-LOCATION:Pier 48\, Shed A\, San Francisco\, CA
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAeboU
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[EDM] NEW YEAR'S EVE PARTY WITH THE IT'S GOOD TO BE HERE DJ CREW!!
  !
 DTSTART:20270101T050000Z
 DTEND:20270101T070000Z
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:rZ7HnEZ1A4vt7d
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/new-years-eve-party-with-the-c
@@ -973,7 +872,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] The Emo Night Tour
 DTSTART:20270101T050000Z
 DTEND:20270101T070000Z
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:rZ7HnEZ1A4vPPS
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/the-emo-night-tour-the-ritz-ti
@@ -1003,7 +902,7 @@ SUMMARY:[Bay/Free] San Francisco New Year’s Eve Fireworks at Midnight (2
  026/2027)
 DTSTART;TZID=America/Los_Angeles:20261231T235900
 DTEND;TZID=America/Los_Angeles:20270101T233000
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:funcheap-20261231-sanfrancisconewyearsevef
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/san-francisco-new-years-eve-fireworks/
@@ -1034,7 +933,7 @@ BEGIN:VEVENT
 SUMMARY:[EDM] ILLENIUM (18+)
 DTSTART:20270102T040000Z
 DTEND:20270102T060000Z
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:G5vYZ_KUqZNDV
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -1059,7 +958,7 @@ BEGIN:VEVENT
 SUMMARY:[EDM] Four Tet - Club Darc Season 2 NYE Week - Ages 21+
 DTSTART:20270103T040000Z
 DTEND:20270103T060000Z
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:Z7r9jZ1AAAZ_N
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAAZ_N\nVenue: Pier 
@@ -1067,5 +966,58 @@ DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAAZ_N\nVenue: Pier
  /Electronic\, Club Dance\nCategories: edm\nSource: ticketmaster/music
 LOCATION:Pier 48\, Shed A\, San Francisco\, CA
 URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAZ_N
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[EDM] Full Circle Boys - Day 1 Tour Experience
+DTSTART:20270109T033000Z
+DTEND:20270109T053000Z
+DTSTAMP:20261210T215540Z
+UID:1ae0Z_pG_-ZZd5AG
+CATEGORIES:edm
+DESCRIPTION:https://www.ticketweb.com/event/full-circle-boys-brick-mortar-
+ music-hall-tickets/14418944?REFERRAL_ID=tmfeed\nVenue: Brick & Mortar Musi
+ c Hall\nLocation: 1710 Mission Street\, San Francisco\, CA\nGenres: Music\
+ , Pop\, Electro Pop\nCategories: edm\nSource: ticketmaster/music
+LOCATION:1710 Mission Street\, San Francisco\, CA
+URL:https://www.ticketweb.com/event/full-circle-boys-brick-mortar-music-ha
+ ll-tickets/14418944?REFERRAL_ID=tmfeed
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Live] Love In The Club: 2000's Hip Hop & R&B Dance Party
+DTSTART:20270109T043000Z
+DTEND:20270109T063000Z
+DTSTAMP:20261210T215540Z
+UID:rZ7HnEZ1A4v_4S
+CATEGORIES:concert
+DESCRIPTION:https://www.ticketweb.com/event/love-in-the-club-2000s-the-rit
+ z-tickets/15059573\nVenue: The Ritz\nLocation: 400 S 1st St\, San Jose\, C
+ A\nPrice: $263-$521\nGenres: Music\, Hip-Hop/Rap\nCategories: concert\nSou
+ rce: ticketmaster/music\n\nThis event is 18 and over. Any ticket holder un
+ able to present valid identification indicating that they are at least 18 
+ years of age will not be admitted to this event\, and will not be eligible
+  for a refund.
+LOCATION:400 S 1st St\, San Jose\, CA
+URL:https://www.ticketweb.com/event/love-in-the-club-2000s-the-ritz-ticket
+ s/15059573
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[EDM] Com Truise b2b Matthew Dear
+DTSTART:20270109T050000Z
+DTEND:20270109T070000Z
+DTSTAMP:20261210T215540Z
+UID:rZ7HnEZ1Afa7x7
+CATEGORIES:edm
+DESCRIPTION:https://www.ticketweb.com/event/com-truise-b2b-matthew-dear-th
+ e-independent-tickets/14244884\nVenue: The Independent\nLocation: 628 Divi
+ sadero St\, San Francisco\, CA\nPrice: $37\nGenres: Music\, Alternative\, 
+ Alternative Rock\, Dance/Electronic\, Glitch\nCategories: edm\nSource: tic
+ ketmaster/music\n\nPlease note - there is a delivery delay set for 2 weeks
+  prior to show. This event is 18 and over. Any ticket holder unable to pre
+ sent valid identification indicating that they are at least 18 years of ag
+ e will not be admitted to this event\, and will not be eligible for a refu
+ nd. Support acts subject to change without refund.
+LOCATION:628 Divisadero St\, San Francisco\, CA
+URL:https://www.ticketweb.com/event/com-truise-b2b-matthew-dear-the-indepe
+ ndent-tickets/14244884
 END:VEVENT
 END:VCALENDAR

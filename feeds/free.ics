@@ -5,44 +5,10 @@ X-WR-CALDESC:Kyros Free — free events\, San Jose first.
 X-WR-CALNAME:Kyros Free
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-SUMMARY:Free Talk: Catherine Breed on Swimming California’s Entire Coast
-  (SF)
-DTSTART;TZID=America/Los_Angeles:20261209T190000
-DTEND;TZID=America/Los_Angeles:20261209T210000
-DTSTAMP:20261210T021942Z
-UID:funcheap-20261209-freetalkcatherinebreedon
-CATEGORIES:community,free
-DESCRIPTION:https://sf.funcheap.com/free-talk-catherine-breed-swimming-cal
- ifornias-entire-coast-sf/\nVenue: human performance\, environmental connec
- tion\, and community impact meet. Earlier\nPrice: Free\nCategories: commun
- ity\, free\nSource: funcheap/san-francisco\n\nThe endurance athlete\, ocea
- n explorer & storyteller comes to KALW to discuss her landmark journey swi
- mming California’s coastline. Catherine Breed is redefining what modern 
- adventure can look like — where human performance\, environmental connec
- tion\, and community impact meet. Earlier this year\, she became the first
-  person to swim the length of California’s coast. Join her at KALW on De
- c. 9 for an intimate conversation moderated by Ben Trefny\, live and in pe
- rson at our Community Engagement Studio at 220 Montgomery St. Drawn to the
-  water from an early age\, Catherine’s journey began in elite competitiv
- e swimming\, representing UC Berkeley and the U.S. National Team. Years of
-  disciplined training shaped her understanding of resilience and focus\, b
- ut her true evolution began when she stepped beyond the structure of the p
- ool and into the vast unpredictability of open water. In 2016\, Catherine 
- found her home within San Francisco’s historic open-water swimming commu
- nity at the Dolphin Club\, where cold water\, powerful tides\, and a cultu
- re of bold exploration challenged her to redefine limits. Surrounded by le
- gendary swimmers and lifelong adventurers\, she began pursuing ambitious e
- ndurance sw
-LOCATION:human performance\, environmental connection\, and community impa
- ct meet. Earlier
-URL:https://sf.funcheap.com/free-talk-catherine-breed-swimming-californias
- -entire-coast-sf/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:THE FLAMIN' GROOVIES
 DTSTART:20261212T040000Z
 DTEND:20261212T060000Z
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:rZ7HnEZ1AfayOf
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/the-flamin-groovies-the-crepe-
@@ -58,7 +24,7 @@ SUMMARY:SF’s “Jingle On the Way” 2026: Caroling & Free Train Rides a
  t Sunset Dunes
 DTSTART;TZID=America/Los_Angeles:20261212T110000
 DTEND;TZID=America/Los_Angeles:20261212T140000
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:funcheap-20261212-sfsjingleontheway2026car
 CATEGORIES:free
 DESCRIPTION:https://sf.funcheap.com/sfs-jingle-2026-caroling-free-train-ri
@@ -89,7 +55,7 @@ SUMMARY:“Colors of India” Free Holiday Pop-Up Indian Food Fest + Dance
   Party (San José)
 DTSTART;TZID=America/Los_Angeles:20261212T170000
 DTEND;TZID=America/Los_Angeles:20261212T190000
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:funcheap-20261212-colorsofindiafreeholiday
 CATEGORIES:concert,free
 DESCRIPTION:https://sf.funcheap.com/colors-india-free-holiday-popup-indian
@@ -120,7 +86,7 @@ BEGIN:VEVENT
 SUMMARY:Daine/ Eilish Constance
 DTSTART:20261213T040000Z
 DTEND:20261213T060000Z
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:rZ7HnEZ1A4ZYPS
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/daine-eilish-constance-neck-of
@@ -138,7 +104,7 @@ BEGIN:VEVENT
 SUMMARY:KATYA! A Holiday Spectacular
 DTSTART:20261213T040000Z
 DTEND:20261213T060000Z
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:rZ7HnEZ1Af13e7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/katya-a-holiday-spectacular-fe
@@ -175,7 +141,7 @@ SUMMARY:Patchwork Show Makers Market & Community Festival (Jack London Squ
  are)
 DTSTART;TZID=America/Los_Angeles:20261212T230000
 DTEND;TZID=America/Los_Angeles:20261213T170000
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:funcheap-20261212-patchworkshowmakersmarke
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/patchwork-show-makers-market-community
@@ -206,7 +172,7 @@ BEGIN:VEVENT
 SUMMARY:Petey USA
 DTSTART:20261219T050000Z
 DTEND:20261219T070000Z
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:rZ7HnEZ1AfGN-f
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/petey-usa-the-independent-tick
@@ -225,7 +191,7 @@ BEGIN:VEVENT
 SUMMARY:Nueve Lio - Night 1
 DTSTART:20261219T050000Z
 DTEND:20261219T070000Z
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:rZ7HnEZ1AfCZo7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/nueve-lio-night-brick-and-mort
@@ -244,7 +210,7 @@ BEGIN:VEVENT
 SUMMARY:Franc D'Ambrosio: HOME FOR THE HOLIDAYS
 DTSTART:20261220T040000Z
 DTEND:20261220T060000Z
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:rZ7HnEZ1AfGb-7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/franc-dambrosio-home-for-the-f
@@ -281,7 +247,7 @@ SUMMARY:Free Advance Screening Movie Tickets “Mr. Irrelevant” (Century
   20 / San Jose)
 DTSTART;TZID=America/Los_Angeles:20261225T190000
 DTEND;TZID=America/Los_Angeles:20261225T210000
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:funcheap-20261225-freeadvancescreeningmovi
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/free-advance-screening-movie-tickets-i
@@ -309,7 +275,7 @@ BEGIN:VEVENT
 SUMMARY:(((folkYEAH!))) Presents - The Lemon Twigs w/ Tchotchke
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:rZ7HnEZ1AfugbV
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/folkyeah-presents-the-moes-all
@@ -345,7 +311,7 @@ BEGIN:VEVENT
 SUMMARY:San Francisco New Year’s Eve Fireworks at Midnight (2026/2027)
 DTSTART;TZID=America/Los_Angeles:20261231T235900
 DTEND;TZID=America/Los_Angeles:20270101T233000
-DTSTAMP:20261210T021942Z
+DTSTAMP:20261210T215540Z
 UID:funcheap-20261231-sanfrancisconewyearsevef
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/san-francisco-new-years-eve-fireworks/
