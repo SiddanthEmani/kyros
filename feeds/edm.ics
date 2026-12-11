@@ -5,27 +5,10 @@ X-WR-CALDESC:Kyros EDM — edm events\, San Jose first.
 X-WR-CALNAME:Kyros EDM
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-SUMMARY:Strawberry Guy
-DTSTART:20261211T040000Z
-DTEND:20261211T060000Z
-DTSTAMP:20261210T215540Z
-UID:G5vYZ_53UKNHh
-CATEGORIES:edm
-DESCRIPTION:https://www.ticketmaster.com/strawberry-guy-san-francisco-cali
- fornia-12-10-2026/event/1C0064B4B64E3F1B\nVenue: The Fillmore\nLocation: 1
- 805 Geary Boulevard\, San Francisco\, CA\nGenres: Music\, Pop\, Electro Po
- p\nHost: LIVE NATION MUSIC\nCategories: edm\nSource: ticketmaster/music\n\
- nOPEN DANCE FLOOR / STANDING ROOM ONLY Doors 7:00pm / Show 8:00pm OPEN DAN
- CE FLOOR / STANDING ROOM ONLY Doors 7:00pm / Show 8:00pm
-LOCATION:1805 Geary Boulevard\, San Francisco\, CA
-URL:https://www.ticketmaster.com/strawberry-guy-san-francisco-california-1
- 2-10-2026/event/1C0064B4B64E3F1B
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:The Slackers\, Monkey\, The Hellas\, DJ Docwood
 DTSTART:20261212T030000Z
 DTEND:20261212T050000Z
-DTSTAMP:20261210T215540Z
+DTSTAMP:20261211T133123Z
 UID:rZ7HnEZ1A4veaK
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/the-slackers-monkey-the-hellas
@@ -40,7 +23,7 @@ BEGIN:VEVENT
 SUMMARY:Olivia Rodrigo: The Unraveled Tour
 DTSTART:20261212T030000Z
 DTEND:20261212T050000Z
-DTSTAMP:20261210T215540Z
+DTSTAMP:20261211T133123Z
 UID:G5vYZ_aMbKo0B
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour
@@ -57,7 +40,7 @@ BEGIN:VEVENT
 SUMMARY:Olivia Rodrigo: The Unraveled Tour
 DTSTART:20261213T030000Z
 DTEND:20261213T050000Z
-DTSTAMP:20261210T215540Z
+DTSTAMP:20261211T133123Z
 UID:G5vYZ_aMbfsP1
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour
@@ -74,7 +57,7 @@ BEGIN:VEVENT
 SUMMARY:Virtual Riot & Blanke - Far From Home Tour
 DTSTART:20261213T040000Z
 DTEND:20261213T060000Z
-DTSTAMP:20261210T215540Z
+DTSTAMP:20261211T133123Z
 UID:G5vYZ_uk9C1cy
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/virtual-riot-blanke-far-from-home
@@ -90,7 +73,7 @@ BEGIN:VEVENT
 SUMMARY:The Polish Ambassador
 DTSTART:20261218T040000Z
 DTEND:20261218T060000Z
-DTSTAMP:20261210T215540Z
+DTSTAMP:20261211T133123Z
 UID:rZ7HnEZ1AfuIO7
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/the-polish-ambassador-the-inde
@@ -110,7 +93,7 @@ BEGIN:VEVENT
 SUMMARY:Victoria Monét: Frequency Of Love Tour
 DTSTART:20261218T050000Z
 DTEND:20261218T070000Z
-DTSTAMP:20261210T215540Z
+DTSTAMP:20261211T133123Z
 UID:G5vYZ_320sgVQ
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/victoria-monet-frequency-of-love-
@@ -128,7 +111,7 @@ BEGIN:VEVENT
 SUMMARY:ILLENIUM (18+)
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261210T215540Z
+DTSTAMP:20261211T133123Z
 UID:G5vYZ_Kj0LtB6
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -153,7 +136,7 @@ BEGIN:VEVENT
 SUMMARY:Above & Beyond NYE - Celebrating 40 Years of 1015 - Ages 21+
 DTSTART:20270101T040000Z
 DTEND:20270101T060000Z
-DTSTAMP:20261210T215540Z
+DTSTAMP:20261211T133123Z
 UID:Z7r9jZ1AA7oJZ
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AA7oJZ\nVenue: 1015 
@@ -166,7 +149,7 @@ BEGIN:VEVENT
 SUMMARY:ILLENIUM (18+)
 DTSTART:20270101T040000Z
 DTEND:20270101T060000Z
-DTSTAMP:20261210T215540Z
+DTSTAMP:20261211T133123Z
 UID:G5vYZ_KjPaQe2
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -192,7 +175,7 @@ BEGIN:VEVENT
 SUMMARY:NEW YEAR'S EVE PARTY WITH THE IT'S GOOD TO BE HERE DJ CREW!!!
 DTSTART:20270101T050000Z
 DTEND:20270101T070000Z
-DTSTAMP:20261210T215540Z
+DTSTAMP:20261211T133123Z
 UID:rZ7HnEZ1A4vt7d
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/new-years-eve-party-with-the-c
@@ -207,7 +190,7 @@ BEGIN:VEVENT
 SUMMARY:ILLENIUM (18+)
 DTSTART:20270102T040000Z
 DTEND:20270102T060000Z
-DTSTAMP:20261210T215540Z
+DTSTAMP:20261211T133123Z
 UID:G5vYZ_KUqZNDV
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -232,7 +215,7 @@ BEGIN:VEVENT
 SUMMARY:Four Tet - Club Darc Season 2 NYE Week - Ages 21+
 DTSTART:20270103T040000Z
 DTEND:20270103T060000Z
-DTSTAMP:20261210T215540Z
+DTSTAMP:20261211T133123Z
 UID:Z7r9jZ1AAAZ_N
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAAZ_N\nVenue: Pier 
@@ -245,7 +228,7 @@ BEGIN:VEVENT
 SUMMARY:Full Circle Boys - Day 1 Tour Experience
 DTSTART:20270109T033000Z
 DTEND:20270109T053000Z
-DTSTAMP:20261210T215540Z
+DTSTAMP:20261211T133123Z
 UID:1ae0Z_pG_-ZZd5AG
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/full-circle-boys-brick-mortar-
@@ -260,7 +243,7 @@ BEGIN:VEVENT
 SUMMARY:Com Truise b2b Matthew Dear
 DTSTART:20270109T050000Z
 DTEND:20270109T070000Z
-DTSTAMP:20261210T215540Z
+DTSTAMP:20261211T133123Z
 UID:rZ7HnEZ1Afa7x7
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/com-truise-b2b-matthew-dear-th
@@ -275,5 +258,27 @@ DESCRIPTION:https://www.ticketweb.com/event/com-truise-b2b-matthew-dear-th
 LOCATION:628 Divisadero St\, San Francisco\, CA
 URL:https://www.ticketweb.com/event/com-truise-b2b-matthew-dear-the-indepe
  ndent-tickets/14244884
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Afrobeats Nite Santa Cruz with La Familia SC\, DJ Monk Earl & DJ X
+ XIIIHRS
+DTSTART:20270110T040000Z
+DTEND:20270110T060000Z
+DTSTAMP:20261211T133123Z
+UID:rZ7HnEZ1A47kZS
+CATEGORIES:edm
+DESCRIPTION:https://www.ticketweb.com/event/afrobeats-nite-santa-cruz-with
+ -moes-alley-tickets/15106033\nVenue: Moe's Alley\nLocation: 1535 Commercia
+ l Way\, Santa Cruz\, CA\nPrice: $28\nGenres: Music\, World\, Afro-Beat\nCa
+ tegories: edm\nSource: ticketmaster/music\n\nAfrobeats Nite Santa Cruz wit
+ h La Familia SC\, DJ Monk Earl & DJ XXIIIHRS! Saturday\, January 9\, 2027 
+ Doors: 8pm / Show: 8pm $23 in advance / $25 day of the show 21+ *Follow @a
+ frobeats_nite_santa_cruz for announcements about how to get free tickets t
+ o the show* This event is 21 and over. Any ticket holder unable to present
+  valid identification indicating that they are at least 21 years of age wi
+ ll not be admitted to this event\, and will not be eligible for a refund.
+LOCATION:1535 Commercial Way\, Santa Cruz\, CA
+URL:https://www.ticketweb.com/event/afrobeats-nite-santa-cruz-with-moes-al
+ ley-tickets/15106033
 END:VEVENT
 END:VCALENDAR

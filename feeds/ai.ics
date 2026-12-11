@@ -5,38 +5,11 @@ X-WR-CALDESC:Kyros AI — ai events\, San Jose first.
 X-WR-CALNAME:Kyros AI
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-SUMMARY:Physical AI Meet-up: Deployed
-DTSTART:20261211T020000Z
-DTEND:20261211T070000Z
-DTSTAMP:20261210T215540Z
-UID:evt-HbzymdHTZnyk1G0
-CATEGORIES:ai
-DESCRIPTION:https://lu.ma/zkdhrj8m\nLocation: Oakland\, CA\nHost: Personal
- \nCategories: ai\nSource: luma-html/san-francisco
-LOCATION:Oakland\, CA
-URL:https://lu.ma/zkdhrj8m
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Two Talks at Bay Area Swift — Swift Automation & AI for the App 
- Store in Bitrig
-DTSTART:20261211T030000Z
-DTEND:20261211T050000Z
-DTSTAMP:20261210T215540Z
-UID:evt-RFHUfkkt0Ug61vb
-CATEGORIES:ai
-DESCRIPTION:https://lu.ma/xga430jj\nLocation: 45 Fremont Street\, 45 Fremo
- nt St\, San Francisco\, CA 94105\, USA\nHost: SF Swift Language User Group
-  (SLUG) x CocoaHeads\nCategories: ai\nSource: luma-html/san-francisco
-LOCATION:45 Fremont Street\, 45 Fremont St\, San Francisco\, CA 94105\, US
- A
-URL:https://lu.ma/xga430jj
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Agent Factories: Alpha\, Moats & the Next Wave of AI (Drinks & Deb
  ate)
 DTSTART:20261212T010000Z
 DTEND:20261212T043000Z
-DTSTAMP:20261210T215540Z
+DTSTAMP:20261211T133123Z
 UID:evt-OF0tAAGdv5Hhxqg
 CATEGORIES:ai
 DESCRIPTION:https://lu.ma/tw49f5tt\nLocation: San Francisco\, CA\nHost: Pe
