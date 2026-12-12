@@ -5,42 +5,10 @@ X-WR-CALDESC:Kyros EDM — edm events\, San Jose first.
 X-WR-CALNAME:Kyros EDM
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-SUMMARY:The Slackers\, Monkey\, The Hellas\, DJ Docwood
-DTSTART:20261212T030000Z
-DTEND:20261212T050000Z
-DTSTAMP:20261211T133123Z
-UID:rZ7HnEZ1A4veaK
-CATEGORIES:edm
-DESCRIPTION:https://www.ticketweb.com/event/the-slackers-monkey-the-hellas
- -the-ritz-tickets/15042253\nVenue: The Ritz\nLocation: 400 S 1st St\, San 
- Jose\, CA\nPrice: $38-$521\nGenres: Music\, Alternative\, Ska\, Other\nCat
- egories: edm\nSource: ticketmaster/music
-LOCATION:400 S 1st St\, San Jose\, CA
-URL:https://www.ticketweb.com/event/the-slackers-monkey-the-hellas-the-rit
- z-tickets/15042253
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Olivia Rodrigo: The Unraveled Tour
-DTSTART:20261212T030000Z
-DTEND:20261212T050000Z
-DTSTAMP:20261211T133123Z
-UID:G5vYZ_aMbKo0B
-CATEGORIES:edm
-DESCRIPTION:https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour
- -oakland-california-12-11-2026/event/1C00649DD84D193A\nVenue: Oakland Aren
- a\nLocation: 7000 Coliseum Way\, Oakland\, CA\nGenres: Music\, Pop\, Elect
- ro Pop\nHost: LIVE NATION MUSIC\nCategories: edm\nSource: ticketmaster/mus
- ic\n\n- No refunds\, no exchanges Ticket Transfer will be available no lat
- er than 3 months before the event date.
-LOCATION:7000 Coliseum Way\, Oakland\, CA
-URL:https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-oakland
- -california-12-11-2026/event/1C00649DD84D193A
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Olivia Rodrigo: The Unraveled Tour
 DTSTART:20261213T030000Z
 DTEND:20261213T050000Z
-DTSTAMP:20261211T133123Z
+DTSTAMP:20261212T090836Z
 UID:G5vYZ_aMbfsP1
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour
@@ -57,7 +25,7 @@ BEGIN:VEVENT
 SUMMARY:Virtual Riot & Blanke - Far From Home Tour
 DTSTART:20261213T040000Z
 DTEND:20261213T060000Z
-DTSTAMP:20261211T133123Z
+DTSTAMP:20261212T090836Z
 UID:G5vYZ_uk9C1cy
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/virtual-riot-blanke-far-from-home
@@ -70,10 +38,37 @@ URL:https://www.ticketmaster.com/virtual-riot-blanke-far-from-home-san-jos
  e-california-12-12-2026/event/1C0064D19738AB79
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:AFTER PARTY FOR DAINE
+DTSTART:20261213T060000Z
+DTEND:20261213T093000Z
+DTSTAMP:20261212T090836Z
+UID:rZ7HnEZ1A4vE1K
+CATEGORIES:edm
+DESCRIPTION:https://www.ticketweb.com/event/after-party-for-daine-neck-of-
+ the-woods-tickets/15067293\nVenue: Neck of the Woods\nLocation: 406 Clemen
+ t St\, San Francisco\, CA\nPrice: $13\nGenres: Music\, Dance/Electronic\nC
+ ategories: edm\nSource: ticketmaster/music\n\n21+ Maja Blast is super hype
+ d to host the official afterparty for Daine's Endless Aw and Agony tour st
+ op at Neck of the Woods! We're keeping the energy high downstairs in true 
+ Maja Blast fashion! Expect a wildly fun\, genre-blended dance floor\, heav
+ y cross-pollination of club sounds\, and a few surprises to keep the night
+  going strong. Behind the decks\, Maja Blast is the Bay Area DJ duo and pa
+ rty collective of Manny Trevino (nofi) and Neha Jagannath (jaag). Bonded b
+ y a shared mission to free form expression in underground spaces\, they've
+  built a vibrant\, queer-inclusive community known for high-energy\, unpre
+ dictable sets. Maja Blast is all about bringing people together on the dan
+ ce floor. This event is 21 and over. Any ticket holder unable to present v
+ alid identification indicating that they are at least 21 years of age will
+  not be admitted to this event\, and will not be eligible for a refund.
+LOCATION:406 Clement St\, San Francisco\, CA
+URL:https://www.ticketweb.com/event/after-party-for-daine-neck-of-the-wood
+ s-tickets/15067293
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:The Polish Ambassador
 DTSTART:20261218T040000Z
 DTEND:20261218T060000Z
-DTSTAMP:20261211T133123Z
+DTSTAMP:20261212T090836Z
 UID:rZ7HnEZ1AfuIO7
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/the-polish-ambassador-the-inde
@@ -93,7 +88,7 @@ BEGIN:VEVENT
 SUMMARY:Victoria Monét: Frequency Of Love Tour
 DTSTART:20261218T050000Z
 DTEND:20261218T070000Z
-DTSTAMP:20261211T133123Z
+DTSTAMP:20261212T090836Z
 UID:G5vYZ_320sgVQ
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/victoria-monet-frequency-of-love-
@@ -111,7 +106,7 @@ BEGIN:VEVENT
 SUMMARY:ILLENIUM (18+)
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261211T133123Z
+DTSTAMP:20261212T090836Z
 UID:G5vYZ_Kj0LtB6
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -136,7 +131,7 @@ BEGIN:VEVENT
 SUMMARY:Above & Beyond NYE - Celebrating 40 Years of 1015 - Ages 21+
 DTSTART:20270101T040000Z
 DTEND:20270101T060000Z
-DTSTAMP:20261211T133123Z
+DTSTAMP:20261212T090836Z
 UID:Z7r9jZ1AA7oJZ
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AA7oJZ\nVenue: 1015 
@@ -149,7 +144,7 @@ BEGIN:VEVENT
 SUMMARY:ILLENIUM (18+)
 DTSTART:20270101T040000Z
 DTEND:20270101T060000Z
-DTSTAMP:20261211T133123Z
+DTSTAMP:20261212T090836Z
 UID:G5vYZ_KjPaQe2
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -172,10 +167,23 @@ URL:https://www.ticketmaster.com/illenium-18-san-francisco-california-12-3
  1-2026/event/1C0065372525A08F
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Jamie XX - Ages 21+
+DTSTART:20270101T040000Z
+DTEND:20270101T060000Z
+DTSTAMP:20261212T090836Z
+UID:Z7r9jZ1AAeboU
+CATEGORIES:edm
+DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAeboU\nVenue: Pier 
+ 48\nLocation: Pier 48\, Shed A\, San Francisco\, CA\nGenres: Music\, Dance
+ /Electronic\nCategories: edm\nSource: ticketmaster/music
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAeboU
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:NEW YEAR'S EVE PARTY WITH THE IT'S GOOD TO BE HERE DJ CREW!!!
 DTSTART:20270101T050000Z
 DTEND:20270101T070000Z
-DTSTAMP:20261211T133123Z
+DTSTAMP:20261212T090836Z
 UID:rZ7HnEZ1A4vt7d
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/new-years-eve-party-with-the-c
@@ -190,7 +198,7 @@ BEGIN:VEVENT
 SUMMARY:ILLENIUM (18+)
 DTSTART:20270102T040000Z
 DTEND:20270102T060000Z
-DTSTAMP:20261211T133123Z
+DTSTAMP:20261212T090836Z
 UID:G5vYZ_KUqZNDV
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -215,7 +223,7 @@ BEGIN:VEVENT
 SUMMARY:Four Tet - Club Darc Season 2 NYE Week - Ages 21+
 DTSTART:20270103T040000Z
 DTEND:20270103T060000Z
-DTSTAMP:20261211T133123Z
+DTSTAMP:20261212T090836Z
 UID:Z7r9jZ1AAAZ_N
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAAZ_N\nVenue: Pier 
@@ -228,7 +236,7 @@ BEGIN:VEVENT
 SUMMARY:Full Circle Boys - Day 1 Tour Experience
 DTSTART:20270109T033000Z
 DTEND:20270109T053000Z
-DTSTAMP:20261211T133123Z
+DTSTAMP:20261212T090836Z
 UID:1ae0Z_pG_-ZZd5AG
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/full-circle-boys-brick-mortar-
@@ -243,7 +251,7 @@ BEGIN:VEVENT
 SUMMARY:Com Truise b2b Matthew Dear
 DTSTART:20270109T050000Z
 DTEND:20270109T070000Z
-DTSTAMP:20261211T133123Z
+DTSTAMP:20261212T090836Z
 UID:rZ7HnEZ1Afa7x7
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/com-truise-b2b-matthew-dear-th
@@ -264,7 +272,7 @@ SUMMARY:Afrobeats Nite Santa Cruz with La Familia SC\, DJ Monk Earl & DJ X
  XIIIHRS
 DTSTART:20270110T040000Z
 DTEND:20270110T060000Z
-DTSTAMP:20261211T133123Z
+DTSTAMP:20261212T090836Z
 UID:rZ7HnEZ1A47kZS
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/afrobeats-nite-santa-cruz-with
