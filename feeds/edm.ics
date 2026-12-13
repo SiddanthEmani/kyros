@@ -5,94 +5,10 @@ X-WR-CALDESC:Kyros EDM — edm events\, San Jose first.
 X-WR-CALNAME:Kyros EDM
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-SUMMARY:Virtual Riot & Blanke - Far From Home Tour
-DTSTART:20261213T040000Z
-DTEND:20261213T060000Z
-DTSTAMP:20261213T035134Z
-UID:G5vYZ_uk9C1cy
-CATEGORIES:edm
-DESCRIPTION:https://www.ticketmaster.com/virtual-riot-blanke-far-from-home
- -san-jose-california-12-12-2026/event/1C0064D19738AB79\nVenue: San Jose Ci
- vic\nLocation: 135 San Carlos St.\, San Jose\, CA\nGenres: Music\, Dance/E
- lectronic\, Amapiano\nHost: LIVE NATION MUSIC\nCategories: edm\nSource: ti
- cketmaster/music\n\nThis event is 18+. Unfortunately\, the Event Organizer
-  has had to cancel your event. You don't need to do a thing. We'll issue a
-  refund to the [original method of payment](https://help.ticketmaster.com/
- hc/en-us/articles/9614074869009) used at time of purchase\, as soon as fun
- ds are received from the Event Organizer. It should appear on your account
-  within 14-21 days. Please Note: If the tickets were transferred to you\, 
- the refund will go to the fan who originally purchased the tickets from Ti
- cketmaster. Please see our [Purchase Policy](https://help.ticketmaster.com
- /hc/en-us/articles/10465798887953-Purchase-Policy) for more information.
-LOCATION:135 San Carlos St.\, San Jose\, CA
-URL:https://www.ticketmaster.com/virtual-riot-blanke-far-from-home-san-jos
- e-california-12-12-2026/event/1C0064D19738AB79
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:AFTER PARTY FOR DAINE
-DTSTART:20261213T060000Z
-DTEND:20261213T093000Z
-DTSTAMP:20261213T035134Z
-UID:rZ7HnEZ1A4vE1K
-CATEGORIES:edm
-DESCRIPTION:https://www.ticketweb.com/event/after-party-for-daine-neck-of-
- the-woods-tickets/15067293\nVenue: Neck of the Woods\nLocation: 406 Clemen
- t St\, San Francisco\, CA\nPrice: $13\nGenres: Music\, Dance/Electronic\nC
- ategories: edm\nSource: ticketmaster/music\n\n21+ Maja Blast is super hype
- d to host the official afterparty for Daine's Endless Aw and Agony tour st
- op at Neck of the Woods! We're keeping the energy high downstairs in true 
- Maja Blast fashion! Expect a wildly fun\, genre-blended dance floor\, heav
- y cross-pollination of club sounds\, and a few surprises to keep the night
-  going strong. Behind the decks\, Maja Blast is the Bay Area DJ duo and pa
- rty collective of Manny Trevino (nofi) and Neha Jagannath (jaag). Bonded b
- y a shared mission to free form expression in underground spaces\, they've
-  built a vibrant\, queer-inclusive community known for high-energy\, unpre
- dictable sets. Maja Blast is all about bringing people together on the dan
- ce floor. This event is 21 and over. Any ticket holder unable to present v
- alid identification indicating that they are at least 21 years of age will
-  not be admitted to this event\, and will not be eligible for a refund.
-LOCATION:406 Clement St\, San Francisco\, CA
-URL:https://www.ticketweb.com/event/after-party-for-daine-neck-of-the-wood
- s-tickets/15067293
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:“Oakland Roots” Soccer Club Farewell Function & Final Warehous
- e Sale (Alameda)
-DTSTART;TZID=America/Los_Angeles:20261213T100000
-DTEND;TZID=America/Los_Angeles:20261213T160000
-DTSTAMP:20261213T035134Z
-UID:funcheap-20261213-oaklandrootssoccerclubfa
-CATEGORIES:edm
-DESCRIPTION:https://sf.funcheap.com/oakland-roots-soccer-club-farewell-fun
- ction-final-warehouse-sale-alameda/\nVenue: to life and continue operation
- s. This was not an easy decision. It followed mont\nCategories: edm\nSourc
- e: funcheap/east-bay\n\nOakland Roots and Oakland Soul will hold a farewel
- l gathering and warehouse sale in Alameda following the clubs’ announcem
- ent that they will cease operations and not participate in the 2027 season
- . The event includes deep discounts on club merchandise and custom chainst
- itch embroidery by @asaadbruno. RSVP is required. Original Event Descripti
- on: Thank you\, family. The love these past few days has carried us. The O
- akland Roots and Oakland Soul soccer teams are sadly ceasing operations We
-  don’t want to say goodbye through a screen\, so come hang with us one l
- ast time. Farewell gathering + warehouse sale with deep discounts on all t
- he favorites. Bring your people\, bring your stories and take a piece of t
- he Club home. Custom Chainstitch Embroidery will be provided by @asaadbrun
- o. 🗓 Sunday\, Dec 13 ⏰ 10 AM to 4 PM 📍 1220 Harbor Bay Pkwy\, Alam
- eda RSVP required: bit.ly/RootsFarewell Love and appreciation. Oakland Roo
- ts and Soul Sports Club to Cease Operations and Not Participate in the 202
- 7 Season Club thanks fans\, players\, staff and partners for eight seasons
-  of soccer in Oakland and the East Bay To our fans\, players\, staff\, par
- tners and community\, It is with heavy hearts that we’re sharin
-LOCATION:to life and continue operations. This was not an easy decision. I
- t followed mont
-URL:https://sf.funcheap.com/oakland-roots-soccer-club-farewell-function-fi
- nal-warehouse-sale-alameda/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:The Polish Ambassador
 DTSTART:20261218T040000Z
 DTEND:20261218T060000Z
-DTSTAMP:20261213T035134Z
+DTSTAMP:20261213T205145Z
 UID:rZ7HnEZ1AfuIO7
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/the-polish-ambassador-the-inde
@@ -112,7 +28,7 @@ BEGIN:VEVENT
 SUMMARY:Victoria Monét: Frequency Of Love Tour
 DTSTART:20261218T050000Z
 DTEND:20261218T070000Z
-DTSTAMP:20261213T035134Z
+DTSTAMP:20261213T205145Z
 UID:G5vYZ_320sgVQ
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/victoria-monet-frequency-of-love-
@@ -130,7 +46,7 @@ BEGIN:VEVENT
 SUMMARY:ILLENIUM (18+)
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261213T035134Z
+DTSTAMP:20261213T205145Z
 UID:G5vYZ_Kj0LtB6
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -155,7 +71,7 @@ BEGIN:VEVENT
 SUMMARY:Above & Beyond NYE - Celebrating 40 Years of 1015 - Ages 21+
 DTSTART:20270101T040000Z
 DTEND:20270101T060000Z
-DTSTAMP:20261213T035134Z
+DTSTAMP:20261213T205145Z
 UID:Z7r9jZ1AA7oJZ
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AA7oJZ\nVenue: 1015 
@@ -168,7 +84,7 @@ BEGIN:VEVENT
 SUMMARY:ILLENIUM (18+)
 DTSTART:20270101T040000Z
 DTEND:20270101T060000Z
-DTSTAMP:20261213T035134Z
+DTSTAMP:20261213T205145Z
 UID:G5vYZ_KjPaQe2
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -194,7 +110,7 @@ BEGIN:VEVENT
 SUMMARY:Jamie XX - Ages 21+
 DTSTART:20270101T040000Z
 DTEND:20270101T060000Z
-DTSTAMP:20261213T035134Z
+DTSTAMP:20261213T205145Z
 UID:Z7r9jZ1AAeboU
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAeboU\nVenue: Pier 
@@ -207,7 +123,7 @@ BEGIN:VEVENT
 SUMMARY:NEW YEAR'S EVE PARTY WITH THE IT'S GOOD TO BE HERE DJ CREW!!!
 DTSTART:20270101T050000Z
 DTEND:20270101T070000Z
-DTSTAMP:20261213T035134Z
+DTSTAMP:20261213T205145Z
 UID:rZ7HnEZ1A4vt7d
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/new-years-eve-party-with-the-c
@@ -222,7 +138,7 @@ BEGIN:VEVENT
 SUMMARY:ILLENIUM (18+)
 DTSTART:20270102T040000Z
 DTEND:20270102T060000Z
-DTSTAMP:20261213T035134Z
+DTSTAMP:20261213T205145Z
 UID:G5vYZ_KUqZNDV
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -247,7 +163,7 @@ BEGIN:VEVENT
 SUMMARY:Four Tet - Club Darc Season 2 NYE Week - Ages 21+
 DTSTART:20270103T040000Z
 DTEND:20270103T060000Z
-DTSTAMP:20261213T035134Z
+DTSTAMP:20261213T205145Z
 UID:Z7r9jZ1AAAZ_N
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAAZ_N\nVenue: Pier 
@@ -260,7 +176,7 @@ BEGIN:VEVENT
 SUMMARY:Full Circle Boys - Day 1 Tour Experience
 DTSTART:20270109T033000Z
 DTEND:20270109T053000Z
-DTSTAMP:20261213T035134Z
+DTSTAMP:20261213T205145Z
 UID:1ae0Z_pG_-ZZd5AG
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/full-circle-boys-brick-mortar-
@@ -275,7 +191,7 @@ BEGIN:VEVENT
 SUMMARY:Com Truise b2b Matthew Dear
 DTSTART:20270109T050000Z
 DTEND:20270109T070000Z
-DTSTAMP:20261213T035134Z
+DTSTAMP:20261213T205145Z
 UID:rZ7HnEZ1Afa7x7
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/com-truise-b2b-matthew-dear-th
@@ -296,7 +212,7 @@ SUMMARY:Afrobeats Nite Santa Cruz with La Familia SC\, DJ Monk Earl & DJ X
  XIIIHRS
 DTSTART:20270110T040000Z
 DTEND:20270110T060000Z
-DTSTAMP:20261213T035134Z
+DTSTAMP:20261213T205145Z
 UID:rZ7HnEZ1A47kZS
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/afrobeats-nite-santa-cruz-with
