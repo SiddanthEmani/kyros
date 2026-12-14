@@ -5,31 +5,10 @@ X-WR-CALDESC:Kyros Free — free events\, San Jose first.
 X-WR-CALNAME:Kyros Free
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-SUMMARY:Bay Area Bands Winter Showcase
-DTSTART:20261214T030000Z
-DTEND:20261214T050000Z
-DTSTAMP:20261213T205145Z
-UID:rZ7HnEZ1A4vPvS
-CATEGORIES:concert,free
-DESCRIPTION:https://www.ticketweb.com/event/bay-area-bands-winter-showcase
- -brick-and-mortar-music-hall-tickets/15065073\nVenue: Brick and Mortar Mus
- ic Hall\nLocation: 1710 Mission Street \, San Francisco\, CA\nPrice: Free\
- nGenres: Music\, Other\nCategories: concert\, free\nSource: ticketmaster/m
- usic\n\nA showcase featuring high school rock bands from across the Bay Ar
- ea\, including performances from San Francisco School of the Arts\, Marin 
- School of the Arts\, Oakland School for the Arts\, and Crystal Springs Upl
- ands School. Free to attend FOR ANY SHOW THAT IS ALL AGES or 18 & UP: Anyo
- ne under 21 years old must pay an additional $5 at the door in exchange fo
- r a non-alcoholic drink ticket
-LOCATION:1710 Mission Street \, San Francisco\, CA
-URL:https://www.ticketweb.com/event/bay-area-bands-winter-showcase-brick-a
- nd-mortar-music-hall-tickets/15065073
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Labiahead - California Tour 2026 - 2 Nights!
 DTSTART:20261216T040000Z
 DTEND:20261216T060000Z
-DTSTAMP:20261213T205145Z
+DTSTAMP:20261214T121547Z
 UID:rZ7HnEZ1AfGOr7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/labiahead-california-tour-the-
@@ -49,7 +28,7 @@ BEGIN:VEVENT
 SUMMARY:Karaoke Tuesday
 DTSTART:20261216T050000Z
 DTEND:20261216T070000Z
-DTSTAMP:20261213T205145Z
+DTSTAMP:20261214T121547Z
 UID:rZ7HnEZ1AfFEG7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
@@ -69,7 +48,7 @@ BEGIN:VEVENT
 SUMMARY:Neck of the Woods SF Open Mic Wednesdays
 DTSTART:20261217T033000Z
 DTEND:20261217T053000Z
-DTSTAMP:20261213T205145Z
+DTSTAMP:20261214T121547Z
 UID:rZ7HnEZ1AfZwQ7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/neck-of-the-woods-sf-neck-of-t
@@ -90,7 +69,7 @@ BEGIN:VEVENT
 SUMMARY:Petey USA
 DTSTART:20261219T050000Z
 DTEND:20261219T070000Z
-DTSTAMP:20261213T205145Z
+DTSTAMP:20261214T121547Z
 UID:rZ7HnEZ1AfGN-f
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/petey-usa-the-independent-tick
@@ -109,7 +88,7 @@ BEGIN:VEVENT
 SUMMARY:Nueve Lio - Night 1
 DTSTART:20261219T050000Z
 DTEND:20261219T070000Z
-DTSTAMP:20261213T205145Z
+DTSTAMP:20261214T121547Z
 UID:rZ7HnEZ1AfCZo7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/nueve-lio-night-brick-and-mort
@@ -128,7 +107,7 @@ BEGIN:VEVENT
 SUMMARY:Franc D'Ambrosio: HOME FOR THE HOLIDAYS
 DTSTART:20261220T040000Z
 DTEND:20261220T060000Z
-DTSTAMP:20261213T205145Z
+DTSTAMP:20261214T121547Z
 UID:rZ7HnEZ1AfGb-7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/franc-dambrosio-home-for-the-f
@@ -164,7 +143,7 @@ BEGIN:VEVENT
 SUMMARY:Nueve Lio - Night 2
 DTSTART:20261220T050000Z
 DTEND:20261220T070000Z
-DTSTAMP:20261213T205145Z
+DTSTAMP:20261214T121547Z
 UID:rZ7HnEZ1AfCZof
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/nueve-lio-night-brick-and-mort
@@ -183,7 +162,7 @@ BEGIN:VEVENT
 SUMMARY:Karaoke Tuesday
 DTSTART:20261223T050000Z
 DTEND:20261223T070000Z
-DTSTAMP:20261213T205145Z
+DTSTAMP:20261214T121547Z
 UID:rZ7HnEZ1AfFEZ0
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
@@ -204,7 +183,7 @@ SUMMARY:Free Advance Screening Movie Tickets “Mr. Irrelevant” (Century
   20 / San Jose)
 DTSTART;TZID=America/Los_Angeles:20261225T190000
 DTEND;TZID=America/Los_Angeles:20261225T210000
-DTSTAMP:20261213T205145Z
+DTSTAMP:20261214T121547Z
 UID:funcheap-20261225-freeadvancescreeningmovi
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/free-advance-screening-movie-tickets-i
@@ -229,10 +208,30 @@ URL:https://sf.funcheap.com/free-advance-screening-movie-tickets-irrelevan
  t-century-20-san-jose/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Karaoke Tuesday
+DTSTART:20261230T050000Z
+DTEND:20261230T070000Z
+DTSTAMP:20261214T121547Z
+UID:rZ7HnEZ1AfFE_0
+CATEGORIES:concert,free
+DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
+ ods-tickets/14227664\nVenue: Neck of the Woods\nLocation: 406 Clement St\,
+  San Francisco\, CA\nPrice: Free\nGenres: Music\, Other\nCategories: conce
+ rt\, free\nSource: ticketmaster/music\n\nKaraoke Tuesday returns to Neck o
+ f the Woods SF! Every Tuesday night!Neck of the Woods 406 Clement St San F
+ rancisco\, CA 941188pmFREE21+ This event is 21 and over. Any ticket holder
+  unable to present valid identification indicating that they are at least 
+ 21 years of age will not be admitted to this event\, and will not be eligi
+ ble for a refund.
+LOCATION:406 Clement St\, San Francisco\, CA
+URL:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-woods-tick
+ ets/14227664
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:(((folkYEAH!))) Presents - The Lemon Twigs w/ Tchotchke
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261213T205145Z
+DTSTAMP:20261214T121547Z
 UID:rZ7HnEZ1AfugbV
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/folkyeah-presents-the-moes-all
@@ -268,7 +267,7 @@ BEGIN:VEVENT
 SUMMARY:San Francisco New Year’s Eve Fireworks at Midnight (2026/2027)
 DTSTART;TZID=America/Los_Angeles:20261231T235900
 DTEND;TZID=America/Los_Angeles:20270101T233000
-DTSTAMP:20261213T205145Z
+DTSTAMP:20261214T121547Z
 UID:funcheap-20261231-sanfrancisconewyearsevef
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/san-francisco-new-years-eve-fireworks/
