@@ -5,10 +5,25 @@ X-WR-CALDESC:Kyros AI — ai events\, San Jose first.
 X-WR-CALNAME:Kyros AI
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+SUMMARY:Learning Layer Paper Reading Club - Week 44 - Freehand: Bitter Les
+ son for Agent Harnesses
+DTSTART:20261216T013000Z
+DTEND:20261216T033000Z
+DTSTAMP:20261215T134046Z
+UID:evt-W5kQAxjbsgCnggA
+CATEGORIES:ai
+DESCRIPTION:https://lu.ma/learning-zjj4\nLocation: James Flood Building\, 
+ 870 Market St\, San Francisco\, CA 94102\, USA\nHost: Learning Layer Labs\
+ nCategories: ai\nSource: luma-html/san-francisco
+LOCATION:James Flood Building\, 870 Market St\, San Francisco\, CA 94102\,
+  USA
+URL:https://lu.ma/learning-zjj4
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:AI Native Holiday Social with MongoDB x Temporal x Persona
 DTSTART:20261216T020000Z
 DTEND:20261216T053000Z
-DTSTAMP:20261214T121547Z
+DTSTAMP:20261215T134046Z
 UID:evt-bB2HHOxTasC1IT3
 CATEGORIES:ai
 DESCRIPTION:https://lu.ma/mongodb-8vt1\nLocation: Kona's\, 32 3rd St\, San
@@ -16,5 +31,46 @@ DESCRIPTION:https://lu.ma/mongodb-8vt1\nLocation: Kona's\, 32 3rd St\, San
  tml/san-francisco
 LOCATION:Kona's\, 32 3rd St\, San Francisco\, CA 94103\, USA
 URL:https://lu.ma/mongodb-8vt1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dune: Part Three [Pre-release Screening] - Fireworks x LangChain
+DTSTART:20261217T020000Z
+DTEND:20261217T054500Z
+DTSTAMP:20261215T134046Z
+UID:evt-WqC8F3RG5hRjxqo
+CATEGORIES:ai
+DESCRIPTION:https://lu.ma/fireworks-imk2\nLocation: Alamo Drafthouse Cinem
+ a New Mission\, 2550 Mission St\, San Francisco\, CA 94110\, USA\nHost: Fi
+ reworks\nCategories: ai\nSource: luma-html/san-francisco
+LOCATION:Alamo Drafthouse Cinema New Mission\, 2550 Mission St\, San Franc
+ isco\, CA 94110\, USA
+URL:https://lu.ma/fireworks-imk2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AI + DevTool Buyer Pitch Teardown @ Auth0
+DTSTART:20261218T010000Z
+DTEND:20261218T040000Z
+DTSTAMP:20261215T134046Z
+UID:evt-F6a549kEPX0i61i
+CATEGORIES:ai
+DESCRIPTION:https://lu.ma/h41nzd81\nLocation: Okta\, 100 1st St 6th floor\
+ , San Francisco\, CA 94105\, USA\nHost: Auth0 Events - San Francisco\nCate
+ gories: ai\nSource: luma-html/san-francisco
+LOCATION:Okta\, 100 1st St 6th floor\, San Francisco\, CA 94105\, USA
+URL:https://lu.ma/h41nzd81
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Together at the Movies - Avengers: Doomsday
+DTSTART:20261218T011500Z
+DTEND:20261218T050000Z
+DTSTAMP:20261215T134046Z
+UID:evt-yPLV1BcWBnAFAqK
+CATEGORIES:ai
+DESCRIPTION:https://lu.ma/together-7qta\nLocation: Alamo Drafthouse Cinema
+  New Mission\, 2550 Mission St\, San Francisco\, CA 94110\, USA\nHost: Tog
+ ether AI Calendar\nCategories: ai\nSource: luma-html/san-francisco
+LOCATION:Alamo Drafthouse Cinema New Mission\, 2550 Mission St\, San Franc
+ isco\, CA 94110\, USA
+URL:https://lu.ma/together-7qta
 END:VEVENT
 END:VCALENDAR
