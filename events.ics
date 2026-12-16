@@ -9,7 +9,7 @@ SUMMARY:[AI] Dune: Part Three [Pre-release Screening] - Fireworks x LangCh
  ain
 DTSTART:20261217T020000Z
 DTEND:20261217T054500Z
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:evt-WqC8F3RG5hRjxqo
 CATEGORIES:ai
 DESCRIPTION:https://lu.ma/fireworks-imk2\nLocation: Alamo Drafthouse Cinem
@@ -23,7 +23,7 @@ BEGIN:VEVENT
 SUMMARY:[AI] Infinite Cheer: AGI Holiday Party 2026
 DTSTART:20261217T020000Z
 DTEND:20261217T060000Z
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:evt-8Y0dI1MBCAr6Rk2
 CATEGORIES:ai
 DESCRIPTION:https://lu.ma/agi-igi4\nLocation: San Francisco\, CA\nHost: AG
@@ -35,7 +35,7 @@ BEGIN:VEVENT
 SUMMARY:[Bay] DRAGON MOUNTAIN 🐉 ⛰️ UGLY XMAS SWEATER GROUP HIKE!
 DTSTART:20261217T023000Z
 DTEND:20261217T053000Z
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:evt-TyvfdrPAVpINoLX
 CATEGORIES:community
 DESCRIPTION:https://lu.ma/38w7ri7u\nLocation: Milpitas\, CA\nHost: Persona
@@ -47,7 +47,7 @@ BEGIN:VEVENT
 SUMMARY:[Live/Free] Neck of the Woods SF Open Mic Wednesdays
 DTSTART:20261217T033000Z
 DTEND:20261217T053000Z
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:rZ7HnEZ1AfZwQ7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/neck-of-the-woods-sf-neck-of-t
@@ -69,7 +69,7 @@ SUMMARY:[Bay] One-Night-Only “Alien Sex Party” 25th Anniv. Screening +
   Filmmaker Q&A (SF)
 DTSTART;TZID=America/Los_Angeles:20261216T203000
 DTEND;TZID=America/Los_Angeles:20261216T223000
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:funcheap-20261216-onenightonlyaliensexpart
 CATEGORIES:community
 DESCRIPTION:https://sf.funcheap.com/onenightonly-alien-sex-party-25th-anni
@@ -101,7 +101,7 @@ BEGIN:VEVENT
 SUMMARY:[AI] AI + DevTool Buyer Pitch Teardown @ Auth0
 DTSTART:20261218T010000Z
 DTEND:20261218T040000Z
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:evt-F6a549kEPX0i61i
 CATEGORIES:ai
 DESCRIPTION:https://lu.ma/h41nzd81\nLocation: Okta\, 100 1st St 6th floor\
@@ -114,7 +114,7 @@ BEGIN:VEVENT
 SUMMARY:[AI] Together at the Movies - Avengers: Doomsday
 DTSTART:20261218T011500Z
 DTEND:20261218T050000Z
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:evt-yPLV1BcWBnAFAqK
 CATEGORIES:ai
 DESCRIPTION:https://lu.ma/together-7qta\nLocation: Alamo Drafthouse Cinema
@@ -128,7 +128,7 @@ BEGIN:VEVENT
 SUMMARY:[AI] Ramp AI Eng Meetup #1 - Harnesses
 DTSTART:20261218T023000Z
 DTEND:20261218T050000Z
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:evt-maC4ZtFFEePylvO
 CATEGORIES:ai
 DESCRIPTION:https://lu.ma/ramp-harnesses\nLocation: San Francisco\, CA\nHo
@@ -140,7 +140,7 @@ BEGIN:VEVENT
 SUMMARY:[EDM] The Polish Ambassador
 DTSTART:20261218T040000Z
 DTEND:20261218T060000Z
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:rZ7HnEZ1AfuIO7
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/the-polish-ambassador-the-inde
@@ -160,7 +160,7 @@ BEGIN:VEVENT
 SUMMARY:[EDM] Victoria Monét: Frequency Of Love Tour
 DTSTART:20261218T050000Z
 DTEND:20261218T070000Z
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:G5vYZ_320sgVQ
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/victoria-monet-frequency-of-love-
@@ -179,7 +179,7 @@ SUMMARY:[Bay] 24th Annual “Unsilent Night” SF’s Boombox Xmas Parade
  in The Mission (2026)
 DTSTART;TZID=America/Los_Angeles:20261218T183000
 DTEND;TZID=America/Los_Angeles:20261218T203000
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:funcheap-20261218-24thannualunsilentnights
 CATEGORIES:community
 DESCRIPTION:https://sf.funcheap.com/unsilent-night-sf-mission/\nVenue: and
@@ -211,7 +211,7 @@ SUMMARY:[Bay] UC Berkeley’s 1st “Unsilent Night” Boombox Xmas Parade
   (2026)
 DTSTART;TZID=America/Los_Angeles:20261218T183000
 DTEND;TZID=America/Los_Angeles:20261218T203000
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:funcheap-20261218-ucberkeleys1stunsilentni
 CATEGORIES:community
 DESCRIPTION:https://sf.funcheap.com/unsilent-night-berekley/\nVenue: and M
@@ -243,7 +243,7 @@ SUMMARY:[Bay] Healdsburg’s 1st “Unsilent Night” Boombox Xmas Parade
  (2026)
 DTSTART;TZID=America/Los_Angeles:20261218T183000
 DTEND;TZID=America/Los_Angeles:20261218T203000
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:funcheap-20261218-healdsburgs1stunsilentni
 CATEGORIES:community
 DESCRIPTION:https://sf.funcheap.com/unsilent-night-healdsburg/\nVenue: and
@@ -275,7 +275,7 @@ SUMMARY:[Free] Reflets · 映: Free Chinese & French Vocal and Piano Recit
  al
 DTSTART;TZID=America/Los_Angeles:20261218T200000
 DTEND;TZID=America/Los_Angeles:20261218T220000
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:funcheap-20261218-refletsfreechinesefrench
 CATEGORIES:free
 DESCRIPTION:https://sf.funcheap.com/reflets-free-chinese-french-vocal-pian
@@ -304,7 +304,7 @@ SUMMARY:[Live] Event Santa Cruz Presents: Bloodsugar\, Charity Kiss & Bren
  don B
 DTSTART:20261219T043000Z
 DTEND:20261219T063000Z
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:rZ7HnEZ1Af8yAf
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/event-santa-cruz-presents-bloo
@@ -340,7 +340,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] House of Funk
 DTSTART:20261219T050000Z
 DTEND:20261219T070000Z
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:rZ7HnEZ1A47Ajd
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/house-of-funk-the-ritz-tickets
@@ -358,7 +358,7 @@ BEGIN:VEVENT
 SUMMARY:[Live/Free] Petey USA
 DTSTART:20261219T050000Z
 DTEND:20261219T070000Z
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:rZ7HnEZ1AfGN-f
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/petey-usa-the-independent-tick
@@ -377,7 +377,7 @@ BEGIN:VEVENT
 SUMMARY:[Live/Free] Nueve Lio - Night 1
 DTSTART:20261219T050000Z
 DTEND:20261219T070000Z
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:rZ7HnEZ1AfCZo7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/nueve-lio-night-brick-and-mort
@@ -397,7 +397,7 @@ SUMMARY:[Bay] The Art of Gift Wrapping – Holiday Sip & Craft (BYOB) | In
  ner Sunset
 DTSTART;TZID=America/Los_Angeles:20261218T213000
 DTEND;TZID=America/Los_Angeles:20261218T233000
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:funcheap-20261218-theartofgiftwrappingholi
 CATEGORIES:community
 DESCRIPTION:https://sf.funcheap.com/art-gift-wrapping-holiday-sip-craft-by
@@ -422,7 +422,7 @@ BEGIN:VEVENT
 SUMMARY:[EDM] GENESI (21+)
 DTSTART:20261219T060000Z
 DTEND:20261219T080000Z
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:Z7r9jZ1AAAAC9
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAAAC9\nVenue: 1015 
@@ -435,7 +435,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] Love Actually Live in Concert
 DTSTART:20261220T030000Z
 DTEND:20261220T050000Z
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:G5vYZ_CB5abhn
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/love-actually-live-in-concert-san
@@ -456,10 +456,24 @@ URL:https://www.ticketmaster.com/love-actually-live-in-concert-san-jose-ca
  lifornia-12-19-2026/event/1C0064EE8B2586EA
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[EDM] Takuya Nakamura - Ages 18+
+DTSTART:20261220T040000Z
+DTEND:20261220T060000Z
+DTSTAMP:20261216T204502Z
+UID:Z7r9jZ1AAvIpa
+CATEGORIES:edm
+DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAvIpa\nVenue: The R
+ egency Ballroom\nLocation: 1290 Sutter Street\, San Francisco\, CA\nGenres
+ : Music\, Dance/Electronic\, Electro-Jazz\nCategories: edm\nSource: ticket
+ master/music
+LOCATION:1290 Sutter Street\, San Francisco\, CA
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvIpa
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[Live] Wang Leehom  The Best Place II World Tour
 DTSTART:20261220T040000Z
 DTEND:20261220T060000Z
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:G5vYZ_8KPzcMP
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/wang-leehom-the-best-place-ii-san
@@ -483,7 +497,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] YG: THE GENTLEMEN'S CLUB TOUR
 DTSTART:20261220T040000Z
 DTEND:20261220T060000Z
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:G5vYZ_u2LCDvy
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/yg-the-gentlemens-club-tour-oakla
@@ -499,7 +513,7 @@ BEGIN:VEVENT
 SUMMARY:[Live/Free] Franc D'Ambrosio: HOME FOR THE HOLIDAYS
 DTSTART:20261220T040000Z
 DTEND:20261220T060000Z
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:rZ7HnEZ1AfGb-7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/franc-dambrosio-home-for-the-f
@@ -532,10 +546,23 @@ URL:https://www.ticketweb.com/event/franc-dambrosio-home-for-the-feinstein
  s-at-the-nikko-tickets/14318844
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[EDM] Hedex - Ages 21+
+DTSTART:20261220T050000Z
+DTEND:20261220T070000Z
+DTSTAMP:20261216T204502Z
+UID:Z7r9jZ1AAef17
+CATEGORIES:edm
+DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAef17\nVenue: The M
+ idway\nLocation: 900 Marin St\, San Francisco\, CA\nGenres: Music\, Dance/
+ Electronic\nCategories: edm\nSource: ticketmaster/music
+LOCATION:900 Marin St\, San Francisco\, CA
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAef17
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[Live] Divorced Dad Rock Night
 DTSTART:20261220T050000Z
 DTEND:20261220T070000Z
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:rZ7HnEZ1Afofo0
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/divorced-dad-rock-night-the-ri
@@ -558,7 +585,7 @@ BEGIN:VEVENT
 SUMMARY:[Live/Free] Nueve Lio - Night 2
 DTSTART:20261220T050000Z
 DTEND:20261220T070000Z
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:rZ7HnEZ1AfCZof
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/nueve-lio-night-brick-and-mort
@@ -578,7 +605,7 @@ SUMMARY:[Live] Set Your Goals\, I Am The Avalanche\, Doomsday\, Bad World\
  , Giveaway
 DTSTART:20261221T020000Z
 DTEND:20261221T040000Z
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:rZ7HnEZ1Afasv0
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/set-your-goals-i-am-the-ritz-t
@@ -594,7 +621,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] 29th Annual Dave Koz & Friends Christmas Tour 2026
 DTSTART:20261223T040000Z
 DTEND:20261223T060000Z
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:G5vYZ_CnBCS6b
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/29th-annual-dave-koz-friends-chri
@@ -610,7 +637,7 @@ BEGIN:VEVENT
 SUMMARY:[Live/Free] Karaoke Tuesday
 DTSTART:20261223T050000Z
 DTEND:20261223T070000Z
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:rZ7HnEZ1AfFEZ0
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
@@ -631,7 +658,7 @@ SUMMARY:[Bay/Free] Free Advance Screening Movie Tickets “Mr. Irrelevant
  ” (Century 20 / San Jose)
 DTSTART;TZID=America/Los_Angeles:20261225T190000
 DTEND;TZID=America/Los_Angeles:20261225T210000
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:funcheap-20261225-freeadvancescreeningmovi
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/free-advance-screening-movie-tickets-i
@@ -659,7 +686,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] Sunami
 DTSTART:20261227T023000Z
 DTEND:20261227T043000Z
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:G5vYZ_4dBauT9
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/sunami-san-jose-california-12-26-
@@ -675,7 +702,7 @@ SUMMARY:[Bay/Free] Free “SF History Puzzle Hunt” at Rooftop Salesforce
   Park (Dec. 26-30)
 DTSTART;TZID=America/Los_Angeles:20261226T190000
 DTEND;TZID=America/Los_Angeles:20261226T210000
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:funcheap-20261226-freesfhistorypuzzlehunta
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/free-sf-history-puzzle-hunt-rooftop-sa
@@ -706,7 +733,7 @@ SUMMARY:[Live/Free] Free Night Walking Tour “From Asia to Europe”: Chi
  natown & Little Italy (SF)
 DTSTART;TZID=America/Los_Angeles:20261227T180000
 DTEND;TZID=America/Los_Angeles:20261227T193000
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:funcheap-20261227-freenightwalkingtourfrom
 CATEGORIES:concert,free
 DESCRIPTION:https://sf.funcheap.com/free-night-walking-tour-asia-europe-ch
@@ -737,7 +764,7 @@ BEGIN:VEVENT
 SUMMARY:[EDM] ILLENIUM (18+)
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:G5vYZ_Kj0LtB6
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -763,7 +790,7 @@ SUMMARY:[Live/Free] (((folkYEAH!))) Presents - The Lemon Twigs w/ Tchotchk
  e
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:rZ7HnEZ1AfugbV
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/folkyeah-presents-the-moes-all
@@ -799,7 +826,7 @@ BEGIN:VEVENT
 SUMMARY:[EDM] Above & Beyond NYE - Celebrating 40 Years of 1015 - Ages 21+
 DTSTART:20270101T040000Z
 DTEND:20270101T060000Z
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:Z7r9jZ1AA7oJZ
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AA7oJZ\nVenue: 1015 
@@ -812,7 +839,7 @@ BEGIN:VEVENT
 SUMMARY:[EDM] ILLENIUM (18+)
 DTSTART:20270101T040000Z
 DTEND:20270101T060000Z
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:G5vYZ_KjPaQe2
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -835,24 +862,11 @@ URL:https://www.ticketmaster.com/illenium-18-san-francisco-california-12-3
  1-2026/event/1C0065372525A08F
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[EDM] Jamie XX - Ages 21+
-DTSTART:20270101T040000Z
-DTEND:20270101T060000Z
-DTSTAMP:20261216T082120Z
-UID:Z7r9jZ1AAeboU
-CATEGORIES:edm
-DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAeboU\nVenue: Pier 
- 48\nLocation: Pier 48\, Shed A\, San Francisco\, CA\nGenres: Music\, Dance
- /Electronic\nCategories: edm\nSource: ticketmaster/music
-LOCATION:Pier 48\, Shed A\, San Francisco\, CA
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAeboU
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[EDM] NEW YEAR'S EVE PARTY WITH THE IT'S GOOD TO BE HERE DJ CREW!!
  !
 DTSTART:20270101T050000Z
 DTEND:20270101T070000Z
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:rZ7HnEZ1A4vt7d
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/new-years-eve-party-with-the-c
@@ -867,7 +881,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] The Emo Night Tour
 DTSTART:20270101T050000Z
 DTEND:20270101T070000Z
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:rZ7HnEZ1A4vPPS
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/the-emo-night-tour-the-ritz-ti
@@ -897,7 +911,7 @@ SUMMARY:[Bay/Free] San Francisco New Year’s Eve Fireworks at Midnight (2
  026/2027)
 DTSTART;TZID=America/Los_Angeles:20261231T235900
 DTEND;TZID=America/Los_Angeles:20270101T233000
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:funcheap-20261231-sanfrancisconewyearsevef
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/san-francisco-new-years-eve-fireworks/
@@ -928,7 +942,7 @@ BEGIN:VEVENT
 SUMMARY:[EDM] ILLENIUM (18+)
 DTSTART:20270102T040000Z
 DTEND:20270102T060000Z
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:G5vYZ_KUqZNDV
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -950,10 +964,23 @@ URL:https://www.ticketmaster.com/illenium-18-san-francisco-california-01-0
  1-2027/event/1C00653D9D023EF4
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[EDM] AYYBO - Ages 21+
+DTSTART:20270102T060000Z
+DTEND:20270102T080000Z
+DTSTAMP:20261216T204502Z
+UID:Z7r9jZ1AA70__
+CATEGORIES:edm
+DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AA70__\nVenue: 1015 
+ Folsom\nLocation: 1015 Folsom Street\, San Francisco\, CA\nGenres: Music\,
+  Dance/Electronic\nCategories: edm\nSource: ticketmaster/music
+LOCATION:1015 Folsom Street\, San Francisco\, CA
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AA70__
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[EDM] Four Tet - Club Darc Season 2 NYE Week - Ages 21+
 DTSTART:20270103T040000Z
 DTEND:20270103T060000Z
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:Z7r9jZ1AAAZ_N
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAAZ_N\nVenue: Pier 
@@ -966,7 +993,7 @@ BEGIN:VEVENT
 SUMMARY:[EDM] Full Circle Boys - Day 1 Tour Experience
 DTSTART:20270109T033000Z
 DTEND:20270109T053000Z
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:1ae0Z_pG_-ZZd5AG
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/full-circle-boys-brick-mortar-
@@ -981,7 +1008,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] Love In The Club: 2000's Hip Hop & R&B Dance Party
 DTSTART:20270109T043000Z
 DTEND:20270109T063000Z
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:rZ7HnEZ1A4v_4S
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/love-in-the-club-2000s-the-rit
@@ -999,7 +1026,7 @@ BEGIN:VEVENT
 SUMMARY:[EDM] Com Truise b2b Matthew Dear
 DTSTART:20270109T050000Z
 DTEND:20270109T070000Z
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:rZ7HnEZ1Afa7x7
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/com-truise-b2b-matthew-dear-th
@@ -1019,7 +1046,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] Dopethrone\, Conjurer\, Armed for Apocalypse\, DEMONSMOKE
 DTSTART:20270110T030000Z
 DTEND:20270110T050000Z
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:rZ7HnEZ1AfuIjf
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/dopethrone-conjurer-armed-for-
@@ -1036,7 +1063,7 @@ SUMMARY:[EDM] Afrobeats Nite Santa Cruz with La Familia SC\, DJ Monk Earl
  & DJ XXIIIHRS
 DTSTART:20270110T040000Z
 DTEND:20270110T060000Z
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:rZ7HnEZ1A47kZS
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/afrobeats-nite-santa-cruz-with
@@ -1057,7 +1084,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] The Briefs\, The Drowns\, Jonny Manak and the Depressives
 DTSTART:20270115T030000Z
 DTEND:20270115T050000Z
-DTSTAMP:20261216T082120Z
+DTSTAMP:20261216T204502Z
 UID:rZ7HnEZ1Af8eJf
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/the-briefs-the-drowns-jonny-th
