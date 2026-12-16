@@ -5,38 +5,10 @@ X-WR-CALDESC:Kyros AI — ai events\, San Jose first.
 X-WR-CALNAME:Kyros AI
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-SUMMARY:Learning Layer Paper Reading Club - Week 44 - Freehand: Bitter Les
- son for Agent Harnesses
-DTSTART:20261216T013000Z
-DTEND:20261216T033000Z
-DTSTAMP:20261215T134046Z
-UID:evt-W5kQAxjbsgCnggA
-CATEGORIES:ai
-DESCRIPTION:https://lu.ma/learning-zjj4\nLocation: James Flood Building\, 
- 870 Market St\, San Francisco\, CA 94102\, USA\nHost: Learning Layer Labs\
- nCategories: ai\nSource: luma-html/san-francisco
-LOCATION:James Flood Building\, 870 Market St\, San Francisco\, CA 94102\,
-  USA
-URL:https://lu.ma/learning-zjj4
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:AI Native Holiday Social with MongoDB x Temporal x Persona
-DTSTART:20261216T020000Z
-DTEND:20261216T053000Z
-DTSTAMP:20261215T134046Z
-UID:evt-bB2HHOxTasC1IT3
-CATEGORIES:ai
-DESCRIPTION:https://lu.ma/mongodb-8vt1\nLocation: Kona's\, 32 3rd St\, San
-  Francisco\, CA 94103\, USA\nHost: MongoDB\nCategories: ai\nSource: luma-h
- tml/san-francisco
-LOCATION:Kona's\, 32 3rd St\, San Francisco\, CA 94103\, USA
-URL:https://lu.ma/mongodb-8vt1
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Dune: Part Three [Pre-release Screening] - Fireworks x LangChain
 DTSTART:20261217T020000Z
 DTEND:20261217T054500Z
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:evt-WqC8F3RG5hRjxqo
 CATEGORIES:ai
 DESCRIPTION:https://lu.ma/fireworks-imk2\nLocation: Alamo Drafthouse Cinem
@@ -47,10 +19,22 @@ LOCATION:Alamo Drafthouse Cinema New Mission\, 2550 Mission St\, San Franc
 URL:https://lu.ma/fireworks-imk2
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Infinite Cheer: AGI Holiday Party 2026
+DTSTART:20261217T020000Z
+DTEND:20261217T060000Z
+DTSTAMP:20261216T082120Z
+UID:evt-8Y0dI1MBCAr6Rk2
+CATEGORIES:ai
+DESCRIPTION:https://lu.ma/agi-igi4\nLocation: San Francisco\, CA\nHost: AG
+ I\, Inc.\nCategories: ai\nSource: luma-html/san-francisco
+LOCATION:San Francisco\, CA
+URL:https://lu.ma/agi-igi4
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:AI + DevTool Buyer Pitch Teardown @ Auth0
 DTSTART:20261218T010000Z
 DTEND:20261218T040000Z
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:evt-F6a549kEPX0i61i
 CATEGORIES:ai
 DESCRIPTION:https://lu.ma/h41nzd81\nLocation: Okta\, 100 1st St 6th floor\
@@ -63,7 +47,7 @@ BEGIN:VEVENT
 SUMMARY:Together at the Movies - Avengers: Doomsday
 DTSTART:20261218T011500Z
 DTEND:20261218T050000Z
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:evt-yPLV1BcWBnAFAqK
 CATEGORIES:ai
 DESCRIPTION:https://lu.ma/together-7qta\nLocation: Alamo Drafthouse Cinema
@@ -72,5 +56,17 @@ DESCRIPTION:https://lu.ma/together-7qta\nLocation: Alamo Drafthouse Cinema
 LOCATION:Alamo Drafthouse Cinema New Mission\, 2550 Mission St\, San Franc
  isco\, CA 94110\, USA
 URL:https://lu.ma/together-7qta
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ramp AI Eng Meetup #1 - Harnesses
+DTSTART:20261218T023000Z
+DTEND:20261218T050000Z
+DTSTAMP:20261216T082120Z
+UID:evt-maC4ZtFFEePylvO
+CATEGORIES:ai
+DESCRIPTION:https://lu.ma/ramp-harnesses\nLocation: San Francisco\, CA\nHo
+ st: Ramp Events\nCategories: ai\nSource: luma-html/san-francisco
+LOCATION:San Francisco\, CA
+URL:https://lu.ma/ramp-harnesses
 END:VEVENT
 END:VCALENDAR

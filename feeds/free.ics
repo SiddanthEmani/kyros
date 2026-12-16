@@ -5,62 +5,31 @@ X-WR-CALDESC:Kyros Free — free events\, San Jose first.
 X-WR-CALNAME:Kyros Free
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-SUMMARY:Free Stand-Up Night w/ Scott Capurro + Kaseem Bentley (North Beach
- )
-DTSTART;TZID=America/Los_Angeles:20261215T200000
-DTEND;TZID=America/Los_Angeles:20261215T220000
-DTSTAMP:20261215T134046Z
-UID:funcheap-20261215-freestandupnightwscottca
-CATEGORIES:community,free
-DESCRIPTION:https://sf.funcheap.com/free-standup-night-scott-capurro-kasee
- m-bentley-north-beach/\nLocation: san francisco\nPrice: Free\nCategories: 
- community\, free\nSource: funcheap/san-francisco+funcheap/east-bay\n\nShow
- casing the best talent in the City at the legendary La Rocca’s with Scot
- t Capurro\, Kaseem Bentley\, Andrew Holmgren\, and Alejandro Ochoa. A NIGH
- T OF STANDUP COMEDY AT LA ROCCA’S CORNER We’re bringing together four 
- sharp\, fearless\, and wildly different comedic voices for one night of st
- and-up at one of San Francisco’s most iconic neighborhood bars. MEET THE
-  LINEUP: SCOTT CAPURRO Award-winning comedian\, actor\, writer\, and San F
- rancisco original. A veteran of stages around the world\, Scott is known f
- or his razor-sharp wit\, fearless observations\, and unapologetically prov
- ocative humor. He’s appeared in Mrs. Doubtfire and Star Wars: The Phanto
- m Menace . Definitely not comedy for the easily offended. KASEEM BENTLEY O
- ne of the Bay Area’s most distinctive comedic voices. Kaseem brings biti
- ng social commentary\, fearless observations\, and an irreverent style tha
- t challenges conventions while keeping audiences laughing. His comedy does
- n’t tiptoe around the uncomfortable. It runs straight through it. ANDREW
-  HOLMGREN San Francisco comedy staple\, SF Weekly’s Best Comedian\, and 
- a regular at the SF Punch Line and Cobb’s. Andrew delivers quick-witted\
- , clever\, laid-back irreverence with just the
-LOCATION:san francisco
-URL:https://sf.funcheap.com/free-standup-night-scott-capurro-kaseem-bentle
- y-north-beach/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Labiahead - California Tour 2026 - 2 Nights!
-DTSTART:20261216T040000Z
-DTEND:20261216T060000Z
-DTSTAMP:20261215T134046Z
-UID:rZ7HnEZ1AfGOr7
+SUMMARY:Neck of the Woods SF Open Mic Wednesdays
+DTSTART:20261217T033000Z
+DTEND:20261217T053000Z
+DTSTAMP:20261216T082120Z
+UID:rZ7HnEZ1AfZwQ7
 CATEGORIES:concert,free
-DESCRIPTION:https://www.ticketweb.com/event/labiahead-california-tour-the-
- independent-tickets/14320784\nVenue: The Independent\nLocation: 628 Divisa
- dero St\, San Francisco\, CA\nPrice: Free\nGenres: Music\, Alternative\nCa
- tegories: concert\, free\nSource: ticketmaster/music\n\nPlease note - ther
- e is a delivery delay set for 2 weeks prior to show. This event is 21 and 
- over. Any ticket holder unable to present valid identification indicating 
- that they are at least 21 years of age will not be admitted to this event\
- , and will not be eligible for a refund. Support acts subject to change wi
- thout refund.
-LOCATION:628 Divisadero St\, San Francisco\, CA
-URL:https://www.ticketweb.com/event/labiahead-california-tour-the-independ
- ent-tickets/14320784
+DESCRIPTION:https://www.ticketweb.com/event/neck-of-the-woods-sf-neck-of-t
+ he-woods-tickets/14032684\nVenue: Neck of the Woods\nLocation: 406 Clement
+  St\, San Francisco\, CA\nPrice: Free\nGenres: Music\, Other\nCategories: 
+ concert\, free\nSource: ticketmaster/music\n\nNeck of the Woods SF Open Mi
+ c Night Every Wednesday Night Neck of the Woods 406 Clement St San Francis
+ co\, CA 94118 Doors at 7pm FREE 21+ Sign up at the bar or "Neck of the Woo
+ ds SF Open Mic" on Facebook This event is 21 and over. Any ticket holder u
+ nable to present valid identification indicating that they are at least 21
+  years of age will not be admitted to this event\, and will not be eligibl
+ e for a refund.
+LOCATION:406 Clement St\, San Francisco\, CA
+URL:https://www.ticketweb.com/event/neck-of-the-woods-sf-neck-of-the-woods
+ -tickets/14032684
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Reflets · 映: Free Chinese & French Vocal and Piano Recital
 DTSTART;TZID=America/Los_Angeles:20261218T200000
 DTEND;TZID=America/Los_Angeles:20261218T220000
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:funcheap-20261218-refletsfreechinesefrench
 CATEGORIES:free
 DESCRIPTION:https://sf.funcheap.com/reflets-free-chinese-french-vocal-pian
@@ -88,7 +57,7 @@ BEGIN:VEVENT
 SUMMARY:Petey USA
 DTSTART:20261219T050000Z
 DTEND:20261219T070000Z
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:rZ7HnEZ1AfGN-f
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/petey-usa-the-independent-tick
@@ -107,7 +76,7 @@ BEGIN:VEVENT
 SUMMARY:Nueve Lio - Night 1
 DTSTART:20261219T050000Z
 DTEND:20261219T070000Z
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:rZ7HnEZ1AfCZo7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/nueve-lio-night-brick-and-mort
@@ -126,7 +95,7 @@ BEGIN:VEVENT
 SUMMARY:Franc D'Ambrosio: HOME FOR THE HOLIDAYS
 DTSTART:20261220T040000Z
 DTEND:20261220T060000Z
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:rZ7HnEZ1AfGb-7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/franc-dambrosio-home-for-the-f
@@ -144,16 +113,16 @@ DESCRIPTION:https://www.ticketweb.com/event/franc-dambrosio-home-for-the-f
  D'Ambrosio's unmatched vocal artistry breathes new life into the soundtrac
  k of your favorite season. And of course\, no evening with this Broadway i
  con would be complete without a dramatic\, show-stopping medley from the P
- hantom's lair. What You Need to Know We have partnered with the Mason / O'
- Farrell garage\, located 1/2-block across the street from Hotel Nikko with
-  entrances on both Mason and O'Farrell. They offer Feinstein's patrons a v
- alidated rate of $15 for five-hours of parking when your ticket is stamped
-  by a Feinstein's host! There are no refunds or exchanges except in specif
- ic circumstance. Please email Feinsteins@hotenikkosf.com with questions. W
- e charge $10 for ticket exchanges to a different day of a specific perform
- ers run\, if exchanging for another time we will issue a refund to you\, w
- e do not transfer OR store credit\, either the value of tickets or actual 
- tickets\, To exchange your ticket: Please "purc
+ hantom's lair. Franc D'Ambrosio will be accompanied by pianist Scott Besse
+ r who collaborated with Franc to create this new show! What You Need to Kn
+ ow We have partnered with the Mason / O'Farrell garage\, located 1/2-block
+  across the street from Hotel Nikko with entrances on both Mason and O'Far
+ rell. They offer Feinstein's patrons a validated rate of $15 for five-hour
+ s of parking when your ticket is stamped by a Feinstein's host! There are 
+ no refunds or exchanges except in specific circumstance. Please email Fein
+ steins@hotenikkosf.com with questions. We charge $10 for ticket exchanges 
+ to a different day of a specific performers run\, if exchanging for anothe
+ r time we will issue a refund to you\, we do 
 LOCATION:222 Mason Street\, San Francisco\, CA
 URL:https://www.ticketweb.com/event/franc-dambrosio-home-for-the-feinstein
  s-at-the-nikko-tickets/14318844
@@ -162,7 +131,7 @@ BEGIN:VEVENT
 SUMMARY:Nueve Lio - Night 2
 DTSTART:20261220T050000Z
 DTEND:20261220T070000Z
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:rZ7HnEZ1AfCZof
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/nueve-lio-night-brick-and-mort
@@ -178,11 +147,31 @@ URL:https://www.ticketweb.com/event/nueve-lio-night-brick-and-mortar-music
  -hall-tickets/14380454
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Karaoke Tuesday
+DTSTART:20261223T050000Z
+DTEND:20261223T070000Z
+DTSTAMP:20261216T082120Z
+UID:rZ7HnEZ1AfFEZ0
+CATEGORIES:concert,free
+DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
+ ods-tickets/14227024\nVenue: Neck of the Woods\nLocation: 406 Clement St\,
+  San Francisco\, CA\nPrice: Free\nGenres: Music\, Other\nCategories: conce
+ rt\, free\nSource: ticketmaster/music\n\nKaraoke Tuesday returns to Neck o
+ f the Woods SF! Every Tuesday night!Neck of the Woods 406 Clement St San F
+ rancisco\, CA 941188pmFREE21+ This event is 21 and over. Any ticket holder
+  unable to present valid identification indicating that they are at least 
+ 21 years of age will not be admitted to this event\, and will not be eligi
+ ble for a refund.
+LOCATION:406 Clement St\, San Francisco\, CA
+URL:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-woods-tick
+ ets/14227024
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Free Advance Screening Movie Tickets “Mr. Irrelevant” (Century
   20 / San Jose)
 DTSTART;TZID=America/Los_Angeles:20261225T190000
 DTEND;TZID=America/Los_Angeles:20261225T210000
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:funcheap-20261225-freeadvancescreeningmovi
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/free-advance-screening-movie-tickets-i
@@ -211,7 +200,7 @@ SUMMARY:Free “SF History Puzzle Hunt” at Rooftop Salesforce Park (Dec.
   26-30)
 DTSTART;TZID=America/Los_Angeles:20261226T190000
 DTEND;TZID=America/Los_Angeles:20261226T210000
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:funcheap-20261226-freesfhistorypuzzlehunta
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/free-sf-history-puzzle-hunt-rooftop-sa
@@ -242,7 +231,7 @@ SUMMARY:Free Night Walking Tour “From Asia to Europe”: Chinatown & Lit
  tle Italy (SF)
 DTSTART;TZID=America/Los_Angeles:20261227T180000
 DTEND;TZID=America/Los_Angeles:20261227T193000
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:funcheap-20261227-freenightwalkingtourfrom
 CATEGORIES:concert,free
 DESCRIPTION:https://sf.funcheap.com/free-night-walking-tour-asia-europe-ch
@@ -273,7 +262,7 @@ BEGIN:VEVENT
 SUMMARY:(((folkYEAH!))) Presents - The Lemon Twigs w/ Tchotchke
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:rZ7HnEZ1AfugbV
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/folkyeah-presents-the-moes-all
@@ -309,7 +298,7 @@ BEGIN:VEVENT
 SUMMARY:San Francisco New Year’s Eve Fireworks at Midnight (2026/2027)
 DTSTART;TZID=America/Los_Angeles:20261231T235900
 DTEND;TZID=America/Los_Angeles:20270101T233000
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:funcheap-20261231-sanfrancisconewyearsevef
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/san-francisco-new-years-eve-fireworks/

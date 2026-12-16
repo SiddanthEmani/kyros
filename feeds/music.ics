@@ -5,30 +5,31 @@ X-WR-CALDESC:Kyros Music — edm\, concert events\, San Jose first.
 X-WR-CALNAME:Kyros Music
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-SUMMARY:Labiahead - California Tour 2026 - 2 Nights!
-DTSTART:20261216T040000Z
-DTEND:20261216T060000Z
-DTSTAMP:20261215T134046Z
-UID:rZ7HnEZ1AfGOr7
+SUMMARY:Neck of the Woods SF Open Mic Wednesdays
+DTSTART:20261217T033000Z
+DTEND:20261217T053000Z
+DTSTAMP:20261216T082120Z
+UID:rZ7HnEZ1AfZwQ7
 CATEGORIES:concert,free
-DESCRIPTION:https://www.ticketweb.com/event/labiahead-california-tour-the-
- independent-tickets/14320784\nVenue: The Independent\nLocation: 628 Divisa
- dero St\, San Francisco\, CA\nPrice: Free\nGenres: Music\, Alternative\nCa
- tegories: concert\, free\nSource: ticketmaster/music\n\nPlease note - ther
- e is a delivery delay set for 2 weeks prior to show. This event is 21 and 
- over. Any ticket holder unable to present valid identification indicating 
- that they are at least 21 years of age will not be admitted to this event\
- , and will not be eligible for a refund. Support acts subject to change wi
- thout refund.
-LOCATION:628 Divisadero St\, San Francisco\, CA
-URL:https://www.ticketweb.com/event/labiahead-california-tour-the-independ
- ent-tickets/14320784
+DESCRIPTION:https://www.ticketweb.com/event/neck-of-the-woods-sf-neck-of-t
+ he-woods-tickets/14032684\nVenue: Neck of the Woods\nLocation: 406 Clement
+  St\, San Francisco\, CA\nPrice: Free\nGenres: Music\, Other\nCategories: 
+ concert\, free\nSource: ticketmaster/music\n\nNeck of the Woods SF Open Mi
+ c Night Every Wednesday Night Neck of the Woods 406 Clement St San Francis
+ co\, CA 94118 Doors at 7pm FREE 21+ Sign up at the bar or "Neck of the Woo
+ ds SF Open Mic" on Facebook This event is 21 and over. Any ticket holder u
+ nable to present valid identification indicating that they are at least 21
+  years of age will not be admitted to this event\, and will not be eligibl
+ e for a refund.
+LOCATION:406 Clement St\, San Francisco\, CA
+URL:https://www.ticketweb.com/event/neck-of-the-woods-sf-neck-of-the-woods
+ -tickets/14032684
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Polish Ambassador
 DTSTART:20261218T040000Z
 DTEND:20261218T060000Z
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:rZ7HnEZ1AfuIO7
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/the-polish-ambassador-the-inde
@@ -48,7 +49,7 @@ BEGIN:VEVENT
 SUMMARY:Victoria Monét: Frequency Of Love Tour
 DTSTART:20261218T050000Z
 DTEND:20261218T070000Z
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:G5vYZ_320sgVQ
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/victoria-monet-frequency-of-love-
@@ -66,7 +67,7 @@ BEGIN:VEVENT
 SUMMARY:Event Santa Cruz Presents: Bloodsugar\, Charity Kiss & Brendon B
 DTSTART:20261219T043000Z
 DTEND:20261219T063000Z
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:rZ7HnEZ1Af8yAf
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/event-santa-cruz-presents-bloo
@@ -102,7 +103,7 @@ BEGIN:VEVENT
 SUMMARY:House of Funk
 DTSTART:20261219T050000Z
 DTEND:20261219T070000Z
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:rZ7HnEZ1A47Ajd
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/house-of-funk-the-ritz-tickets
@@ -120,7 +121,7 @@ BEGIN:VEVENT
 SUMMARY:Petey USA
 DTSTART:20261219T050000Z
 DTEND:20261219T070000Z
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:rZ7HnEZ1AfGN-f
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/petey-usa-the-independent-tick
@@ -139,7 +140,7 @@ BEGIN:VEVENT
 SUMMARY:Nueve Lio - Night 1
 DTSTART:20261219T050000Z
 DTEND:20261219T070000Z
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:rZ7HnEZ1AfCZo7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/nueve-lio-night-brick-and-mort
@@ -155,10 +156,23 @@ URL:https://www.ticketweb.com/event/nueve-lio-night-brick-and-mortar-music
  -hall-tickets/14380444
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:GENESI (21+)
+DTSTART:20261219T060000Z
+DTEND:20261219T080000Z
+DTSTAMP:20261216T082120Z
+UID:Z7r9jZ1AAAAC9
+CATEGORIES:edm
+DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAAAC9\nVenue: 1015 
+ Folsom\nLocation: 1015 Folsom Street\, San Francisco\, CA\nGenres: Music\,
+  Dance/Electronic\nCategories: edm\nSource: ticketmaster/music
+LOCATION:1015 Folsom Street\, San Francisco\, CA
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAAC9
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Love Actually Live in Concert
 DTSTART:20261220T030000Z
 DTEND:20261220T050000Z
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:G5vYZ_CB5abhn
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/love-actually-live-in-concert-san
@@ -182,7 +196,7 @@ BEGIN:VEVENT
 SUMMARY:Wang Leehom  The Best Place II World Tour
 DTSTART:20261220T040000Z
 DTEND:20261220T060000Z
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:G5vYZ_8KPzcMP
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/wang-leehom-the-best-place-ii-san
@@ -206,7 +220,7 @@ BEGIN:VEVENT
 SUMMARY:YG: THE GENTLEMEN'S CLUB TOUR
 DTSTART:20261220T040000Z
 DTEND:20261220T060000Z
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:G5vYZ_u2LCDvy
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/yg-the-gentlemens-club-tour-oakla
@@ -219,46 +233,10 @@ URL:https://www.ticketmaster.com/yg-the-gentlemens-club-tour-oakland-calif
  ornia-12-19-2026/event/1C0064D3DF3BB079
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Moe's Alley Presents: jackrabbit (featuring Dermot Mulroney)
-DTSTART:20261220T040000Z
-DTEND:20261220T060000Z
-DTSTAMP:20261215T134046Z
-UID:rZ7HnEZ1AfCA3f
-CATEGORIES:concert
-DESCRIPTION:https://www.ticketweb.com/event/moes-alley-presents-jackrabbit
- -featuring-moes-alley-tickets/14385494\nVenue: Moe's Alley\nLocation: 1535
-  Commercial Way\, Santa Cruz\, CA\nPrice: $35\nGenres: Music\, Alternative
- \, Americana\nCategories: concert\nSource: ticketmaster/music\n\nMoe's All
- ey presents jackrabbit featuring brothers Dermot and Kiernan Mulroney! Sat
- urday\, December 19\, 2026 Doors: 7pm // Show: 8pm $30 in advance // $35 d
- ay of the show 21+ * No Refunds | All sales are final * Avoid scams! Only 
- purchase tickets from moesalley.com or ticketweb.com * Tickets requested b
- y email will be delivered 3 days prior to the event * Will Call tickets wi
- ll be available at the door on the day of the event ==== jackrabbit jackra
- bbit is the Americana-tinged country band co-led by actor-musicians Dermot
-  Mulroney and his brother Kieran Mulroney. Cowriting and performing togeth
- er\, the brothers blend twangy guitars\, layered harmonies\, and emotion-r
- ich lyrical storytelling to create what they term a "Cali-Country" vibe---
- drawing inspiration from the Bakersfield sound\, the Eagles\, and the soft
- -rock tradition of California's Sunset Strip. An interview in Atwood Magaz
- ine underscores that jackrabbit. is more than a side project---it's \, "rd
- quo" -> where all the pieces finally come together\," shaped over decades 
- by shared history and deep creative instincts. Their lineup includes the M
- ulroney brothers along with Sebastian Sheehan\, Matt McFadden\, and Henry 
- Quirion\, rounding out a five‑piece band delivering an authentic\, emoti
- onal musical experience. This event is 21 and over. Any ticket holder unab
- le to present valid identification indicating that they are at least 21 ye
- ars of age will not be admitted to this event\, and will not be eligible f
- or a refund.
-LOCATION:1535 Commercial Way\, Santa Cruz\, CA
-URL:https://www.ticketweb.com/event/moes-alley-presents-jackrabbit-featuri
- ng-moes-alley-tickets/14385494
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Franc D'Ambrosio: HOME FOR THE HOLIDAYS
 DTSTART:20261220T040000Z
 DTEND:20261220T060000Z
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:rZ7HnEZ1AfGb-7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/franc-dambrosio-home-for-the-f
@@ -276,16 +254,16 @@ DESCRIPTION:https://www.ticketweb.com/event/franc-dambrosio-home-for-the-f
  D'Ambrosio's unmatched vocal artistry breathes new life into the soundtrac
  k of your favorite season. And of course\, no evening with this Broadway i
  con would be complete without a dramatic\, show-stopping medley from the P
- hantom's lair. What You Need to Know We have partnered with the Mason / O'
- Farrell garage\, located 1/2-block across the street from Hotel Nikko with
-  entrances on both Mason and O'Farrell. They offer Feinstein's patrons a v
- alidated rate of $15 for five-hours of parking when your ticket is stamped
-  by a Feinstein's host! There are no refunds or exchanges except in specif
- ic circumstance. Please email Feinsteins@hotenikkosf.com with questions. W
- e charge $10 for ticket exchanges to a different day of a specific perform
- ers run\, if exchanging for another time we will issue a refund to you\, w
- e do not transfer OR store credit\, either the value of tickets or actual 
- tickets\, To exchange your ticket: Please "purc
+ hantom's lair. Franc D'Ambrosio will be accompanied by pianist Scott Besse
+ r who collaborated with Franc to create this new show! What You Need to Kn
+ ow We have partnered with the Mason / O'Farrell garage\, located 1/2-block
+  across the street from Hotel Nikko with entrances on both Mason and O'Far
+ rell. They offer Feinstein's patrons a validated rate of $15 for five-hour
+ s of parking when your ticket is stamped by a Feinstein's host! There are 
+ no refunds or exchanges except in specific circumstance. Please email Fein
+ steins@hotenikkosf.com with questions. We charge $10 for ticket exchanges 
+ to a different day of a specific performers run\, if exchanging for anothe
+ r time we will issue a refund to you\, we do 
 LOCATION:222 Mason Street\, San Francisco\, CA
 URL:https://www.ticketweb.com/event/franc-dambrosio-home-for-the-feinstein
  s-at-the-nikko-tickets/14318844
@@ -294,7 +272,7 @@ BEGIN:VEVENT
 SUMMARY:Divorced Dad Rock Night
 DTSTART:20261220T050000Z
 DTEND:20261220T070000Z
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:rZ7HnEZ1Afofo0
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/divorced-dad-rock-night-the-ri
@@ -317,7 +295,7 @@ BEGIN:VEVENT
 SUMMARY:Nueve Lio - Night 2
 DTSTART:20261220T050000Z
 DTEND:20261220T070000Z
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:rZ7HnEZ1AfCZof
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/nueve-lio-night-brick-and-mort
@@ -337,7 +315,7 @@ SUMMARY:Set Your Goals\, I Am The Avalanche\, Doomsday\, Bad World\, Givea
  way
 DTSTART:20261221T020000Z
 DTEND:20261221T040000Z
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:rZ7HnEZ1Afasv0
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/set-your-goals-i-am-the-ritz-t
@@ -353,7 +331,7 @@ BEGIN:VEVENT
 SUMMARY:29th Annual Dave Koz & Friends Christmas Tour 2026
 DTSTART:20261223T040000Z
 DTEND:20261223T060000Z
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:G5vYZ_CnBCS6b
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/29th-annual-dave-koz-friends-chri
@@ -366,10 +344,30 @@ URL:https://www.ticketmaster.com/29th-annual-dave-koz-friends-christmas-sa
  n-jose-california-12-22-2026/event/1C0064EABA3B31D8
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Karaoke Tuesday
+DTSTART:20261223T050000Z
+DTEND:20261223T070000Z
+DTSTAMP:20261216T082120Z
+UID:rZ7HnEZ1AfFEZ0
+CATEGORIES:concert,free
+DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
+ ods-tickets/14227024\nVenue: Neck of the Woods\nLocation: 406 Clement St\,
+  San Francisco\, CA\nPrice: Free\nGenres: Music\, Other\nCategories: conce
+ rt\, free\nSource: ticketmaster/music\n\nKaraoke Tuesday returns to Neck o
+ f the Woods SF! Every Tuesday night!Neck of the Woods 406 Clement St San F
+ rancisco\, CA 941188pmFREE21+ This event is 21 and over. Any ticket holder
+  unable to present valid identification indicating that they are at least 
+ 21 years of age will not be admitted to this event\, and will not be eligi
+ ble for a refund.
+LOCATION:406 Clement St\, San Francisco\, CA
+URL:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-woods-tick
+ ets/14227024
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Sunami
 DTSTART:20261227T023000Z
 DTEND:20261227T043000Z
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:G5vYZ_4dBauT9
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/sunami-san-jose-california-12-26-
@@ -385,7 +383,7 @@ SUMMARY:Free Night Walking Tour “From Asia to Europe”: Chinatown & Lit
  tle Italy (SF)
 DTSTART;TZID=America/Los_Angeles:20261227T180000
 DTEND;TZID=America/Los_Angeles:20261227T193000
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:funcheap-20261227-freenightwalkingtourfrom
 CATEGORIES:concert,free
 DESCRIPTION:https://sf.funcheap.com/free-night-walking-tour-asia-europe-ch
@@ -416,7 +414,7 @@ BEGIN:VEVENT
 SUMMARY:ILLENIUM (18+)
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:G5vYZ_Kj0LtB6
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -441,7 +439,7 @@ BEGIN:VEVENT
 SUMMARY:(((folkYEAH!))) Presents - The Lemon Twigs w/ Tchotchke
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:rZ7HnEZ1AfugbV
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/folkyeah-presents-the-moes-all
@@ -477,7 +475,7 @@ BEGIN:VEVENT
 SUMMARY:Above & Beyond NYE - Celebrating 40 Years of 1015 - Ages 21+
 DTSTART:20270101T040000Z
 DTEND:20270101T060000Z
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:Z7r9jZ1AA7oJZ
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AA7oJZ\nVenue: 1015 
@@ -490,7 +488,7 @@ BEGIN:VEVENT
 SUMMARY:ILLENIUM (18+)
 DTSTART:20270101T040000Z
 DTEND:20270101T060000Z
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:G5vYZ_KjPaQe2
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -516,7 +514,7 @@ BEGIN:VEVENT
 SUMMARY:Jamie XX - Ages 21+
 DTSTART:20270101T040000Z
 DTEND:20270101T060000Z
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:Z7r9jZ1AAeboU
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAeboU\nVenue: Pier 
@@ -529,7 +527,7 @@ BEGIN:VEVENT
 SUMMARY:NEW YEAR'S EVE PARTY WITH THE IT'S GOOD TO BE HERE DJ CREW!!!
 DTSTART:20270101T050000Z
 DTEND:20270101T070000Z
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:rZ7HnEZ1A4vt7d
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/new-years-eve-party-with-the-c
@@ -544,7 +542,7 @@ BEGIN:VEVENT
 SUMMARY:The Emo Night Tour
 DTSTART:20270101T050000Z
 DTEND:20270101T070000Z
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:rZ7HnEZ1A4vPPS
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/the-emo-night-tour-the-ritz-ti
@@ -573,7 +571,7 @@ BEGIN:VEVENT
 SUMMARY:ILLENIUM (18+)
 DTSTART:20270102T040000Z
 DTEND:20270102T060000Z
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:G5vYZ_KUqZNDV
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -598,7 +596,7 @@ BEGIN:VEVENT
 SUMMARY:Four Tet - Club Darc Season 2 NYE Week - Ages 21+
 DTSTART:20270103T040000Z
 DTEND:20270103T060000Z
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:Z7r9jZ1AAAZ_N
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAAZ_N\nVenue: Pier 
@@ -611,7 +609,7 @@ BEGIN:VEVENT
 SUMMARY:Full Circle Boys - Day 1 Tour Experience
 DTSTART:20270109T033000Z
 DTEND:20270109T053000Z
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:1ae0Z_pG_-ZZd5AG
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/full-circle-boys-brick-mortar-
@@ -626,7 +624,7 @@ BEGIN:VEVENT
 SUMMARY:Love In The Club: 2000's Hip Hop & R&B Dance Party
 DTSTART:20270109T043000Z
 DTEND:20270109T063000Z
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:rZ7HnEZ1A4v_4S
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/love-in-the-club-2000s-the-rit
@@ -644,7 +642,7 @@ BEGIN:VEVENT
 SUMMARY:Com Truise b2b Matthew Dear
 DTSTART:20270109T050000Z
 DTEND:20270109T070000Z
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:rZ7HnEZ1Afa7x7
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/com-truise-b2b-matthew-dear-th
@@ -664,7 +662,7 @@ BEGIN:VEVENT
 SUMMARY:Dopethrone\, Conjurer\, Armed for Apocalypse\, DEMONSMOKE
 DTSTART:20270110T030000Z
 DTEND:20270110T050000Z
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:rZ7HnEZ1AfuIjf
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/dopethrone-conjurer-armed-for-
@@ -681,7 +679,7 @@ SUMMARY:Afrobeats Nite Santa Cruz with La Familia SC\, DJ Monk Earl & DJ X
  XIIIHRS
 DTSTART:20270110T040000Z
 DTEND:20270110T060000Z
-DTSTAMP:20261215T134046Z
+DTSTAMP:20261216T082120Z
 UID:rZ7HnEZ1A47kZS
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/afrobeats-nite-santa-cruz-with
@@ -697,5 +695,20 @@ DESCRIPTION:https://www.ticketweb.com/event/afrobeats-nite-santa-cruz-with
 LOCATION:1535 Commercial Way\, Santa Cruz\, CA
 URL:https://www.ticketweb.com/event/afrobeats-nite-santa-cruz-with-moes-al
  ley-tickets/15106033
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Briefs\, The Drowns\, Jonny Manak and the Depressives
+DTSTART:20270115T030000Z
+DTEND:20270115T050000Z
+DTSTAMP:20261216T082120Z
+UID:rZ7HnEZ1Af8eJf
+CATEGORIES:concert
+DESCRIPTION:https://www.ticketweb.com/event/the-briefs-the-drowns-jonny-th
+ e-ritz-tickets/14402994\nVenue: The Ritz\nLocation: 400 S 1st St\, San Jos
+ e\, CA\nPrice: $26-$521\nGenres: Music\, Alternative\, Alternative Rock\, 
+ Rock\, Punk\, Garage Punk\nCategories: concert\nSource: ticketmaster/music
+LOCATION:400 S 1st St\, San Jose\, CA
+URL:https://www.ticketweb.com/event/the-briefs-the-drowns-jonny-the-ritz-t
+ ickets/14402994
 END:VEVENT
 END:VCALENDAR
