@@ -9,7 +9,7 @@ SUMMARY:Rare “BNS Unplugged” Free Live Concert w/ Tracy Cruz (Downtown
   SF)
 DTSTART;TZID=America/Los_Angeles:20261217T183000
 DTEND;TZID=America/Los_Angeles:20261217T220000
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:funcheap-20261217-rarebnsunpluggedfreelive
 CATEGORIES:concert,free
 DESCRIPTION:https://sf.funcheap.com/free-bns-unplugged-live-concert-tracy-
@@ -40,7 +40,7 @@ BEGIN:VEVENT
 SUMMARY:Reflets · 映: Free Chinese & French Vocal and Piano Recital
 DTSTART;TZID=America/Los_Angeles:20261218T200000
 DTEND;TZID=America/Los_Angeles:20261218T220000
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:funcheap-20261218-refletsfreechinesefrench
 CATEGORIES:free
 DESCRIPTION:https://sf.funcheap.com/reflets-free-chinese-french-vocal-pian
@@ -68,7 +68,7 @@ BEGIN:VEVENT
 SUMMARY:Petey USA
 DTSTART:20261219T050000Z
 DTEND:20261219T070000Z
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:rZ7HnEZ1AfGN-f
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/petey-usa-the-independent-tick
@@ -87,7 +87,7 @@ BEGIN:VEVENT
 SUMMARY:Nueve Lio - Night 1
 DTSTART:20261219T050000Z
 DTEND:20261219T070000Z
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:rZ7HnEZ1AfCZo7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/nueve-lio-night-brick-and-mort
@@ -103,42 +103,10 @@ URL:https://www.ticketweb.com/event/nueve-lio-night-brick-and-mortar-music
  -hall-tickets/14380444
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:2026 Christmas Open Studio Art Party w/ Free Breakfast Burritos + 
- Mimosas (SF)
-DTSTART;TZID=America/Los_Angeles:20261219T190000
-DTEND;TZID=America/Los_Angeles:20261219T210000
-DTSTAMP:20261217T121852Z
-UID:funcheap-20261219-2026christmasopenstudioa
-CATEGORIES:community,free
-DESCRIPTION:https://sf.funcheap.com/2026-christmas-open-studio-art-party-f
- ree-breakfast-burritos-mimosas-sf/\nLocation: san francisco\nPrice: Free\n
- Categories: community\, free\nSource: funcheap/san-francisco\n\nJoin ARTE 
- DUO for a festive\, family-friendly open studio in the heart of San Franci
- sco\, just one block from Union Square! Enjoy complimentary breakfast burr
- itos\, mimosas and juice for the little ones\, accompanied by music and a 
- relaxed festive atmosphere while exploring our exclusive winter sale. Brin
- g your friends\, family and festive spirit! Children are welcome. ARTE DUO
-  Christmas Open Studio & Free Festive Brunch Saturday\, December 19\, 2026
-  | 11a-3p ARTE DUO Studio\, Natoma St\, Between 5th & 6th St\, SF FREE | R
- SVP & Reserve Your Free Brunch Register in advance to reserve your complim
- entary breakfast burrito and mimosa or juice. Discover original\, independ
- ently designed\, one-of-a-kind creations\, perfect for Christmas gifts and
-  stocking stuffers: Unique T-shirts\, hoodies and loungewear sets Mugs and
-  tumblers Zippered tote bags and gadget pouches Beanies and snapback caps 
- Original artwork and creative accessories Support a local independent art 
- business and discover something truly unique that you won’t find on the 
- high street. WIN A PRIZE WORTH $60! Celebrate our Christmas Open Studio wi
- th ARTE DUO and enter for a chance to win an exclusive prize worth $60! FR
- EE admission FREE fest
-LOCATION:san francisco
-URL:https://sf.funcheap.com/2026-christmas-open-studio-art-party-free-brea
- kfast-burritos-mimosas-sf/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Nueve Lio - Night 2
 DTSTART:20261220T050000Z
 DTEND:20261220T070000Z
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:rZ7HnEZ1AfCZof
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/nueve-lio-night-brick-and-mort
@@ -154,31 +122,11 @@ URL:https://www.ticketweb.com/event/nueve-lio-night-brick-and-mortar-music
  -hall-tickets/14380454
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Karaoke Tuesday
-DTSTART:20261223T050000Z
-DTEND:20261223T070000Z
-DTSTAMP:20261217T121852Z
-UID:rZ7HnEZ1AfFEZ0
-CATEGORIES:concert,free
-DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
- ods-tickets/14227024\nVenue: Neck of the Woods\nLocation: 406 Clement St\,
-  San Francisco\, CA\nPrice: Free\nGenres: Music\, Other\nCategories: conce
- rt\, free\nSource: ticketmaster/music\n\nKaraoke Tuesday returns to Neck o
- f the Woods SF! Every Tuesday night!Neck of the Woods 406 Clement St San F
- rancisco\, CA 941188pmFREE21+ This event is 21 and over. Any ticket holder
-  unable to present valid identification indicating that they are at least 
- 21 years of age will not be admitted to this event\, and will not be eligi
- ble for a refund.
-LOCATION:406 Clement St\, San Francisco\, CA
-URL:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-woods-tick
- ets/14227024
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Free Advance Screening Movie Tickets “Mr. Irrelevant” (Century
   20 / San Jose)
 DTSTART;TZID=America/Los_Angeles:20261225T190000
 DTEND;TZID=America/Los_Angeles:20261225T210000
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:funcheap-20261225-freeadvancescreeningmovi
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/free-advance-screening-movie-tickets-i
@@ -207,7 +155,7 @@ SUMMARY:Free “SF History Puzzle Hunt” at Rooftop Salesforce Park (Dec.
   26-30)
 DTSTART;TZID=America/Los_Angeles:20261226T190000
 DTEND;TZID=America/Los_Angeles:20261226T210000
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:funcheap-20261226-freesfhistorypuzzlehunta
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/free-sf-history-puzzle-hunt-rooftop-sa
@@ -238,7 +186,7 @@ SUMMARY:Free Night Walking Tour “From Asia to Europe”: Chinatown & Lit
  tle Italy (SF)
 DTSTART;TZID=America/Los_Angeles:20261227T180000
 DTEND;TZID=America/Los_Angeles:20261227T193000
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:funcheap-20261227-freenightwalkingtourfrom
 CATEGORIES:concert,free
 DESCRIPTION:https://sf.funcheap.com/free-night-walking-tour-asia-europe-ch
@@ -266,30 +214,10 @@ URL:https://sf.funcheap.com/free-night-walking-tour-asia-europe-chinatown-
  italy-sf/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Karaoke Tuesday
-DTSTART:20261230T050000Z
-DTEND:20261230T070000Z
-DTSTAMP:20261217T121852Z
-UID:rZ7HnEZ1AfFE_0
-CATEGORIES:concert,free
-DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
- ods-tickets/14227664\nVenue: Neck of the Woods\nLocation: 406 Clement St\,
-  San Francisco\, CA\nPrice: Free\nGenres: Music\, Other\nCategories: conce
- rt\, free\nSource: ticketmaster/music\n\nKaraoke Tuesday returns to Neck o
- f the Woods SF! Every Tuesday night!Neck of the Woods 406 Clement St San F
- rancisco\, CA 941188pmFREE21+ This event is 21 and over. Any ticket holder
-  unable to present valid identification indicating that they are at least 
- 21 years of age will not be admitted to this event\, and will not be eligi
- ble for a refund.
-LOCATION:406 Clement St\, San Francisco\, CA
-URL:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-woods-tick
- ets/14227664
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:(((folkYEAH!))) Presents - The Lemon Twigs w/ Tchotchke
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:rZ7HnEZ1AfugbV
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/folkyeah-presents-the-moes-all
@@ -322,10 +250,46 @@ URL:https://www.ticketweb.com/event/folkyeah-presents-the-moes-alley-ticke
  ts/14375634
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Paula West New Year's Eve Concert 7pm
+DTSTART:20270101T030000Z
+DTEND:20270101T050000Z
+DTSTAMP:20261217T214546Z
+UID:rZ7HnEZ1AfGKZ0
+CATEGORIES:concert,free
+DESCRIPTION:https://www.ticketweb.com/event/paula-west-new-years-eve-feins
+ teins-at-the-nikko-tickets/14313024\nVenue: Feinstein's at The Nikko\nLoca
+ tion: 222 Mason Street\, San Francisco\, CA\nPrice: Free\nGenres: Music\, 
+ Jazz\nCategories: concert\, free\nSource: ticketmaster/music\n\nJoin us fo
+ r a night of revelry and cheers as we anticipate the beginning of a brand 
+ new year. Come watch the incomparable Paula West! And still have time to r
+ ing in the New Year after the show! Bay Area jazz legend Paula West\, whos
+ e 1997 debut album Temptation was recently "rediscovered" by The New Yorke
+ r and hailed as \, "rdquo" -> still just about perfect\," returns to Feins
+ tein's this New Year's Eve! For this intimate set of concerts\, Paula has 
+ put together a stunning set of songs mixing genres and themes from swing t
+ o jazz\, and from romance to humor. She'll be backed by a stellar collecti
+ on of a-lister musicians\, including pianist Adam Shulman\, drummer Leon J
+ oyce\, bassist Aaron Germain\, and guitarist Jacques LeSuere. Tickets to M
+ s. West's concerts always sell out! Order early to guarantee your seats to
+  this fall's most in-demand jazz event! What You Need to Know We have part
+ nered with the Mason / O'Farrell garage\, located 1/2-block across the str
+ eet from Hotel Nikko with entrances on both Mason and O'Farrell. They offe
+ r Feinstein's patrons a validated rate of $15 for five-hours of parking wh
+ en your ticket is stamped by a Feinstein's host! There are no refunds or e
+ xchanges except in specific circumstance. Please email Feinsteins@hotenikk
+ osf.com with questions. We charge $10 for ticket exchanges to a different 
+ day of a specific performers run\, if exchanging for another time we will 
+ issue a refund to you\, we do not transfer OR store credit\, either the va
+ lue of tickets or actua
+LOCATION:222 Mason Street\, San Francisco\, CA
+URL:https://www.ticketweb.com/event/paula-west-new-years-eve-feinsteins-at
+ -the-nikko-tickets/14313024
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:San Francisco New Year’s Eve Fireworks at Midnight (2026/2027)
 DTSTART;TZID=America/Los_Angeles:20261231T235900
 DTEND;TZID=America/Los_Angeles:20270101T233000
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:funcheap-20261231-sanfrancisconewyearsevef
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/san-francisco-new-years-eve-fireworks/
@@ -351,5 +315,36 @@ DESCRIPTION:https://sf.funcheap.com/san-francisco-new-years-eve-fireworks/
 LOCATION:The fireworks typically launch from barges located 1\,000 feet ou
  t in the bay\, ju
 URL:https://sf.funcheap.com/san-francisco-new-years-eve-fireworks/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Free Opening Night: “I Am American” Migration Art Show (SF)
+DTSTART;TZID=America/Los_Angeles:20270108T190000
+DTEND;TZID=America/Los_Angeles:20270108T210000
+DTSTAMP:20261217T214546Z
+UID:funcheap-20270108-freeopeningnightiamameri
+CATEGORIES:free
+DESCRIPTION:https://sf.funcheap.com/free-opening-night-american-migration-
+ art-show-sf/\nLocation: san francisco\nPrice: Free\nCategories: free\nSour
+ ce: funcheap/san-francisco\n\nIn collaboration with The Center for Gender 
+ & Refugee Studies\, I am American: Migration\, Refuge\, and the Making of 
+ Belonging is an exhibition bringing together artists whose practices exami
+ ne migration as an ongoing condition that shapes identities\, landscapes\,
+  histories\, and collective futures. On view at Southern Exposure January 
+ 8 – February 6\, 2027. Working across painting\, installation\, sculptur
+ e\, archival research\, craft\, performance\, and public intervention\, th
+ e artists investigate how movement across geographic\, political\, cultura
+ l\, and psychological borders transforms both people and places.Their work
+  challenges official histories and fixed definitions of nationhood\, offer
+ ing alternative narratives rooted in lived experience\, memory\, and cultu
+ ral resilience. Together\, the artists consider migration and refuge as bo
+ th creative and political forces—forces that unsettle dominant narrative
+ s while generating new forms of connection\, empathy\, and belonging. Plea
+ se join CGRS and SoEx for the Opening Reception to experience the exhibiti
+ on and get to know the artists and collaborators. Southern Exposure 3030 2
+ 0th Street\, San Francisco January 9th\, 2027 6:00 PM–8:00 PM RSVP Here:
+  bi
+LOCATION:san francisco
+URL:https://sf.funcheap.com/free-opening-night-american-migration-art-show
+ -sf/
 END:VEVENT
 END:VCALENDAR

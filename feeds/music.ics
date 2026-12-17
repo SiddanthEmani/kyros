@@ -9,7 +9,7 @@ SUMMARY:Rare “BNS Unplugged” Free Live Concert w/ Tracy Cruz (Downtown
   SF)
 DTSTART;TZID=America/Los_Angeles:20261217T183000
 DTEND;TZID=America/Los_Angeles:20261217T220000
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:funcheap-20261217-rarebnsunpluggedfreelive
 CATEGORIES:concert,free
 DESCRIPTION:https://sf.funcheap.com/free-bns-unplugged-live-concert-tracy-
@@ -40,7 +40,7 @@ BEGIN:VEVENT
 SUMMARY:The Polish Ambassador
 DTSTART:20261218T040000Z
 DTEND:20261218T060000Z
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:rZ7HnEZ1AfuIO7
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/the-polish-ambassador-the-inde
@@ -60,7 +60,7 @@ BEGIN:VEVENT
 SUMMARY:Victoria Monét: Frequency Of Love Tour
 DTSTART:20261218T050000Z
 DTEND:20261218T070000Z
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:G5vYZ_320sgVQ
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/victoria-monet-frequency-of-love-
@@ -75,46 +75,10 @@ URL:https://www.ticketmaster.com/victoria-monet-frequency-of-love-tour-san
  -francisco-california-12-17-2026/event/1C006523E4C75D1A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Event Santa Cruz Presents: Bloodsugar\, Charity Kiss & Brendon B
-DTSTART:20261219T043000Z
-DTEND:20261219T063000Z
-DTSTAMP:20261217T121852Z
-UID:rZ7HnEZ1Af8yAf
-CATEGORIES:concert
-DESCRIPTION:https://www.ticketweb.com/event/event-santa-cruz-presents-bloo
- dsugar-moes-alley-tickets/14439154\nVenue: Moe's Alley\nLocation: 1535 Com
- mercial Way\, Santa Cruz\, CA\nPrice: $18-$26\nGenres: Music\, Alternative
- \, Alternative Rock\, Rock\, Rock & Roll\, Indie Rock\nCategories: concert
- \nSource: ticketmaster/music\n\nEvent Santa Cruz presents a triple bill fe
- aturing Bloodsugar\, Charity Kiss and Brendon B! Friday\, December 18\, 20
- 26 Doors: 7:30pm // Show: 8:30pm $15 early bird tickets // $21 in advance 
- and day of the show 21+ * No Refunds | All sales are final * Avoid scams! 
- Only purchase tickets from moesalley.com or ticketweb.com * Tickets reques
- ted by email will be delivered 3 days prior to the event * Will Call ticke
- ts will be available at the door on the day of the event ==== BLOODSUGAR B
- loodsugar formed in late 2024 and has been making waves in the Norcal Alt-
- Rock scene ever since. With catchy hooks\, a grunge palette and DIY ethos\
- , Bloodsugar has found their niche. If you're craving loud guitars and bru
- tal lyrics\, this band's for you! CHARITY KISS Charity Kiss is a Reno\, Ne
- vada-based rock band blending raw energy with melodic urgency\, carving ou
- t a sound that lives somewhere between heartfelt indie and gritty DIY punk
- . Formed in 2020\, the group quickly built a reputation in the local scene
-  for emotionally charged performances and a no-frills approach to songwrit
- ing that prioritizes feeling over polish. Made up of four friends\, Pat\, 
- Nate\, Cooper\, and Jacob thrive on the chemistry between them\, channelin
- g personal experiences into songs that feel both intimate and explosive. T
- heir music balances catchy hooks with cathartic intensity\, capturing the 
- restless spirit of a band constantly pushing forward. BRENDON B Brendon B 
- is a Sacramento-based indie rock artist building fast momentum acro
-LOCATION:1535 Commercial Way\, Santa Cruz\, CA
-URL:https://www.ticketweb.com/event/event-santa-cruz-presents-bloodsugar-m
- oes-alley-tickets/14439154
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:House of Funk
 DTSTART:20261219T050000Z
 DTEND:20261219T070000Z
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:rZ7HnEZ1A47Ajd
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/house-of-funk-the-ritz-tickets
@@ -132,7 +96,7 @@ BEGIN:VEVENT
 SUMMARY:Petey USA
 DTSTART:20261219T050000Z
 DTEND:20261219T070000Z
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:rZ7HnEZ1AfGN-f
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/petey-usa-the-independent-tick
@@ -151,7 +115,7 @@ BEGIN:VEVENT
 SUMMARY:Nueve Lio - Night 1
 DTSTART:20261219T050000Z
 DTEND:20261219T070000Z
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:rZ7HnEZ1AfCZo7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/nueve-lio-night-brick-and-mort
@@ -170,7 +134,7 @@ BEGIN:VEVENT
 SUMMARY:GENESI (21+)
 DTSTART:20261219T060000Z
 DTEND:20261219T080000Z
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:Z7r9jZ1AAAAC9
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAAAC9\nVenue: 1015 
@@ -183,7 +147,7 @@ BEGIN:VEVENT
 SUMMARY:Love Actually Live in Concert
 DTSTART:20261220T030000Z
 DTEND:20261220T050000Z
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:G5vYZ_CB5abhn
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/love-actually-live-in-concert-san
@@ -207,7 +171,7 @@ BEGIN:VEVENT
 SUMMARY:Takuya Nakamura - Ages 18+
 DTSTART:20261220T040000Z
 DTEND:20261220T060000Z
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:Z7r9jZ1AAvIpa
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAvIpa\nVenue: The R
@@ -221,7 +185,7 @@ BEGIN:VEVENT
 SUMMARY:Wang Leehom  The Best Place II World Tour
 DTSTART:20261220T040000Z
 DTEND:20261220T060000Z
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:G5vYZ_8KPzcMP
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/wang-leehom-the-best-place-ii-san
@@ -242,10 +206,23 @@ URL:https://www.ticketmaster.com/wang-leehom-the-best-place-ii-san-jose-ca
  lifornia-12-19-2026/event/1C006504E5E2DDE5
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Sami Beigi
+DTSTART:20261220T040000Z
+DTEND:20261220T060000Z
+DTSTAMP:20261217T214546Z
+UID:Z7r9jZ1AAAAfp
+CATEGORIES:concert
+DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAAAfp\nVenue: San J
+ ose Civic\nLocation: 135 West San Carlos Street\, San Jose\, CA\nGenres: M
+ usic\, Other\nCategories: concert\nSource: ticketmaster/music
+LOCATION:135 West San Carlos Street\, San Jose\, CA
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAAfp
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:YG: THE GENTLEMEN'S CLUB TOUR
 DTSTART:20261220T040000Z
 DTEND:20261220T060000Z
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:G5vYZ_u2LCDvy
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/yg-the-gentlemens-club-tour-oakla
@@ -261,7 +238,7 @@ BEGIN:VEVENT
 SUMMARY:Hedex - Ages 21+
 DTSTART:20261220T050000Z
 DTEND:20261220T070000Z
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:Z7r9jZ1AAef17
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAef17\nVenue: The M
@@ -274,7 +251,7 @@ BEGIN:VEVENT
 SUMMARY:Divorced Dad Rock Night
 DTSTART:20261220T050000Z
 DTEND:20261220T070000Z
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:rZ7HnEZ1Afofo0
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/divorced-dad-rock-night-the-ri
@@ -297,7 +274,7 @@ BEGIN:VEVENT
 SUMMARY:Nueve Lio - Night 2
 DTSTART:20261220T050000Z
 DTEND:20261220T070000Z
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:rZ7HnEZ1AfCZof
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/nueve-lio-night-brick-and-mort
@@ -317,7 +294,7 @@ SUMMARY:Set Your Goals\, I Am The Avalanche\, Doomsday\, Bad World\, Givea
  way
 DTSTART:20261221T020000Z
 DTEND:20261221T040000Z
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:rZ7HnEZ1Afasv0
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/set-your-goals-i-am-the-ritz-t
@@ -333,7 +310,7 @@ BEGIN:VEVENT
 SUMMARY:29th Annual Dave Koz & Friends Christmas Tour 2026
 DTSTART:20261223T040000Z
 DTEND:20261223T060000Z
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:G5vYZ_CnBCS6b
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/29th-annual-dave-koz-friends-chri
@@ -346,30 +323,10 @@ URL:https://www.ticketmaster.com/29th-annual-dave-koz-friends-christmas-sa
  n-jose-california-12-22-2026/event/1C0064EABA3B31D8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Karaoke Tuesday
-DTSTART:20261223T050000Z
-DTEND:20261223T070000Z
-DTSTAMP:20261217T121852Z
-UID:rZ7HnEZ1AfFEZ0
-CATEGORIES:concert,free
-DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
- ods-tickets/14227024\nVenue: Neck of the Woods\nLocation: 406 Clement St\,
-  San Francisco\, CA\nPrice: Free\nGenres: Music\, Other\nCategories: conce
- rt\, free\nSource: ticketmaster/music\n\nKaraoke Tuesday returns to Neck o
- f the Woods SF! Every Tuesday night!Neck of the Woods 406 Clement St San F
- rancisco\, CA 941188pmFREE21+ This event is 21 and over. Any ticket holder
-  unable to present valid identification indicating that they are at least 
- 21 years of age will not be admitted to this event\, and will not be eligi
- ble for a refund.
-LOCATION:406 Clement St\, San Francisco\, CA
-URL:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-woods-tick
- ets/14227024
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Sunami
 DTSTART:20261227T023000Z
 DTEND:20261227T043000Z
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:G5vYZ_4dBauT9
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/sunami-san-jose-california-12-26-
@@ -385,7 +342,7 @@ SUMMARY:Free Night Walking Tour “From Asia to Europe”: Chinatown & Lit
  tle Italy (SF)
 DTSTART;TZID=America/Los_Angeles:20261227T180000
 DTEND;TZID=America/Los_Angeles:20261227T193000
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:funcheap-20261227-freenightwalkingtourfrom
 CATEGORIES:concert,free
 DESCRIPTION:https://sf.funcheap.com/free-night-walking-tour-asia-europe-ch
@@ -413,30 +370,10 @@ URL:https://sf.funcheap.com/free-night-walking-tour-asia-europe-chinatown-
  italy-sf/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Karaoke Tuesday
-DTSTART:20261230T050000Z
-DTEND:20261230T070000Z
-DTSTAMP:20261217T121852Z
-UID:rZ7HnEZ1AfFE_0
-CATEGORIES:concert,free
-DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
- ods-tickets/14227664\nVenue: Neck of the Woods\nLocation: 406 Clement St\,
-  San Francisco\, CA\nPrice: Free\nGenres: Music\, Other\nCategories: conce
- rt\, free\nSource: ticketmaster/music\n\nKaraoke Tuesday returns to Neck o
- f the Woods SF! Every Tuesday night!Neck of the Woods 406 Clement St San F
- rancisco\, CA 941188pmFREE21+ This event is 21 and over. Any ticket holder
-  unable to present valid identification indicating that they are at least 
- 21 years of age will not be admitted to this event\, and will not be eligi
- ble for a refund.
-LOCATION:406 Clement St\, San Francisco\, CA
-URL:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-woods-tick
- ets/14227664
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:ILLENIUM (18+)
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:G5vYZ_Kj0LtB6
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -461,7 +398,7 @@ BEGIN:VEVENT
 SUMMARY:(((folkYEAH!))) Presents - The Lemon Twigs w/ Tchotchke
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:rZ7HnEZ1AfugbV
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/folkyeah-presents-the-moes-all
@@ -494,10 +431,46 @@ URL:https://www.ticketweb.com/event/folkyeah-presents-the-moes-alley-ticke
  ts/14375634
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Paula West New Year's Eve Concert 7pm
+DTSTART:20270101T030000Z
+DTEND:20270101T050000Z
+DTSTAMP:20261217T214546Z
+UID:rZ7HnEZ1AfGKZ0
+CATEGORIES:concert,free
+DESCRIPTION:https://www.ticketweb.com/event/paula-west-new-years-eve-feins
+ teins-at-the-nikko-tickets/14313024\nVenue: Feinstein's at The Nikko\nLoca
+ tion: 222 Mason Street\, San Francisco\, CA\nPrice: Free\nGenres: Music\, 
+ Jazz\nCategories: concert\, free\nSource: ticketmaster/music\n\nJoin us fo
+ r a night of revelry and cheers as we anticipate the beginning of a brand 
+ new year. Come watch the incomparable Paula West! And still have time to r
+ ing in the New Year after the show! Bay Area jazz legend Paula West\, whos
+ e 1997 debut album Temptation was recently "rediscovered" by The New Yorke
+ r and hailed as \, "rdquo" -> still just about perfect\," returns to Feins
+ tein's this New Year's Eve! For this intimate set of concerts\, Paula has 
+ put together a stunning set of songs mixing genres and themes from swing t
+ o jazz\, and from romance to humor. She'll be backed by a stellar collecti
+ on of a-lister musicians\, including pianist Adam Shulman\, drummer Leon J
+ oyce\, bassist Aaron Germain\, and guitarist Jacques LeSuere. Tickets to M
+ s. West's concerts always sell out! Order early to guarantee your seats to
+  this fall's most in-demand jazz event! What You Need to Know We have part
+ nered with the Mason / O'Farrell garage\, located 1/2-block across the str
+ eet from Hotel Nikko with entrances on both Mason and O'Farrell. They offe
+ r Feinstein's patrons a validated rate of $15 for five-hours of parking wh
+ en your ticket is stamped by a Feinstein's host! There are no refunds or e
+ xchanges except in specific circumstance. Please email Feinsteins@hotenikk
+ osf.com with questions. We charge $10 for ticket exchanges to a different 
+ day of a specific performers run\, if exchanging for another time we will 
+ issue a refund to you\, we do not transfer OR store credit\, either the va
+ lue of tickets or actua
+LOCATION:222 Mason Street\, San Francisco\, CA
+URL:https://www.ticketweb.com/event/paula-west-new-years-eve-feinsteins-at
+ -the-nikko-tickets/14313024
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Above & Beyond NYE - Celebrating 40 Years of 1015 - Ages 21+
 DTSTART:20270101T040000Z
 DTEND:20270101T060000Z
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:Z7r9jZ1AA7oJZ
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AA7oJZ\nVenue: 1015 
@@ -510,7 +483,7 @@ BEGIN:VEVENT
 SUMMARY:ILLENIUM (18+)
 DTSTART:20270101T040000Z
 DTEND:20270101T060000Z
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:G5vYZ_KjPaQe2
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -536,7 +509,7 @@ BEGIN:VEVENT
 SUMMARY:NEW YEAR'S EVE PARTY WITH THE IT'S GOOD TO BE HERE DJ CREW!!!
 DTSTART:20270101T050000Z
 DTEND:20270101T070000Z
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:rZ7HnEZ1A4vt7d
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/new-years-eve-party-with-the-c
@@ -551,7 +524,7 @@ BEGIN:VEVENT
 SUMMARY:The Emo Night Tour
 DTSTART:20270101T050000Z
 DTEND:20270101T070000Z
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:rZ7HnEZ1A4vPPS
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/the-emo-night-tour-the-ritz-ti
@@ -580,7 +553,7 @@ BEGIN:VEVENT
 SUMMARY:ILLENIUM (18+)
 DTSTART:20270102T040000Z
 DTEND:20270102T060000Z
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:G5vYZ_KUqZNDV
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -605,7 +578,7 @@ BEGIN:VEVENT
 SUMMARY:AYYBO - Ages 21+
 DTSTART:20270102T060000Z
 DTEND:20270102T080000Z
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:Z7r9jZ1AA70__
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AA70__\nVenue: 1015 
@@ -618,7 +591,7 @@ BEGIN:VEVENT
 SUMMARY:Four Tet - Club Darc Season 2 NYE Week - Ages 21+
 DTSTART:20270103T040000Z
 DTEND:20270103T060000Z
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:Z7r9jZ1AAAZ_N
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAAZ_N\nVenue: Pier 
@@ -631,7 +604,7 @@ BEGIN:VEVENT
 SUMMARY:Love In The Club: 2000's Hip Hop & R&B Dance Party
 DTSTART:20270109T043000Z
 DTEND:20270109T063000Z
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:rZ7HnEZ1A4v_4S
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/love-in-the-club-2000s-the-rit
@@ -649,7 +622,7 @@ BEGIN:VEVENT
 SUMMARY:Com Truise b2b Matthew Dear
 DTSTART:20270109T050000Z
 DTEND:20270109T070000Z
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:rZ7HnEZ1Afa7x7
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/com-truise-b2b-matthew-dear-th
@@ -669,7 +642,7 @@ BEGIN:VEVENT
 SUMMARY:Dopethrone\, Conjurer\, Armed for Apocalypse\, DEMONSMOKE
 DTSTART:20270110T030000Z
 DTEND:20270110T050000Z
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:rZ7HnEZ1AfuIjf
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/dopethrone-conjurer-armed-for-
@@ -686,7 +659,7 @@ SUMMARY:Afrobeats Nite Santa Cruz with La Familia SC\, DJ Monk Earl & DJ X
  XIIIHRS
 DTSTART:20270110T040000Z
 DTEND:20270110T060000Z
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:rZ7HnEZ1A47kZS
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/afrobeats-nite-santa-cruz-with
@@ -707,7 +680,7 @@ BEGIN:VEVENT
 SUMMARY:The Briefs\, The Drowns\, Jonny Manak and the Depressives
 DTSTART:20270115T030000Z
 DTEND:20270115T050000Z
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:rZ7HnEZ1Af8eJf
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/the-briefs-the-drowns-jonny-th
@@ -722,7 +695,7 @@ BEGIN:VEVENT
 SUMMARY:Book of Love
 DTSTART:20270116T043000Z
 DTEND:20270116T063000Z
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:Z7r9jZ1A70Iuy
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1A70Iuy\nVenue: The C
@@ -735,7 +708,7 @@ BEGIN:VEVENT
 SUMMARY:The TRL Party: The Ultimate 2000's Throwback Party
 DTSTART:20270116T043000Z
 DTEND:20270116T063000Z
-DTSTAMP:20261217T121852Z
+DTSTAMP:20261217T214546Z
 UID:rZ7HnEZ1A4vy-K
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/the-trl-party-the-ultimate-the
