@@ -9,7 +9,7 @@ SUMMARY:Rare “BNS Unplugged” Free Live Concert w/ Tracy Cruz (Downtown
   SF)
 DTSTART;TZID=America/Los_Angeles:20261217T183000
 DTEND;TZID=America/Los_Angeles:20261217T220000
-DTSTAMP:20261217T043217Z
+DTSTAMP:20261217T121852Z
 UID:funcheap-20261217-rarebnsunpluggedfreelive
 CATEGORIES:concert,free
 DESCRIPTION:https://sf.funcheap.com/free-bns-unplugged-live-concert-tracy-
@@ -40,7 +40,7 @@ BEGIN:VEVENT
 SUMMARY:Reflets · 映: Free Chinese & French Vocal and Piano Recital
 DTSTART;TZID=America/Los_Angeles:20261218T200000
 DTEND;TZID=America/Los_Angeles:20261218T220000
-DTSTAMP:20261217T043217Z
+DTSTAMP:20261217T121852Z
 UID:funcheap-20261218-refletsfreechinesefrench
 CATEGORIES:free
 DESCRIPTION:https://sf.funcheap.com/reflets-free-chinese-french-vocal-pian
@@ -68,7 +68,7 @@ BEGIN:VEVENT
 SUMMARY:Petey USA
 DTSTART:20261219T050000Z
 DTEND:20261219T070000Z
-DTSTAMP:20261217T043217Z
+DTSTAMP:20261217T121852Z
 UID:rZ7HnEZ1AfGN-f
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/petey-usa-the-independent-tick
@@ -87,7 +87,7 @@ BEGIN:VEVENT
 SUMMARY:Nueve Lio - Night 1
 DTSTART:20261219T050000Z
 DTEND:20261219T070000Z
-DTSTAMP:20261217T043217Z
+DTSTAMP:20261217T121852Z
 UID:rZ7HnEZ1AfCZo7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/nueve-lio-night-brick-and-mort
@@ -107,7 +107,7 @@ SUMMARY:2026 Christmas Open Studio Art Party w/ Free Breakfast Burritos +
  Mimosas (SF)
 DTSTART;TZID=America/Los_Angeles:20261219T190000
 DTEND;TZID=America/Los_Angeles:20261219T210000
-DTSTAMP:20261217T043217Z
+DTSTAMP:20261217T121852Z
 UID:funcheap-20261219-2026christmasopenstudioa
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/2026-christmas-open-studio-art-party-f
@@ -138,7 +138,7 @@ BEGIN:VEVENT
 SUMMARY:Nueve Lio - Night 2
 DTSTART:20261220T050000Z
 DTEND:20261220T070000Z
-DTSTAMP:20261217T043217Z
+DTSTAMP:20261217T121852Z
 UID:rZ7HnEZ1AfCZof
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/nueve-lio-night-brick-and-mort
@@ -157,7 +157,7 @@ BEGIN:VEVENT
 SUMMARY:Karaoke Tuesday
 DTSTART:20261223T050000Z
 DTEND:20261223T070000Z
-DTSTAMP:20261217T043217Z
+DTSTAMP:20261217T121852Z
 UID:rZ7HnEZ1AfFEZ0
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
@@ -178,7 +178,7 @@ SUMMARY:Free Advance Screening Movie Tickets “Mr. Irrelevant” (Century
   20 / San Jose)
 DTSTART;TZID=America/Los_Angeles:20261225T190000
 DTEND;TZID=America/Los_Angeles:20261225T210000
-DTSTAMP:20261217T043217Z
+DTSTAMP:20261217T121852Z
 UID:funcheap-20261225-freeadvancescreeningmovi
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/free-advance-screening-movie-tickets-i
@@ -207,7 +207,7 @@ SUMMARY:Free “SF History Puzzle Hunt” at Rooftop Salesforce Park (Dec.
   26-30)
 DTSTART;TZID=America/Los_Angeles:20261226T190000
 DTEND;TZID=America/Los_Angeles:20261226T210000
-DTSTAMP:20261217T043217Z
+DTSTAMP:20261217T121852Z
 UID:funcheap-20261226-freesfhistorypuzzlehunta
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/free-sf-history-puzzle-hunt-rooftop-sa
@@ -238,7 +238,7 @@ SUMMARY:Free Night Walking Tour “From Asia to Europe”: Chinatown & Lit
  tle Italy (SF)
 DTSTART;TZID=America/Los_Angeles:20261227T180000
 DTEND;TZID=America/Los_Angeles:20261227T193000
-DTSTAMP:20261217T043217Z
+DTSTAMP:20261217T121852Z
 UID:funcheap-20261227-freenightwalkingtourfrom
 CATEGORIES:concert,free
 DESCRIPTION:https://sf.funcheap.com/free-night-walking-tour-asia-europe-ch
@@ -269,7 +269,7 @@ BEGIN:VEVENT
 SUMMARY:Karaoke Tuesday
 DTSTART:20261230T050000Z
 DTEND:20261230T070000Z
-DTSTAMP:20261217T043217Z
+DTSTAMP:20261217T121852Z
 UID:rZ7HnEZ1AfFE_0
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
@@ -289,7 +289,7 @@ BEGIN:VEVENT
 SUMMARY:(((folkYEAH!))) Presents - The Lemon Twigs w/ Tchotchke
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261217T043217Z
+DTSTAMP:20261217T121852Z
 UID:rZ7HnEZ1AfugbV
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/folkyeah-presents-the-moes-all
@@ -325,7 +325,7 @@ BEGIN:VEVENT
 SUMMARY:San Francisco New Year’s Eve Fireworks at Midnight (2026/2027)
 DTSTART;TZID=America/Los_Angeles:20261231T235900
 DTEND;TZID=America/Los_Angeles:20270101T233000
-DTSTAMP:20261217T043217Z
+DTSTAMP:20261217T121852Z
 UID:funcheap-20261231-sanfrancisconewyearsevef
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/san-francisco-new-years-eve-fireworks/
