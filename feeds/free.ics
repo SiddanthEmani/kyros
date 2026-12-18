@@ -5,30 +5,10 @@ X-WR-CALDESC:Kyros Free — free events\, San Jose first.
 X-WR-CALNAME:Kyros Free
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-SUMMARY:The Polish Ambassador
-DTSTART:20261218T040000Z
-DTEND:20261218T060000Z
-DTSTAMP:20261218T034946Z
-UID:rZ7HnEZ1AfuIO7
-CATEGORIES:edm,free
-DESCRIPTION:https://www.ticketweb.com/event/the-polish-ambassador-the-inde
- pendent-tickets/14368804\nVenue: The Independent\nLocation: 628 Divisadero
-  St\, San Francisco\, CA\nPrice: Free\nGenres: Music\, Dance/Electronic\, 
- Alternative\nCategories: edm\, free\nSource: ticketmaster/music\n\nPlease 
- note - there is a delivery delay set for 2 weeks prior to show. This event
-  is 21 and over. Any ticket holder unable to present valid identification 
- indicating that they are at least 21 years of age will not be admitted to 
- this event\, and will not be eligible for a refund. Support acts subject t
- o change without refund.
-LOCATION:628 Divisadero St\, San Francisco\, CA
-URL:https://www.ticketweb.com/event/the-polish-ambassador-the-independent-
- tickets/14368804
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Reflets · 映: Free Chinese & French Vocal and Piano Recital
 DTSTART;TZID=America/Los_Angeles:20261218T200000
 DTEND;TZID=America/Los_Angeles:20261218T220000
-DTSTAMP:20261218T034946Z
+DTSTAMP:20261218T115647Z
 UID:funcheap-20261218-refletsfreechinesefrench
 CATEGORIES:free
 DESCRIPTION:https://sf.funcheap.com/reflets-free-chinese-french-vocal-pian
@@ -56,7 +36,7 @@ BEGIN:VEVENT
 SUMMARY:Petey USA
 DTSTART:20261219T050000Z
 DTEND:20261219T070000Z
-DTSTAMP:20261218T034946Z
+DTSTAMP:20261218T115647Z
 UID:rZ7HnEZ1AfGN-f
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/petey-usa-the-independent-tick
@@ -75,7 +55,7 @@ BEGIN:VEVENT
 SUMMARY:Nueve Lio - Night 1
 DTSTART:20261219T050000Z
 DTEND:20261219T070000Z
-DTSTAMP:20261218T034946Z
+DTSTAMP:20261218T115647Z
 UID:rZ7HnEZ1AfCZo7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/nueve-lio-night-brick-and-mort
@@ -94,7 +74,7 @@ BEGIN:VEVENT
 SUMMARY:Nueve Lio - Night 2
 DTSTART:20261220T050000Z
 DTEND:20261220T070000Z
-DTSTAMP:20261218T034946Z
+DTSTAMP:20261218T115647Z
 UID:rZ7HnEZ1AfCZof
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/nueve-lio-night-brick-and-mort
@@ -114,7 +94,7 @@ SUMMARY:Free Advance Screening Movie Tickets “Mr. Irrelevant” (Century
   20 / San Jose)
 DTSTART;TZID=America/Los_Angeles:20261225T190000
 DTEND;TZID=America/Los_Angeles:20261225T210000
-DTSTAMP:20261218T034946Z
+DTSTAMP:20261218T115647Z
 UID:funcheap-20261225-freeadvancescreeningmovi
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/free-advance-screening-movie-tickets-i
@@ -143,7 +123,7 @@ SUMMARY:Free “SF History Puzzle Hunt” at Rooftop Salesforce Park (Dec.
   26-30)
 DTSTART;TZID=America/Los_Angeles:20261226T190000
 DTEND;TZID=America/Los_Angeles:20261226T210000
-DTSTAMP:20261218T034946Z
+DTSTAMP:20261218T115647Z
 UID:funcheap-20261226-freesfhistorypuzzlehunta
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/free-sf-history-puzzle-hunt-rooftop-sa
@@ -174,7 +154,7 @@ SUMMARY:Free Night Walking Tour “From Asia to Europe”: Chinatown & Lit
  tle Italy (SF)
 DTSTART;TZID=America/Los_Angeles:20261227T180000
 DTEND;TZID=America/Los_Angeles:20261227T193000
-DTSTAMP:20261218T034946Z
+DTSTAMP:20261218T115647Z
 UID:funcheap-20261227-freenightwalkingtourfrom
 CATEGORIES:concert,free
 DESCRIPTION:https://sf.funcheap.com/free-night-walking-tour-asia-europe-ch
@@ -205,7 +185,7 @@ BEGIN:VEVENT
 SUMMARY:(((folkYEAH!))) Presents - The Lemon Twigs w/ Tchotchke
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261218T034946Z
+DTSTAMP:20261218T115647Z
 UID:rZ7HnEZ1AfugbV
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/folkyeah-presents-the-moes-all
@@ -241,7 +221,7 @@ BEGIN:VEVENT
 SUMMARY:Paula West New Year's Eve Concert 7pm
 DTSTART:20270101T030000Z
 DTEND:20270101T050000Z
-DTSTAMP:20261218T034946Z
+DTSTAMP:20261218T115647Z
 UID:rZ7HnEZ1AfGKZ0
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/paula-west-new-years-eve-feins
@@ -277,7 +257,7 @@ BEGIN:VEVENT
 SUMMARY:San Francisco New Year’s Eve Fireworks at Midnight (2026/2027)
 DTSTART;TZID=America/Los_Angeles:20261231T235900
 DTEND;TZID=America/Los_Angeles:20270101T233000
-DTSTAMP:20261218T034946Z
+DTSTAMP:20261218T115647Z
 UID:funcheap-20261231-sanfrancisconewyearsevef
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/san-francisco-new-years-eve-fireworks/
@@ -305,11 +285,42 @@ LOCATION:The fireworks typically launch from barges located 1\,000 feet ou
 URL:https://sf.funcheap.com/san-francisco-new-years-eve-fireworks/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Free Opening Night: “I Am American” Migration Art Show (SF)
+DTSTART;TZID=America/Los_Angeles:20270108T190000
+DTEND;TZID=America/Los_Angeles:20270108T210000
+DTSTAMP:20261218T115647Z
+UID:funcheap-20270108-freeopeningnightiamameri
+CATEGORIES:free
+DESCRIPTION:https://sf.funcheap.com/free-opening-night-american-migration-
+ art-show-sf/\nLocation: san francisco\nPrice: Free\nCategories: free\nSour
+ ce: funcheap/san-francisco\n\nIn collaboration with The Center for Gender 
+ & Refugee Studies\, I am American: Migration\, Refuge\, and the Making of 
+ Belonging is an exhibition bringing together artists whose practices exami
+ ne migration as an ongoing condition that shapes identities\, landscapes\,
+  histories\, and collective futures. On view at Southern Exposure January 
+ 8 – February 6\, 2027. Working across painting\, installation\, sculptur
+ e\, archival research\, craft\, performance\, and public intervention\, th
+ e artists investigate how movement across geographic\, political\, cultura
+ l\, and psychological borders transforms both people and places.Their work
+  challenges official histories and fixed definitions of nationhood\, offer
+ ing alternative narratives rooted in lived experience\, memory\, and cultu
+ ral resilience. Together\, the artists consider migration and refuge as bo
+ th creative and political forces—forces that unsettle dominant narrative
+ s while generating new forms of connection\, empathy\, and belonging. Plea
+ se join CGRS and SoEx for the Opening Reception to experience the exhibiti
+ on and get to know the artists and collaborators. Southern Exposure 3030 2
+ 0th Street\, San Francisco January 9th\, 2027 6:00 PM–8:00 PM RSVP Here:
+  bi
+LOCATION:san francisco
+URL:https://sf.funcheap.com/free-opening-night-american-migration-art-show
+ -sf/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Magic Lemonade Productions Presents Karlous Miller: Live Comedy Sp
  ecial Taping
 DTSTART:20270117T030000Z
 DTEND:20270117T050000Z
-DTSTAMP:20261218T034946Z
+DTSTAMP:20261218T115647Z
 UID:rZ7HnEZ1A47NCd
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/magic-lemonade-productions-pre

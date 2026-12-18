@@ -8,7 +8,7 @@ BEGIN:VEVENT
 SUMMARY:Models of One: A Post-NeurIPS Mixer for Personalization AI Folks
 DTSTART:20261219T033000Z
 DTEND:20261219T050000Z
-DTSTAMP:20261218T034946Z
+DTSTAMP:20261218T115647Z
 UID:evt-v3DA7QN5SNn2y1a
 CATEGORIES:ai
 DESCRIPTION:https://lu.ma/noi3gm5n\nLocation: 18 N San Mateo Dr\, San Mate
@@ -21,7 +21,7 @@ BEGIN:VEVENT
 SUMMARY:Breaking Models 🚨 AI Security
 DTSTART:20261219T223000Z
 DTEND:20261220T003000Z
-DTSTAMP:20261218T034946Z
+DTSTAMP:20261218T115647Z
 UID:evt-T2JF8OxwMHSiDkT
 CATEGORIES:ai
 DESCRIPTION:https://lu.ma/udhuy8vi\nLocation: 3200 Patrick Henry Dr suite 
@@ -29,5 +29,17 @@ DESCRIPTION:https://lu.ma/udhuy8vi\nLocation: 3200 Patrick Henry Dr suite
  \nCategories: ai\nSource: luma-html/san-francisco
 LOCATION:3200 Patrick Henry Dr suite 260\, Santa Clara\, CA 95054\, USA
 URL:https://lu.ma/udhuy8vi
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Degrees of Freedom: Embodied AI Builders Night @ Mission Robotics
+DTSTART:20261222T020000Z
+DTEND:20261222T050000Z
+DTSTAMP:20261218T115647Z
+UID:evt-Lx5sFsxC7cBSG3i
+CATEGORIES:ai
+DESCRIPTION:https://lu.ma/mission-915y\nLocation: San Francisco\, CA\nHost
+ : Mission Robotics\nCategories: ai\nSource: luma-html/san-francisco
+LOCATION:San Francisco\, CA
+URL:https://lu.ma/mission-915y
 END:VEVENT
 END:VCALENDAR
