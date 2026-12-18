@@ -5,53 +5,21 @@ X-WR-CALDESC:Kyros Music — edm\, concert events\, San Jose first.
 X-WR-CALNAME:Kyros Music
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-SUMMARY:Rare “BNS Unplugged” Free Live Concert w/ Tracy Cruz (Downtown
-  SF)
-DTSTART;TZID=America/Los_Angeles:20261217T183000
-DTEND;TZID=America/Los_Angeles:20261217T220000
-DTSTAMP:20261217T214546Z
-UID:funcheap-20261217-rarebnsunpluggedfreelive
-CATEGORIES:concert,free
-DESCRIPTION:https://sf.funcheap.com/free-bns-unplugged-live-concert-tracy-
- cruz-downtown-sf/\nLocation: san francisco\nPrice: Free\nCategories: conce
- rt\, free\nSource: funcheap/san-francisco\n\n​An intimate night of live 
- music and storytelling at the Brave New Spaces Event Lab – stripped down
- \, up close\, no barrier between you and the stage. Picture the vulnerabil
- ity of Lauryn Hill’s MTV Unplugged meets the space of Tiny Desk\, but ma
- ke it SoMa. BNS Unplugged with Tracy Cruz & Shawn William Thursday\, Decem
- ber 17\, 2026 | 6:30 PM – 10:00 PM Brave New Spaces\, 447 Minna St.\, SF
-  FREE – RSVP ​Featuring Live Performances by: ​Tracy Cruz \, multi-a
- ward winning R&B Soul artist ​Shawn Williams\, Grammy Award nominated sp
- oken word What To Expect ​Opening DJ ​Delicious bites from a local res
- taurant/vendor ​Sip for a cause: all proceeds from our bar/beverage prog
- ram benefit Brave New Spaces ​Multiple live music performances Limited T
- ickets Available This event is intentionally intimate. Hosted in our commu
- nity-centered Studio\, this will be a music experience you will never forg
- et. 🎟️ To give more people the opportunity to experience Unplugged\, 
- please claim only one GA ticket per person . About Brave New Spaces Unplug
- ged ​ Brave New Spaces\, a nonprofit building ecosystems for event creat
- ives in San Francisco. ​ BNS Unplugged spotlights talented BIPOC & LGBT 
- music collectives\, crews\, and mu
-LOCATION:san francisco
-URL:https://sf.funcheap.com/free-bns-unplugged-live-concert-tracy-cruz-dow
- ntown-sf/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:The Polish Ambassador
 DTSTART:20261218T040000Z
 DTEND:20261218T060000Z
-DTSTAMP:20261217T214546Z
+DTSTAMP:20261218T034946Z
 UID:rZ7HnEZ1AfuIO7
-CATEGORIES:edm
+CATEGORIES:edm,free
 DESCRIPTION:https://www.ticketweb.com/event/the-polish-ambassador-the-inde
  pendent-tickets/14368804\nVenue: The Independent\nLocation: 628 Divisadero
-  St\, San Francisco\, CA\nPrice: $45-$49\nGenres: Music\, Dance/Electronic
- \, Alternative\nCategories: edm\nSource: ticketmaster/music\n\nPlease note
-  - there is a delivery delay set for 2 weeks prior to show. This event is 
- 21 and over. Any ticket holder unable to present valid identification indi
- cating that they are at least 21 years of age will not be admitted to this
-  event\, and will not be eligible for a refund. Support acts subject to ch
- ange without refund.
+  St\, San Francisco\, CA\nPrice: Free\nGenres: Music\, Dance/Electronic\, 
+ Alternative\nCategories: edm\, free\nSource: ticketmaster/music\n\nPlease 
+ note - there is a delivery delay set for 2 weeks prior to show. This event
+  is 21 and over. Any ticket holder unable to present valid identification 
+ indicating that they are at least 21 years of age will not be admitted to 
+ this event\, and will not be eligible for a refund. Support acts subject t
+ o change without refund.
 LOCATION:628 Divisadero St\, San Francisco\, CA
 URL:https://www.ticketweb.com/event/the-polish-ambassador-the-independent-
  tickets/14368804
@@ -60,7 +28,7 @@ BEGIN:VEVENT
 SUMMARY:Victoria Monét: Frequency Of Love Tour
 DTSTART:20261218T050000Z
 DTEND:20261218T070000Z
-DTSTAMP:20261217T214546Z
+DTSTAMP:20261218T034946Z
 UID:G5vYZ_320sgVQ
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/victoria-monet-frequency-of-love-
@@ -78,7 +46,7 @@ BEGIN:VEVENT
 SUMMARY:House of Funk
 DTSTART:20261219T050000Z
 DTEND:20261219T070000Z
-DTSTAMP:20261217T214546Z
+DTSTAMP:20261218T034946Z
 UID:rZ7HnEZ1A47Ajd
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/house-of-funk-the-ritz-tickets
@@ -96,7 +64,7 @@ BEGIN:VEVENT
 SUMMARY:Petey USA
 DTSTART:20261219T050000Z
 DTEND:20261219T070000Z
-DTSTAMP:20261217T214546Z
+DTSTAMP:20261218T034946Z
 UID:rZ7HnEZ1AfGN-f
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/petey-usa-the-independent-tick
@@ -115,7 +83,7 @@ BEGIN:VEVENT
 SUMMARY:Nueve Lio - Night 1
 DTSTART:20261219T050000Z
 DTEND:20261219T070000Z
-DTSTAMP:20261217T214546Z
+DTSTAMP:20261218T034946Z
 UID:rZ7HnEZ1AfCZo7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/nueve-lio-night-brick-and-mort
@@ -134,7 +102,7 @@ BEGIN:VEVENT
 SUMMARY:GENESI (21+)
 DTSTART:20261219T060000Z
 DTEND:20261219T080000Z
-DTSTAMP:20261217T214546Z
+DTSTAMP:20261218T034946Z
 UID:Z7r9jZ1AAAAC9
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAAAC9\nVenue: 1015 
@@ -147,7 +115,7 @@ BEGIN:VEVENT
 SUMMARY:Love Actually Live in Concert
 DTSTART:20261220T030000Z
 DTEND:20261220T050000Z
-DTSTAMP:20261217T214546Z
+DTSTAMP:20261218T034946Z
 UID:G5vYZ_CB5abhn
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/love-actually-live-in-concert-san
@@ -171,7 +139,7 @@ BEGIN:VEVENT
 SUMMARY:Takuya Nakamura - Ages 18+
 DTSTART:20261220T040000Z
 DTEND:20261220T060000Z
-DTSTAMP:20261217T214546Z
+DTSTAMP:20261218T034946Z
 UID:Z7r9jZ1AAvIpa
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAvIpa\nVenue: The R
@@ -185,7 +153,7 @@ BEGIN:VEVENT
 SUMMARY:Wang Leehom  The Best Place II World Tour
 DTSTART:20261220T040000Z
 DTEND:20261220T060000Z
-DTSTAMP:20261217T214546Z
+DTSTAMP:20261218T034946Z
 UID:G5vYZ_8KPzcMP
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/wang-leehom-the-best-place-ii-san
@@ -209,7 +177,7 @@ BEGIN:VEVENT
 SUMMARY:Sami Beigi
 DTSTART:20261220T040000Z
 DTEND:20261220T060000Z
-DTSTAMP:20261217T214546Z
+DTSTAMP:20261218T034946Z
 UID:Z7r9jZ1AAAAfp
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAAAfp\nVenue: San J
@@ -222,7 +190,7 @@ BEGIN:VEVENT
 SUMMARY:YG: THE GENTLEMEN'S CLUB TOUR
 DTSTART:20261220T040000Z
 DTEND:20261220T060000Z
-DTSTAMP:20261217T214546Z
+DTSTAMP:20261218T034946Z
 UID:G5vYZ_u2LCDvy
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/yg-the-gentlemens-club-tour-oakla
@@ -238,7 +206,7 @@ BEGIN:VEVENT
 SUMMARY:Hedex - Ages 21+
 DTSTART:20261220T050000Z
 DTEND:20261220T070000Z
-DTSTAMP:20261217T214546Z
+DTSTAMP:20261218T034946Z
 UID:Z7r9jZ1AAef17
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAef17\nVenue: The M
@@ -251,7 +219,7 @@ BEGIN:VEVENT
 SUMMARY:Divorced Dad Rock Night
 DTSTART:20261220T050000Z
 DTEND:20261220T070000Z
-DTSTAMP:20261217T214546Z
+DTSTAMP:20261218T034946Z
 UID:rZ7HnEZ1Afofo0
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/divorced-dad-rock-night-the-ri
@@ -274,7 +242,7 @@ BEGIN:VEVENT
 SUMMARY:Nueve Lio - Night 2
 DTSTART:20261220T050000Z
 DTEND:20261220T070000Z
-DTSTAMP:20261217T214546Z
+DTSTAMP:20261218T034946Z
 UID:rZ7HnEZ1AfCZof
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/nueve-lio-night-brick-and-mort
@@ -294,7 +262,7 @@ SUMMARY:Set Your Goals\, I Am The Avalanche\, Doomsday\, Bad World\, Givea
  way
 DTSTART:20261221T020000Z
 DTEND:20261221T040000Z
-DTSTAMP:20261217T214546Z
+DTSTAMP:20261218T034946Z
 UID:rZ7HnEZ1Afasv0
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/set-your-goals-i-am-the-ritz-t
@@ -310,7 +278,7 @@ BEGIN:VEVENT
 SUMMARY:29th Annual Dave Koz & Friends Christmas Tour 2026
 DTSTART:20261223T040000Z
 DTEND:20261223T060000Z
-DTSTAMP:20261217T214546Z
+DTSTAMP:20261218T034946Z
 UID:G5vYZ_CnBCS6b
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/29th-annual-dave-koz-friends-chri
@@ -326,7 +294,7 @@ BEGIN:VEVENT
 SUMMARY:Sunami
 DTSTART:20261227T023000Z
 DTEND:20261227T043000Z
-DTSTAMP:20261217T214546Z
+DTSTAMP:20261218T034946Z
 UID:G5vYZ_4dBauT9
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/sunami-san-jose-california-12-26-
@@ -342,7 +310,7 @@ SUMMARY:Free Night Walking Tour “From Asia to Europe”: Chinatown & Lit
  tle Italy (SF)
 DTSTART;TZID=America/Los_Angeles:20261227T180000
 DTEND;TZID=America/Los_Angeles:20261227T193000
-DTSTAMP:20261217T214546Z
+DTSTAMP:20261218T034946Z
 UID:funcheap-20261227-freenightwalkingtourfrom
 CATEGORIES:concert,free
 DESCRIPTION:https://sf.funcheap.com/free-night-walking-tour-asia-europe-ch
@@ -373,7 +341,7 @@ BEGIN:VEVENT
 SUMMARY:ILLENIUM (18+)
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261217T214546Z
+DTSTAMP:20261218T034946Z
 UID:G5vYZ_Kj0LtB6
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -398,7 +366,7 @@ BEGIN:VEVENT
 SUMMARY:(((folkYEAH!))) Presents - The Lemon Twigs w/ Tchotchke
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261217T214546Z
+DTSTAMP:20261218T034946Z
 UID:rZ7HnEZ1AfugbV
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/folkyeah-presents-the-moes-all
@@ -434,7 +402,7 @@ BEGIN:VEVENT
 SUMMARY:Paula West New Year's Eve Concert 7pm
 DTSTART:20270101T030000Z
 DTEND:20270101T050000Z
-DTSTAMP:20261217T214546Z
+DTSTAMP:20261218T034946Z
 UID:rZ7HnEZ1AfGKZ0
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/paula-west-new-years-eve-feins
@@ -470,7 +438,7 @@ BEGIN:VEVENT
 SUMMARY:Above & Beyond NYE - Celebrating 40 Years of 1015 - Ages 21+
 DTSTART:20270101T040000Z
 DTEND:20270101T060000Z
-DTSTAMP:20261217T214546Z
+DTSTAMP:20261218T034946Z
 UID:Z7r9jZ1AA7oJZ
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AA7oJZ\nVenue: 1015 
@@ -483,7 +451,7 @@ BEGIN:VEVENT
 SUMMARY:ILLENIUM (18+)
 DTSTART:20270101T040000Z
 DTEND:20270101T060000Z
-DTSTAMP:20261217T214546Z
+DTSTAMP:20261218T034946Z
 UID:G5vYZ_KjPaQe2
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -509,7 +477,7 @@ BEGIN:VEVENT
 SUMMARY:NEW YEAR'S EVE PARTY WITH THE IT'S GOOD TO BE HERE DJ CREW!!!
 DTSTART:20270101T050000Z
 DTEND:20270101T070000Z
-DTSTAMP:20261217T214546Z
+DTSTAMP:20261218T034946Z
 UID:rZ7HnEZ1A4vt7d
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/new-years-eve-party-with-the-c
@@ -524,7 +492,7 @@ BEGIN:VEVENT
 SUMMARY:The Emo Night Tour
 DTSTART:20270101T050000Z
 DTEND:20270101T070000Z
-DTSTAMP:20261217T214546Z
+DTSTAMP:20261218T034946Z
 UID:rZ7HnEZ1A4vPPS
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/the-emo-night-tour-the-ritz-ti
@@ -553,7 +521,7 @@ BEGIN:VEVENT
 SUMMARY:ILLENIUM (18+)
 DTSTART:20270102T040000Z
 DTEND:20270102T060000Z
-DTSTAMP:20261217T214546Z
+DTSTAMP:20261218T034946Z
 UID:G5vYZ_KUqZNDV
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -578,7 +546,7 @@ BEGIN:VEVENT
 SUMMARY:AYYBO - Ages 21+
 DTSTART:20270102T060000Z
 DTEND:20270102T080000Z
-DTSTAMP:20261217T214546Z
+DTSTAMP:20261218T034946Z
 UID:Z7r9jZ1AA70__
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AA70__\nVenue: 1015 
@@ -591,7 +559,7 @@ BEGIN:VEVENT
 SUMMARY:Four Tet - Club Darc Season 2 NYE Week - Ages 21+
 DTSTART:20270103T040000Z
 DTEND:20270103T060000Z
-DTSTAMP:20261217T214546Z
+DTSTAMP:20261218T034946Z
 UID:Z7r9jZ1AAAZ_N
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAAZ_N\nVenue: Pier 
@@ -604,7 +572,7 @@ BEGIN:VEVENT
 SUMMARY:Love In The Club: 2000's Hip Hop & R&B Dance Party
 DTSTART:20270109T043000Z
 DTEND:20270109T063000Z
-DTSTAMP:20261217T214546Z
+DTSTAMP:20261218T034946Z
 UID:rZ7HnEZ1A4v_4S
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/love-in-the-club-2000s-the-rit
@@ -622,7 +590,7 @@ BEGIN:VEVENT
 SUMMARY:Com Truise b2b Matthew Dear
 DTSTART:20270109T050000Z
 DTEND:20270109T070000Z
-DTSTAMP:20261217T214546Z
+DTSTAMP:20261218T034946Z
 UID:rZ7HnEZ1Afa7x7
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/com-truise-b2b-matthew-dear-th
@@ -642,7 +610,7 @@ BEGIN:VEVENT
 SUMMARY:Dopethrone\, Conjurer\, Armed for Apocalypse\, DEMONSMOKE
 DTSTART:20270110T030000Z
 DTEND:20270110T050000Z
-DTSTAMP:20261217T214546Z
+DTSTAMP:20261218T034946Z
 UID:rZ7HnEZ1AfuIjf
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/dopethrone-conjurer-armed-for-
@@ -659,7 +627,7 @@ SUMMARY:Afrobeats Nite Santa Cruz with La Familia SC\, DJ Monk Earl & DJ X
  XIIIHRS
 DTSTART:20270110T040000Z
 DTEND:20270110T060000Z
-DTSTAMP:20261217T214546Z
+DTSTAMP:20261218T034946Z
 UID:rZ7HnEZ1A47kZS
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/afrobeats-nite-santa-cruz-with
@@ -680,7 +648,7 @@ BEGIN:VEVENT
 SUMMARY:The Briefs\, The Drowns\, Jonny Manak and the Depressives
 DTSTART:20270115T030000Z
 DTEND:20270115T050000Z
-DTSTAMP:20261217T214546Z
+DTSTAMP:20261218T034946Z
 UID:rZ7HnEZ1Af8eJf
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/the-briefs-the-drowns-jonny-th
@@ -695,7 +663,7 @@ BEGIN:VEVENT
 SUMMARY:Book of Love
 DTSTART:20270116T043000Z
 DTEND:20270116T063000Z
-DTSTAMP:20261217T214546Z
+DTSTAMP:20261218T034946Z
 UID:Z7r9jZ1A70Iuy
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1A70Iuy\nVenue: The C
@@ -708,7 +676,7 @@ BEGIN:VEVENT
 SUMMARY:The TRL Party: The Ultimate 2000's Throwback Party
 DTSTART:20270116T043000Z
 DTEND:20270116T063000Z
-DTSTAMP:20261217T214546Z
+DTSTAMP:20261218T034946Z
 UID:rZ7HnEZ1A4vy-K
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/the-trl-party-the-ultimate-the
@@ -721,5 +689,54 @@ DESCRIPTION:https://www.ticketweb.com/event/the-trl-party-the-ultimate-the
 LOCATION:400 S 1st St\, San Jose\, CA
 URL:https://www.ticketweb.com/event/the-trl-party-the-ultimate-the-ritz-ti
  ckets/15079853
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Red NOT Chili Peppers
+DTSTART:20270117T030000Z
+DTEND:20270117T050000Z
+DTSTAMP:20261218T034946Z
+UID:rZ7HnEZ1Afuf37
+CATEGORIES:concert
+DESCRIPTION:https://www.ticketweb.com/event/red-not-chili-peppers-the-ritz
+ -tickets/14354484\nVenue: The Ritz\nLocation: 400 S 1st St\, San Jose\, CA
+ \nPrice: $263-$521\nGenres: Music\, Alternative\, Alternative Rock\nCatego
+ ries: concert\nSource: ticketmaster/music
+LOCATION:400 S 1st St\, San Jose\, CA
+URL:https://www.ticketweb.com/event/red-not-chili-peppers-the-ritz-tickets
+ /14354484
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Magic Lemonade Productions Presents Karlous Miller: Live Comedy Sp
+ ecial Taping
+DTSTART:20270117T030000Z
+DTEND:20270117T050000Z
+DTSTAMP:20261218T034946Z
+UID:rZ7HnEZ1A47NCd
+CATEGORIES:concert,free
+DESCRIPTION:https://www.ticketweb.com/event/magic-lemonade-productions-pre
+ sents-karlous-bimbos-365-club-tickets/15123383\nVenue: Bimbo's 365 Club\nL
+ ocation: 1025 Columbus Avenue\, San Francisco\, CA\nPrice: Free\nGenres: M
+ usic\, Other\nCategories: concert\, free\nSource: ticketmaster/music\n\nKa
+ rlous Miller: Live Comedy Special Taping21+ ONLY. This performance is bein
+ g filmed for a stand-up comedy special and will be a phone-free experience
+ . The use of cell phones\, smartwatches\, cameras and recording devices wi
+ ll not be permitted during the performance. Notice of Filming: By attendin
+ g the show\, you consent to your name\, likeness\, and/or voice being reco
+ rded and photographed. Further\, you grant permission for your name\, like
+ ness\, and/or voice\, to be included in such recordings and/or photographs
+  and used\, without compensation or credit\, for exploitation in any and a
+ ll media\, whether now known or hereafter devised\, in perpetuity\; and yo
+ u release Magic Lemonade LLC\, their affiliated and parent companies\, suc
+ cessors\, assigns and licensees from any liability whatsoever of any kind.
+  Please note - there is a delivery delay set for 2 weeks prior to show. Th
+ is event is 21 and over. Any ticket holder unable to present valid identif
+ ication indicating that they are at least 21 years of age will not be admi
+ tted to this event\, and will not be eligible for a refund. Another Planet
+  Entertainment is committed to producing safe events. Please review our mo
+ st up-to-date COVID-19 policy requirements for entry at https://apeconcert
+ s.com/health-safety * Policy is subject to change
+LOCATION:1025 Columbus Avenue\, San Francisco\, CA
+URL:https://www.ticketweb.com/event/magic-lemonade-productions-presents-ka
+ rlous-bimbos-365-club-tickets/15123383
 END:VEVENT
 END:VCALENDAR
