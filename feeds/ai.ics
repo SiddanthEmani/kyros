@@ -5,41 +5,163 @@ X-WR-CALDESC:Kyros AI — ai events\, San Jose first.
 X-WR-CALNAME:Kyros AI
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-SUMMARY:Models of One: A Post-NeurIPS Mixer for Personalization AI Folks
-DTSTART:20261219T033000Z
-DTEND:20261219T050000Z
-DTSTAMP:20261218T213249Z
-UID:evt-v3DA7QN5SNn2y1a
+SUMMARY:Mountain View coffee: try agents on your own ads
+DTSTART:20261219T170000Z
+DTEND:20261219T200000Z
+DTSTAMP:20261219T034437Z
+UID:evt-FlpH1gxmIvWhEcK
 CATEGORIES:ai
-DESCRIPTION:https://lu.ma/noi3gm5n\nLocation: 18 N San Mateo Dr\, San Mate
- o\, CA 94401\, USA\nHost: Personal\nCategories: ai\nSource: luma-html/san-
- francisco
-LOCATION:18 N San Mateo Dr\, San Mateo\, CA 94401\, USA
-URL:https://lu.ma/noi3gm5n
+DESCRIPTION:https://lu.ma/4ovc1e5b\nLocation: Red Rock Coffee\, 201 Castro
+  St\, Mountain View\, CA 94041\, USA\nHost: Personal\nCategories: ai\nSour
+ ce: luma/san-francisco+luma/san-jose+luma/virtual
+LOCATION:Red Rock Coffee\, 201 Castro St\, Mountain View\, CA 94041\, USA
+URL:https://lu.ma/4ovc1e5b
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Breaking Models 🚨 AI Security
 DTSTART:20261219T223000Z
 DTEND:20261220T003000Z
-DTSTAMP:20261218T213249Z
+DTSTAMP:20261219T034437Z
 UID:evt-T2JF8OxwMHSiDkT
 CATEGORIES:ai
 DESCRIPTION:https://lu.ma/udhuy8vi\nLocation: 3200 Patrick Henry Dr suite 
  260\, Santa Clara\, CA 95054\, USA\nHost: Breaking Models 🚨 AI Security
- \nCategories: ai\nSource: luma-html/san-francisco
+ \nCategories: ai\nSource: luma-html/san-francisco+luma/san-francisco+luma/
+ san-jose+luma/virtual
 LOCATION:3200 Patrick Henry Dr suite 260\, Santa Clara\, CA 95054\, USA
 URL:https://lu.ma/udhuy8vi
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Degrees of Freedom: Embodied AI Builders Night @ Mission Robotics
-DTSTART:20261222T020000Z
-DTEND:20261222T050000Z
-DTSTAMP:20261218T213249Z
-UID:evt-Lx5sFsxC7cBSG3i
+SUMMARY:AI Christmas Drinks@Sophie's House — Roast Duck\, BBQ & Burgundy
+  with Top AI Researchers\, VCs & Family Offices
+DTSTART:20261220T023000Z
+DTEND:20261220T053000Z
+DTSTAMP:20261219T034437Z
+UID:evt-pDAUfhXTUjFF47N
 CATEGORIES:ai
-DESCRIPTION:https://lu.ma/mission-915y\nLocation: San Francisco\, CA\nHost
- : Mission Robotics\nCategories: ai\nSource: luma-html/san-francisco
+DESCRIPTION:https://lu.ma/lb3ncqx3\nLocation: Saratoga\, CA\nHost: Persona
+ l\nCategories: ai\nSource: luma/san-francisco+luma/san-jose+luma/virtual
+LOCATION:Saratoga\, CA
+URL:https://lu.ma/lb3ncqx3
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Christmas Rooftop party | AI & Robotics Industry Mixer\, BBQ\, hot
+ pot\, board game
+DTSTART:20261227T030000Z
+DTEND:20261227T074500Z
+DTSTAMP:20261219T034437Z
+UID:evt-ERp6ssjHdlb8VxD
+CATEGORIES:ai
+DESCRIPTION:https://lu.ma/azrwv0av\nLocation: Santa Clara\, CA\nHost: Pers
+ onal\nCategories: ai\nSource: luma/san-francisco+luma/san-jose+luma/virtua
+ l
+LOCATION:Santa Clara\, CA
+URL:https://lu.ma/azrwv0av
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Breaking Models 🚨 AI Security
+DTSTART:20261227T220000Z
+DTEND:20261228T000000Z
+DTSTAMP:20261219T034437Z
+UID:evt-iB9lD6yJ8CFTvKq
+CATEGORIES:ai
+DESCRIPTION:https://lu.ma/x568umh4\nLocation: 3200 Patrick Henry Dr suite 
+ 260\, Santa Clara\, CA 95054\, USA\nHost: Breaking Models 🚨 AI Security
+ \nCategories: ai\nSource: luma/san-francisco+luma/san-jose+luma/virtual
+LOCATION:3200 Patrick Henry Dr suite 260\, Santa Clara\, CA 95054\, USA
+URL:https://lu.ma/x568umh4
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bay Area Voice AI Happy Hour: Paper Reading and Tech Share
+DTSTART:20270101T023000Z
+DTEND:20270101T043000Z
+DTSTAMP:20261219T034437Z
+UID:evt-RCs0jhweji86pWm
+CATEGORIES:ai
+DESCRIPTION:https://lu.ma/9l4oz604\nLocation: 3200 Patrick Henry Dr suite 
+ 250\, Santa Clara\, CA 95054\, USA\nHost: HD Calendar\nCategories: ai\nSou
+ rce: luma/san-francisco+luma/san-jose+luma/virtual
+LOCATION:3200 Patrick Henry Dr suite 250\, Santa Clara\, CA 95054\, USA
+URL:https://lu.ma/9l4oz604
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Breaking Models 🚨 AI Security
+DTSTART:20270102T223000Z
+DTEND:20270103T003000Z
+DTSTAMP:20261219T034437Z
+UID:evt-4SVNcdgBcGDXBQp
+CATEGORIES:ai
+DESCRIPTION:https://lu.ma/wjptvz5v\nLocation: 3200 Patrick Henry Dr suite 
+ 260\, Santa Clara\, CA 95054\, USA\nHost: Breaking Models 🚨 AI Security
+ \nCategories: ai\nSource: luma/san-francisco+luma/san-jose+luma/virtual
+LOCATION:3200 Patrick Henry Dr suite 260\, Santa Clara\, CA 95054\, USA
+URL:https://lu.ma/wjptvz5v
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Robotics Inference Hackathon (General Instinct x Manifest Ventures
+ )
+DTSTART:20270109T170000Z
+DTEND:20270110T170000Z
+DTSTAMP:20261219T034437Z
+UID:evt-AjAqKkUeyAp7QSe
+CATEGORIES:ai
+DESCRIPTION:https://lu.ma/b8615otm\nLocation: 425 2nd St\, San Francisco\,
+  CA 94107\, USA\nHost: Personal\nCategories: ai\nSource: luma/san-francisc
+ o+luma/san-jose+luma/virtual
+LOCATION:425 2nd St\, San Francisco\, CA 94107\, USA
+URL:https://lu.ma/b8615otm
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AI in Action: Post-CES Salon on AI Hardware\, Personal AI Agents &
+  the Trust Gap
+DTSTART:20270112T020000Z
+DTEND:20270112T053000Z
+DTSTAMP:20261219T034437Z
+UID:evt-5UYmVtNeV1B12iL
+CATEGORIES:ai
+DESCRIPTION:https://lu.ma/kfn06u6v\nLocation: Mountain View\, CA\nHost: Pe
+ rsonal\nCategories: ai\nSource: luma/san-francisco+luma/san-jose+luma/virt
+ ual
+LOCATION:Mountain View\, CA
+URL:https://lu.ma/kfn06u6v
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Agentic AI Hackathon
+DTSTART:20270115T013000Z
+DTEND:20270116T050000Z
+DTSTAMP:20261219T034437Z
+UID:evt-aNok36FjrpDBpb6
+CATEGORIES:ai
+DESCRIPTION:https://lu.ma/agenticaihackathon\nLocation: San Francisco\, CA
+ \nHost: TatianaSF\nCategories: ai\nSource: luma/san-francisco+luma/san-jos
+ e+luma/virtual
 LOCATION:San Francisco\, CA
-URL:https://lu.ma/mission-915y
+URL:https://lu.ma/agenticaihackathon
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bay Area Voice AI Happy Hour: Paper Reading and Tech Share
+DTSTART:20270115T023000Z
+DTEND:20270115T043000Z
+DTSTAMP:20261219T034437Z
+UID:evt-0ShYGWXkaWgTdQo
+CATEGORIES:ai
+DESCRIPTION:https://lu.ma/62azy38k\nLocation: 3200 Patrick Henry Dr suite 
+ 250\, Santa Clara\, CA 95054\, USA\nHost: HD Calendar\nCategories: ai\nSou
+ rce: luma/san-francisco+luma/san-jose+luma/virtual
+LOCATION:3200 Patrick Henry Dr suite 250\, Santa Clara\, CA 95054\, USA
+URL:https://lu.ma/62azy38k
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Breaking Models 🚨 AI Security
+DTSTART:20270116T223000Z
+DTEND:20270117T003000Z
+DTSTAMP:20261219T034437Z
+UID:evt-ySPlN7rqmWIDXJb
+CATEGORIES:ai
+DESCRIPTION:https://lu.ma/yeuq7uje\nLocation: 3200 Patrick Henry Dr suite 
+ 260\, Santa Clara\, CA 95054\, USA\nHost: Breaking Models 🚨 AI Security
+ \nCategories: ai\nSource: luma/san-francisco+luma/san-jose+luma/virtual
+LOCATION:3200 Patrick Henry Dr suite 260\, Santa Clara\, CA 95054\, USA
+URL:https://lu.ma/yeuq7uje
 END:VEVENT
 END:VCALENDAR
