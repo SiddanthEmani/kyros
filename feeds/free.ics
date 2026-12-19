@@ -5,96 +5,78 @@ X-WR-CALDESC:Kyros Free — free events\, San Jose first.
 X-WR-CALNAME:Kyros Free
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-SUMMARY:CONCISION/ Almost November/ State of Reliance/ Swanblood/ Paper Cr
- anes
-DTSTART:20261219T040000Z
-DTEND:20261219T060000Z
-DTSTAMP:20261219T034437Z
-UID:rZ7HnEZ1A4v0AK
-CATEGORIES:concert,free
-DESCRIPTION:https://www.ticketweb.com/event/concision-almost-november-stat
- e-of-neck-of-the-woods-tickets/15064153\nVenue: Neck of the Woods\nLocatio
- n: 406 Clement St\, San Francisco\, CA\nPrice: Free\nGenres: Music\, Rock\
- , Hardcore Punk\nCategories: concert\, free\nSource: ticketmaster/music\n\
- nLapse of Memory presents: CONCISION (Homecoming show) Almost November (NV
- ) State of Reliance Swanblood Paper Cranes Friday December 18th 2026 Neck 
- of the Woods 406 Clement St San Francisco\, CA 94118 (upstairs) $12 in adv
-  $15 at the door Doors at 7pm ALL AGES
-LOCATION:406 Clement St\, San Francisco\, CA
-URL:https://www.ticketweb.com/event/concision-almost-november-state-of-nec
- k-of-the-woods-tickets/15064153
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Reflets · 映: Free Chinese & French Vocal and Piano Recital
-DTSTART;TZID=America/Los_Angeles:20261218T200000
-DTEND;TZID=America/Los_Angeles:20261218T220000
-DTSTAMP:20261219T034437Z
-UID:funcheap-20261218-refletsfreechinesefrench
-CATEGORIES:free
-DESCRIPTION:https://sf.funcheap.com/reflets-free-chinese-french-vocal-pian
- o-recital/\nLocation: san francisco\nPrice: Free\nCategories: free\nSource
- : funcheap/san-francisco\n\nJoin soprano Zhangguanglu Wang and pianist Yuc
- hao Zhou at Noe Valley Ministry for Reflets · 映\, an evening of Chinese
-  and French art songs\, piano solos\, and opera excerpts\, with guest arti
- st Emily Huang. The recital grew from Wang and Zhou’s wish\, as Chinese 
- musicians\, to share Chinese works with their Bay Area community and explo
- re their connections with French music. Pairing pieces around images of wa
- ter\, moonlight\, and flowers\, the program invites listeners to hear how 
- different languages and musical traditions approach a shared image. Highli
- ghts include Debussy’s Clair de lune and Chen Peixun’s arrangement of 
- Autumn Moon on the Lake\, alongside music by Fauré and Ravel. Whether the
- se works are familiar or entirely new to you\, we would love to welcome yo
- u for an evening of listening and discovery. Friday\, December 18\, 2026\,
-  at 8:00 p.m. Noe Valley Ministry\, 1021 Sanchez Street\, San Francisco\, 
- CA 94114 Free admission\; advance RSVP required. Full program and RSVP: ht
- tps://luma.com/17njhyql
+SUMMARY:2026 Christmas Open Studio Art Party w/ Free Breakfast Burritos + 
+ Mimosas (SF)
+DTSTART;TZID=America/Los_Angeles:20261219T190000
+DTEND;TZID=America/Los_Angeles:20261219T210000
+DTSTAMP:20261219T112639Z
+UID:funcheap-20261219-2026christmasopenstudioa
+CATEGORIES:community,free
+DESCRIPTION:https://sf.funcheap.com/2026-christmas-open-studio-art-party-f
+ ree-breakfast-burritos-mimosas-sf/\nLocation: san francisco\nPrice: Free\n
+ Categories: community\, free\nSource: funcheap/san-francisco\n\nJoin ARTE 
+ DUO for a festive\, family-friendly open studio in the heart of San Franci
+ sco\, just one block from Union Square! Enjoy complimentary breakfast burr
+ itos\, mimosas and juice for the little ones\, accompanied by music and a 
+ relaxed festive atmosphere while exploring our exclusive winter sale. Brin
+ g your friends\, family and festive spirit! Children are welcome. ARTE DUO
+  Christmas Open Studio & Free Festive Brunch Saturday\, December 19\, 2026
+  | 11a-3p ARTE DUO Studio\, Natoma St\, Between 5th & 6th St\, SF FREE | R
+ SVP & Reserve Your Free Brunch Register in advance to reserve your complim
+ entary breakfast burrito and mimosa or juice. Discover original\, independ
+ ently designed\, one-of-a-kind creations\, perfect for Christmas gifts and
+  stocking stuffers: Unique T-shirts\, hoodies and loungewear sets Mugs and
+  tumblers Zippered tote bags and gadget pouches Beanies and snapback caps 
+ Original artwork and creative accessories Support a local independent art 
+ business and discover something truly unique that you won’t find on the 
+ high street. WIN A PRIZE WORTH $60! Celebrate our Christmas Open Studio wi
+ th ARTE DUO and enter for a chance to win an exclusive prize worth $60! FR
+ EE admission FREE fest
 LOCATION:san francisco
-URL:https://sf.funcheap.com/reflets-free-chinese-french-vocal-piano-recita
- l/
+URL:https://sf.funcheap.com/2026-christmas-open-studio-art-party-free-brea
+ kfast-burritos-mimosas-sf/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Petey USA
-DTSTART:20261219T050000Z
-DTEND:20261219T070000Z
-DTSTAMP:20261219T034437Z
-UID:rZ7HnEZ1AfGN-f
+SUMMARY:Franc D'Ambrosio: HOME FOR THE HOLIDAYS
+DTSTART:20261220T040000Z
+DTEND:20261220T060000Z
+DTSTAMP:20261219T112639Z
+UID:rZ7HnEZ1AfGb-7
 CATEGORIES:concert,free
-DESCRIPTION:https://www.ticketweb.com/event/petey-usa-the-independent-tick
- ets/14323854\nVenue: The Independent\nLocation: 628 Divisadero St\, San Fr
- ancisco\, CA\nPrice: Free\nGenres: Music\, Alternative\nCategories: concer
- t\, free\nSource: ticketmaster/music\n\nPlease note - there is a delivery 
- delay set for 2 weeks prior to show. This event is 21 and over. Any ticket
-  holder unable to present valid identification indicating that they are at
-  least 21 years of age will not be admitted to this event\, and will not b
- e eligible for a refund. Support acts subject to change without refund.
-LOCATION:628 Divisadero St\, San Francisco\, CA
-URL:https://www.ticketweb.com/event/petey-usa-the-independent-tickets/1432
- 3854
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Nueve Lio - Night 1
-DTSTART:20261219T050000Z
-DTEND:20261219T070000Z
-DTSTAMP:20261219T034437Z
-UID:rZ7HnEZ1AfCZo7
-CATEGORIES:concert,free
-DESCRIPTION:https://www.ticketweb.com/event/nueve-lio-night-brick-and-mort
- ar-music-hall-tickets/14380444\nVenue: Brick and Mortar Music Hall\nLocati
- on: 1710 Mission Street \, San Francisco\, CA\nPrice: Free\nGenres: Music\
- , Hip-Hop/Rap\nCategories: concert\, free\nSource: ticketmaster/music\n\nA
- nyone under 21 years old must pay an additional $5 at the door in exchange
-  for a non-alcoholic drink ticket FOR ANY SHOW THAT IS ALL AGES or 18 & UP
- : Anyone under 21 years old must pay an additional $5 at the door in excha
- nge for a non-alcoholic drink ticket
-LOCATION:1710 Mission Street \, San Francisco\, CA
-URL:https://www.ticketweb.com/event/nueve-lio-night-brick-and-mortar-music
- -hall-tickets/14380444
+DESCRIPTION:https://www.ticketweb.com/event/franc-dambrosio-home-for-the-f
+ einsteins-at-the-nikko-tickets/14318844\nVenue: Feinstein's at The Nikko\n
+ Location: 222 Mason Street\, San Francisco\, CA\nPrice: Free\nGenres: Musi
+ c\, Pop\, Adult Contemporary\nCategories: concert\, free\nSource: ticketma
+ ster/music\n\nReconnect with the voice you love in a completely new way. W
+ hether you've seen him once or a dozen times\, Franc D'Ambrosio delivers a
+  fresh\, deeply personal performance for "Home for the Holidays" at Feinst
+ ein's at the Nikko on December 18--19\, 2026. This enchanting performance 
+ seamlessly weaves together the timeless nostalgia of classic carols\, joyf
+ ul holiday pop standards\, and show-stopping Broadway masterworks. From th
+ e tender warmth of "White Christmas" and "Have Yourself a Merry Little Chr
+ istmas" to the spine-tingling majesty of "Ave Maria" and "O Holy Night\," 
+ D'Ambrosio's unmatched vocal artistry breathes new life into the soundtrac
+ k of your favorite season. And of course\, no evening with this Broadway i
+ con would be complete without a dramatic\, show-stopping medley from the P
+ hantom's lair. Franc D'Ambrosio will be accompanied by pianist Scott Besse
+ r who collaborated with Franc to create this new show! What You Need to Kn
+ ow We have partnered with the Mason / O'Farrell garage\, located 1/2-block
+  across the street from Hotel Nikko with entrances on both Mason and O'Far
+ rell. They offer Feinstein's patrons a validated rate of $15 for five-hour
+ s of parking when your ticket is stamped by a Feinstein's host! There are 
+ no refunds or exchanges except in specific circumstance. Please email Fein
+ steins@hotenikkosf.com with questions. We charge $10 for ticket exchanges 
+ to a different day of a specific performers run\, if exchanging for anothe
+ r time we will issue a refund to you\, we do 
+LOCATION:222 Mason Street\, San Francisco\, CA
+URL:https://www.ticketweb.com/event/franc-dambrosio-home-for-the-feinstein
+ s-at-the-nikko-tickets/14318844
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Nueve Lio - Night 2
 DTSTART:20261220T050000Z
 DTEND:20261220T070000Z
-DTSTAMP:20261219T034437Z
+DTSTAMP:20261219T112639Z
 UID:rZ7HnEZ1AfCZof
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/nueve-lio-night-brick-and-mort
@@ -110,11 +92,31 @@ URL:https://www.ticketweb.com/event/nueve-lio-night-brick-and-mortar-music
  -hall-tickets/14380454
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Karaoke Tuesday
+DTSTART:20261223T050000Z
+DTEND:20261223T070000Z
+DTSTAMP:20261219T112639Z
+UID:rZ7HnEZ1AfFEZ0
+CATEGORIES:concert,free
+DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
+ ods-tickets/14227024\nVenue: Neck of the Woods\nLocation: 406 Clement St\,
+  San Francisco\, CA\nPrice: Free\nGenres: Music\, Other\nCategories: conce
+ rt\, free\nSource: ticketmaster/music\n\nKaraoke Tuesday returns to Neck o
+ f the Woods SF! Every Tuesday night!Neck of the Woods 406 Clement St San F
+ rancisco\, CA 941188pmFREE21+ This event is 21 and over. Any ticket holder
+  unable to present valid identification indicating that they are at least 
+ 21 years of age will not be admitted to this event\, and will not be eligi
+ ble for a refund.
+LOCATION:406 Clement St\, San Francisco\, CA
+URL:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-woods-tick
+ ets/14227024
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Free Advance Screening Movie Tickets “Mr. Irrelevant” (Century
   20 / San Jose)
 DTSTART;TZID=America/Los_Angeles:20261225T190000
 DTEND;TZID=America/Los_Angeles:20261225T210000
-DTSTAMP:20261219T034437Z
+DTSTAMP:20261219T112639Z
 UID:funcheap-20261225-freeadvancescreeningmovi
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/free-advance-screening-movie-tickets-i
@@ -139,11 +141,42 @@ URL:https://sf.funcheap.com/free-advance-screening-movie-tickets-irrelevan
  t-century-20-san-jose/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Free “SF History Puzzle Hunt” at Rooftop Salesforce Park (Dec.
+  26-30)
+DTSTART;TZID=America/Los_Angeles:20261226T190000
+DTEND;TZID=America/Los_Angeles:20261226T210000
+DTSTAMP:20261219T112639Z
+UID:funcheap-20261226-freesfhistorypuzzlehunta
+CATEGORIES:community,free
+DESCRIPTION:https://sf.funcheap.com/free-sf-history-puzzle-hunt-rooftop-sa
+ lesforce-park-dec-2630/\nLocation: san francisco\nPrice: Free\nCategories:
+  community\, free\nSource: funcheap/san-francisco\n\nWho’s the woman on 
+ top of the Union Square memorial pillar? How did a model ship collection a
+ nd a heiress’ turf war found one of the city’s museums? What’s the r
+ eal shoreline of San Francisco? This winter\, join us for Skyline Sprint\,
+  a short puzzle hunt taking you from landmark to landmark. Solve riddles a
+ bout the strange stories behind these buildings\, and how icons that seem 
+ to stand alone have the strangest links. San Francisco has seen cults\, wo
+ rld’s fairs and great disasters – we’ll give you that with a side of
+  society scandal\, crime and the many oddballs this city’s seen over the
+  century. 26th December\, 11:30AM: Kick-off at the Salesforce Park Meet up
+  fellow nerds\, join up in new teams and get the first couple of clues ear
+ lier than everyone else. Complete the hunt asynchronously! Complete the hu
+ nt on your own time\, over the next couple of days. Bring your own team\, 
+ or make friends at the kick-off event. 30th December\, 4PM: Wrap-up at the
+  Salesforce Park See how you did\, learn the answers\, share your whacky a
+ dventures. To sign up\, show up to the kick off\, and/or complete the form
+  here: https://forms.gle/ufwQvSvn3d5YPPwL8
+LOCATION:san francisco
+URL:https://sf.funcheap.com/free-sf-history-puzzle-hunt-rooftop-salesforce
+ -park-dec-2630/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Free Night Walking Tour “From Asia to Europe”: Chinatown & Lit
  tle Italy (SF)
 DTSTART;TZID=America/Los_Angeles:20261227T180000
 DTEND;TZID=America/Los_Angeles:20261227T193000
-DTSTAMP:20261219T034437Z
+DTSTAMP:20261219T112639Z
 UID:funcheap-20261227-freenightwalkingtourfrom
 CATEGORIES:concert,free
 DESCRIPTION:https://sf.funcheap.com/free-night-walking-tour-asia-europe-ch
@@ -171,10 +204,30 @@ URL:https://sf.funcheap.com/free-night-walking-tour-asia-europe-chinatown-
  italy-sf/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Karaoke Tuesday
+DTSTART:20261230T050000Z
+DTEND:20261230T070000Z
+DTSTAMP:20261219T112639Z
+UID:rZ7HnEZ1AfFE_0
+CATEGORIES:concert,free
+DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
+ ods-tickets/14227664\nVenue: Neck of the Woods\nLocation: 406 Clement St\,
+  San Francisco\, CA\nPrice: Free\nGenres: Music\, Other\nCategories: conce
+ rt\, free\nSource: ticketmaster/music\n\nKaraoke Tuesday returns to Neck o
+ f the Woods SF! Every Tuesday night!Neck of the Woods 406 Clement St San F
+ rancisco\, CA 941188pmFREE21+ This event is 21 and over. Any ticket holder
+  unable to present valid identification indicating that they are at least 
+ 21 years of age will not be admitted to this event\, and will not be eligi
+ ble for a refund.
+LOCATION:406 Clement St\, San Francisco\, CA
+URL:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-woods-tick
+ ets/14227664
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:(((folkYEAH!))) Presents - The Lemon Twigs w/ Tchotchke
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261219T034437Z
+DTSTAMP:20261219T112639Z
 UID:rZ7HnEZ1AfugbV
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/folkyeah-presents-the-moes-all
@@ -210,7 +263,7 @@ BEGIN:VEVENT
 SUMMARY:Paula West New Year's Eve Concert 7pm
 DTSTART:20270101T030000Z
 DTEND:20270101T050000Z
-DTSTAMP:20261219T034437Z
+DTSTAMP:20261219T112639Z
 UID:rZ7HnEZ1AfGKZ0
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/paula-west-new-years-eve-feins
@@ -246,7 +299,7 @@ BEGIN:VEVENT
 SUMMARY:San Francisco New Year’s Eve Fireworks at Midnight (2026/2027)
 DTSTART;TZID=America/Los_Angeles:20261231T235900
 DTEND;TZID=America/Los_Angeles:20270101T233000
-DTSTAMP:20261219T034437Z
+DTSTAMP:20261219T112639Z
 UID:funcheap-20261231-sanfrancisconewyearsevef
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/san-francisco-new-years-eve-fireworks/
@@ -274,11 +327,42 @@ LOCATION:The fireworks typically launch from barges located 1\,000 feet ou
 URL:https://sf.funcheap.com/san-francisco-new-years-eve-fireworks/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Free Opening Night: “I Am American” Migration Art Show (SF)
+DTSTART;TZID=America/Los_Angeles:20270108T190000
+DTEND;TZID=America/Los_Angeles:20270108T210000
+DTSTAMP:20261219T112639Z
+UID:funcheap-20270108-freeopeningnightiamameri
+CATEGORIES:free
+DESCRIPTION:https://sf.funcheap.com/free-opening-night-american-migration-
+ art-show-sf/\nLocation: san francisco\nPrice: Free\nCategories: free\nSour
+ ce: funcheap/san-francisco\n\nIn collaboration with The Center for Gender 
+ & Refugee Studies\, I am American: Migration\, Refuge\, and the Making of 
+ Belonging is an exhibition bringing together artists whose practices exami
+ ne migration as an ongoing condition that shapes identities\, landscapes\,
+  histories\, and collective futures. On view at Southern Exposure January 
+ 8 – February 6\, 2027. Working across painting\, installation\, sculptur
+ e\, archival research\, craft\, performance\, and public intervention\, th
+ e artists investigate how movement across geographic\, political\, cultura
+ l\, and psychological borders transforms both people and places.Their work
+  challenges official histories and fixed definitions of nationhood\, offer
+ ing alternative narratives rooted in lived experience\, memory\, and cultu
+ ral resilience. Together\, the artists consider migration and refuge as bo
+ th creative and political forces—forces that unsettle dominant narrative
+ s while generating new forms of connection\, empathy\, and belonging. Plea
+ se join CGRS and SoEx for the Opening Reception to experience the exhibiti
+ on and get to know the artists and collaborators. Southern Exposure 3030 2
+ 0th Street\, San Francisco January 9th\, 2027 6:00 PM–8:00 PM RSVP Here:
+  bi
+LOCATION:san francisco
+URL:https://sf.funcheap.com/free-opening-night-american-migration-art-show
+ -sf/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Magic Lemonade Productions Presents Karlous Miller: Live Comedy Sp
  ecial Taping
 DTSTART:20270117T030000Z
 DTEND:20270117T050000Z
-DTSTAMP:20261219T034437Z
+DTSTAMP:20261219T112639Z
 UID:rZ7HnEZ1A47NCd
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/magic-lemonade-productions-pre
