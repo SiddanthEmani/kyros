@@ -5,84 +5,10 @@ X-WR-CALDESC:Kyros Free — free events\, San Jose first.
 X-WR-CALNAME:Kyros Free
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-SUMMARY:Franc D'Ambrosio: HOME FOR THE HOLIDAYS
-DTSTART:20261220T040000Z
-DTEND:20261220T060000Z
-DTSTAMP:20261220T033114Z
-UID:rZ7HnEZ1AfGb-7
-CATEGORIES:concert,free
-DESCRIPTION:https://www.ticketweb.com/event/franc-dambrosio-home-for-the-f
- einsteins-at-the-nikko-tickets/14318844\nVenue: Feinstein's at The Nikko\n
- Location: 222 Mason Street\, San Francisco\, CA\nPrice: Free\nGenres: Musi
- c\, Pop\, Adult Contemporary\nCategories: concert\, free\nSource: ticketma
- ster/music\n\nReconnect with the voice you love in a completely new way. W
- hether you've seen him once or a dozen times\, Franc D'Ambrosio delivers a
-  fresh\, deeply personal performance for "Home for the Holidays" at Feinst
- ein's at the Nikko on December 18--19\, 2026. This enchanting performance 
- seamlessly weaves together the timeless nostalgia of classic carols\, joyf
- ul holiday pop standards\, and show-stopping Broadway masterworks. From th
- e tender warmth of "White Christmas" and "Have Yourself a Merry Little Chr
- istmas" to the spine-tingling majesty of "Ave Maria" and "O Holy Night\," 
- D'Ambrosio's unmatched vocal artistry breathes new life into the soundtrac
- k of your favorite season. And of course\, no evening with this Broadway i
- con would be complete without a dramatic\, show-stopping medley from the P
- hantom's lair. Franc D'Ambrosio will be accompanied by pianist Scott Besse
- r who collaborated with Franc to create this new show! What You Need to Kn
- ow We have partnered with the Mason / O'Farrell garage\, located 1/2-block
-  across the street from Hotel Nikko with entrances on both Mason and O'Far
- rell. They offer Feinstein's patrons a validated rate of $15 for five-hour
- s of parking when your ticket is stamped by a Feinstein's host! There are 
- no refunds or exchanges except in specific circumstance. Please email Fein
- steins@hotenikkosf.com with questions. We charge $10 for ticket exchanges 
- to a different day of a specific performers run\, if exchanging for anothe
- r time we will issue a refund to you\, we do 
-LOCATION:222 Mason Street\, San Francisco\, CA
-URL:https://www.ticketweb.com/event/franc-dambrosio-home-for-the-feinstein
- s-at-the-nikko-tickets/14318844
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Emo Night Tour
-DTSTART:20261220T050000Z
-DTEND:20261220T070000Z
-DTSTAMP:20261220T033114Z
-UID:rZ7HnEZ1Af8o7V
-CATEGORIES:concert,free
-DESCRIPTION:https://www.ticketweb.com/event/the-emo-night-tour-the-indepen
- dent-tickets/14411134\nVenue: The Independent\nLocation: 628 Divisadero St
- \, San Francisco\, CA\nPrice: Free\nGenres: Music\, Other\nCategories: con
- cert\, free\nSource: ticketmaster/music\n\nPlease note - there is a delive
- ry delay set for 2 weeks prior to show. This event is 21 and over. Any tic
- ket holder unable to present valid identification indicating that they are
-  at least 21 years of age will not be admitted to this event\, and will no
- t be eligible for a refund. Support acts subject to change without refund.
-LOCATION:628 Divisadero St\, San Francisco\, CA
-URL:https://www.ticketweb.com/event/the-emo-night-tour-the-independent-tic
- kets/14411134
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Nueve Lio - Night 2
-DTSTART:20261220T050000Z
-DTEND:20261220T070000Z
-DTSTAMP:20261220T033114Z
-UID:rZ7HnEZ1AfCZof
-CATEGORIES:concert,free
-DESCRIPTION:https://www.ticketweb.com/event/nueve-lio-night-brick-and-mort
- ar-music-hall-tickets/14380454\nVenue: Brick and Mortar Music Hall\nLocati
- on: 1710 Mission Street \, San Francisco\, CA\nPrice: Free\nGenres: Music\
- , Hip-Hop/Rap\nCategories: concert\, free\nSource: ticketmaster/music\n\nA
- nyone under 21 years old must pay an additional $5 at the door in exchange
-  for a non-alcoholic drink ticket FOR ANY SHOW THAT IS ALL AGES or 18 & UP
- : Anyone under 21 years old must pay an additional $5 at the door in excha
- nge for a non-alcoholic drink ticket
-LOCATION:1710 Mission Street \, San Francisco\, CA
-URL:https://www.ticketweb.com/event/nueve-lio-night-brick-and-mortar-music
- -hall-tickets/14380454
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Karaoke Tuesday
 DTSTART:20261223T050000Z
 DTEND:20261223T070000Z
-DTSTAMP:20261220T033114Z
+DTSTAMP:20261220T113526Z
 UID:rZ7HnEZ1AfFEZ0
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
@@ -103,7 +29,7 @@ SUMMARY:Free Advance Screening Movie Tickets “Mr. Irrelevant” (Century
   20 / San Jose)
 DTSTART;TZID=America/Los_Angeles:20261225T190000
 DTEND;TZID=America/Los_Angeles:20261225T210000
-DTSTAMP:20261220T033114Z
+DTSTAMP:20261220T113526Z
 UID:funcheap-20261225-freeadvancescreeningmovi
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/free-advance-screening-movie-tickets-i
@@ -132,7 +58,7 @@ SUMMARY:Free “SF History Puzzle Hunt” at Rooftop Salesforce Park (Dec.
   26-30)
 DTSTART;TZID=America/Los_Angeles:20261226T190000
 DTEND;TZID=America/Los_Angeles:20261226T210000
-DTSTAMP:20261220T033114Z
+DTSTAMP:20261220T113526Z
 UID:funcheap-20261226-freesfhistorypuzzlehunta
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/free-sf-history-puzzle-hunt-rooftop-sa
@@ -163,7 +89,7 @@ SUMMARY:Free Night Walking Tour “From Asia to Europe”: Chinatown & Lit
  tle Italy (SF)
 DTSTART;TZID=America/Los_Angeles:20261227T180000
 DTEND;TZID=America/Los_Angeles:20261227T193000
-DTSTAMP:20261220T033114Z
+DTSTAMP:20261220T113526Z
 UID:funcheap-20261227-freenightwalkingtourfrom
 CATEGORIES:concert,free
 DESCRIPTION:https://sf.funcheap.com/free-night-walking-tour-asia-europe-ch
@@ -191,10 +117,30 @@ URL:https://sf.funcheap.com/free-night-walking-tour-asia-europe-chinatown-
  italy-sf/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Karaoke Tuesday
+DTSTART:20261230T050000Z
+DTEND:20261230T070000Z
+DTSTAMP:20261220T113526Z
+UID:rZ7HnEZ1AfFE_0
+CATEGORIES:concert,free
+DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
+ ods-tickets/14227664\nVenue: Neck of the Woods\nLocation: 406 Clement St\,
+  San Francisco\, CA\nPrice: Free\nGenres: Music\, Other\nCategories: conce
+ rt\, free\nSource: ticketmaster/music\n\nKaraoke Tuesday returns to Neck o
+ f the Woods SF! Every Tuesday night!Neck of the Woods 406 Clement St San F
+ rancisco\, CA 941188pmFREE21+ This event is 21 and over. Any ticket holder
+  unable to present valid identification indicating that they are at least 
+ 21 years of age will not be admitted to this event\, and will not be eligi
+ ble for a refund.
+LOCATION:406 Clement St\, San Francisco\, CA
+URL:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-woods-tick
+ ets/14227664
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:(((folkYEAH!))) Presents - The Lemon Twigs w/ Tchotchke
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261220T033114Z
+DTSTAMP:20261220T113526Z
 UID:rZ7HnEZ1AfugbV
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/folkyeah-presents-the-moes-all
@@ -230,7 +176,7 @@ BEGIN:VEVENT
 SUMMARY:Paula West New Year's Eve Concert 7pm
 DTSTART:20270101T030000Z
 DTEND:20270101T050000Z
-DTSTAMP:20261220T033114Z
+DTSTAMP:20261220T113526Z
 UID:rZ7HnEZ1AfGKZ0
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/paula-west-new-years-eve-feins
@@ -266,7 +212,7 @@ BEGIN:VEVENT
 SUMMARY:San Francisco New Year’s Eve Fireworks at Midnight (2026/2027)
 DTSTART;TZID=America/Los_Angeles:20261231T235900
 DTEND;TZID=America/Los_Angeles:20270101T233000
-DTSTAMP:20261220T033114Z
+DTSTAMP:20261220T113526Z
 UID:funcheap-20261231-sanfrancisconewyearsevef
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/san-francisco-new-years-eve-fireworks/
@@ -294,10 +240,30 @@ LOCATION:The fireworks typically launch from barges located 1\,000 feet ou
 URL:https://sf.funcheap.com/san-francisco-new-years-eve-fireworks/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Karaoke Tuesday
+DTSTART:20270106T050000Z
+DTEND:20270106T070000Z
+DTSTAMP:20261220T113526Z
+UID:rZ7HnEZ1AfFEv7
+CATEGORIES:concert,free
+DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
+ ods-tickets/14227044\nVenue: Neck of the Woods\nLocation: 406 Clement St\,
+  San Francisco\, CA\nPrice: Free\nGenres: Music\, Other\nCategories: conce
+ rt\, free\nSource: ticketmaster/music\n\nKaraoke Tuesday returns to Neck o
+ f the Woods SF! Every Tuesday night!Neck of the Woods 406 Clement St San F
+ rancisco\, CA 941188pmFREE21+ This event is 21 and over. Any ticket holder
+  unable to present valid identification indicating that they are at least 
+ 21 years of age will not be admitted to this event\, and will not be eligi
+ ble for a refund.
+LOCATION:406 Clement St\, San Francisco\, CA
+URL:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-woods-tick
+ ets/14227044
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Free Opening Night: “I Am American” Migration Art Show (SF)
 DTSTART;TZID=America/Los_Angeles:20270108T190000
 DTEND;TZID=America/Los_Angeles:20270108T210000
-DTSTAMP:20261220T033114Z
+DTSTAMP:20261220T113526Z
 UID:funcheap-20270108-freeopeningnightiamameri
 CATEGORIES:free
 DESCRIPTION:https://sf.funcheap.com/free-opening-night-american-migration-
@@ -325,11 +291,31 @@ URL:https://sf.funcheap.com/free-opening-night-american-migration-art-show
  -sf/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Karaoke Tuesday
+DTSTART:20270113T050000Z
+DTEND:20270113T070000Z
+DTSTAMP:20261220T113526Z
+UID:rZ7HnEZ1AfFEC7
+CATEGORIES:concert,free
+DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
+ ods-tickets/14227384\nVenue: Neck of the Woods\nLocation: 406 Clement St\,
+  San Francisco\, CA\nPrice: Free\nGenres: Music\, Other\nCategories: conce
+ rt\, free\nSource: ticketmaster/music\n\nKaraoke Tuesday returns to Neck o
+ f the Woods SF! Every Tuesday night!Neck of the Woods 406 Clement St San F
+ rancisco\, CA 941188pmFREE21+ This event is 21 and over. Any ticket holder
+  unable to present valid identification indicating that they are at least 
+ 21 years of age will not be admitted to this event\, and will not be eligi
+ ble for a refund.
+LOCATION:406 Clement St\, San Francisco\, CA
+URL:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-woods-tick
+ ets/14227384
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Magic Lemonade Productions Presents Karlous Miller: Live Comedy Sp
  ecial Taping
 DTSTART:20270117T030000Z
 DTEND:20270117T050000Z
-DTSTAMP:20261220T033114Z
+DTSTAMP:20261220T113526Z
 UID:rZ7HnEZ1A47NCd
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/magic-lemonade-productions-pre
