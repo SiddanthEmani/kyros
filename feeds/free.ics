@@ -8,7 +8,7 @@ BEGIN:VEVENT
 SUMMARY:Karaoke Tuesday
 DTSTART:20261223T050000Z
 DTEND:20261223T070000Z
-DTSTAMP:20261220T113526Z
+DTSTAMP:20261220T164612Z
 UID:rZ7HnEZ1AfFEZ0
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
@@ -29,7 +29,7 @@ SUMMARY:Free Advance Screening Movie Tickets “Mr. Irrelevant” (Century
   20 / San Jose)
 DTSTART;TZID=America/Los_Angeles:20261225T190000
 DTEND;TZID=America/Los_Angeles:20261225T210000
-DTSTAMP:20261220T113526Z
+DTSTAMP:20261220T164612Z
 UID:funcheap-20261225-freeadvancescreeningmovi
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/free-advance-screening-movie-tickets-i
@@ -58,7 +58,7 @@ SUMMARY:Free “SF History Puzzle Hunt” at Rooftop Salesforce Park (Dec.
   26-30)
 DTSTART;TZID=America/Los_Angeles:20261226T190000
 DTEND;TZID=America/Los_Angeles:20261226T210000
-DTSTAMP:20261220T113526Z
+DTSTAMP:20261220T164612Z
 UID:funcheap-20261226-freesfhistorypuzzlehunta
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/free-sf-history-puzzle-hunt-rooftop-sa
@@ -89,7 +89,7 @@ SUMMARY:Free Night Walking Tour “From Asia to Europe”: Chinatown & Lit
  tle Italy (SF)
 DTSTART;TZID=America/Los_Angeles:20261227T180000
 DTEND;TZID=America/Los_Angeles:20261227T193000
-DTSTAMP:20261220T113526Z
+DTSTAMP:20261220T164612Z
 UID:funcheap-20261227-freenightwalkingtourfrom
 CATEGORIES:concert,free
 DESCRIPTION:https://sf.funcheap.com/free-night-walking-tour-asia-europe-ch
@@ -120,7 +120,7 @@ BEGIN:VEVENT
 SUMMARY:Karaoke Tuesday
 DTSTART:20261230T050000Z
 DTEND:20261230T070000Z
-DTSTAMP:20261220T113526Z
+DTSTAMP:20261220T164612Z
 UID:rZ7HnEZ1AfFE_0
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
@@ -140,7 +140,7 @@ BEGIN:VEVENT
 SUMMARY:(((folkYEAH!))) Presents - The Lemon Twigs w/ Tchotchke
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261220T113526Z
+DTSTAMP:20261220T164612Z
 UID:rZ7HnEZ1AfugbV
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/folkyeah-presents-the-moes-all
@@ -176,7 +176,7 @@ BEGIN:VEVENT
 SUMMARY:Paula West New Year's Eve Concert 7pm
 DTSTART:20270101T030000Z
 DTEND:20270101T050000Z
-DTSTAMP:20261220T113526Z
+DTSTAMP:20261220T164612Z
 UID:rZ7HnEZ1AfGKZ0
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/paula-west-new-years-eve-feins
@@ -212,7 +212,7 @@ BEGIN:VEVENT
 SUMMARY:San Francisco New Year’s Eve Fireworks at Midnight (2026/2027)
 DTSTART;TZID=America/Los_Angeles:20261231T235900
 DTEND;TZID=America/Los_Angeles:20270101T233000
-DTSTAMP:20261220T113526Z
+DTSTAMP:20261220T164612Z
 UID:funcheap-20261231-sanfrancisconewyearsevef
 CATEGORIES:community,free
 DESCRIPTION:https://sf.funcheap.com/san-francisco-new-years-eve-fireworks/
@@ -243,7 +243,7 @@ BEGIN:VEVENT
 SUMMARY:Karaoke Tuesday
 DTSTART:20270106T050000Z
 DTEND:20270106T070000Z
-DTSTAMP:20261220T113526Z
+DTSTAMP:20261220T164612Z
 UID:rZ7HnEZ1AfFEv7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
@@ -263,7 +263,7 @@ BEGIN:VEVENT
 SUMMARY:Free Opening Night: “I Am American” Migration Art Show (SF)
 DTSTART;TZID=America/Los_Angeles:20270108T190000
 DTEND;TZID=America/Los_Angeles:20270108T210000
-DTSTAMP:20261220T113526Z
+DTSTAMP:20261220T164612Z
 UID:funcheap-20270108-freeopeningnightiamameri
 CATEGORIES:free
 DESCRIPTION:https://sf.funcheap.com/free-opening-night-american-migration-
@@ -294,7 +294,7 @@ BEGIN:VEVENT
 SUMMARY:Karaoke Tuesday
 DTSTART:20270113T050000Z
 DTEND:20270113T070000Z
-DTSTAMP:20261220T113526Z
+DTSTAMP:20261220T164612Z
 UID:rZ7HnEZ1AfFEC7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
@@ -315,7 +315,7 @@ SUMMARY:Magic Lemonade Productions Presents Karlous Miller: Live Comedy Sp
  ecial Taping
 DTSTART:20270117T030000Z
 DTEND:20270117T050000Z
-DTSTAMP:20261220T113526Z
+DTSTAMP:20261220T164612Z
 UID:rZ7HnEZ1A47NCd
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/magic-lemonade-productions-pre
