@@ -8,7 +8,7 @@ BEGIN:VEVENT
 SUMMARY:29th Annual Dave Koz & Friends Christmas Tour 2026
 DTSTART:20261223T040000Z
 DTEND:20261223T060000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:G5vYZ_CnBCS6b
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/29th-annual-dave-koz-friends-chri
@@ -24,7 +24,7 @@ BEGIN:VEVENT
 SUMMARY:Karaoke Tuesday
 DTSTART:20261223T050000Z
 DTEND:20261223T070000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:rZ7HnEZ1AfFEZ0
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
@@ -44,7 +44,7 @@ BEGIN:VEVENT
 SUMMARY:Sunami
 DTSTART:20261227T023000Z
 DTEND:20261227T043000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:G5vYZ_4dBauT9
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/sunami-san-jose-california-12-26-
@@ -56,42 +56,10 @@ URL:https://www.ticketmaster.com/sunami-san-jose-california-12-26-2026/eve
  nt/1C006550FA24DFD7
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Free Night Walking Tour “From Asia to Europe”: Chinatown & Lit
- tle Italy (SF)
-DTSTART;TZID=America/Los_Angeles:20261227T180000
-DTEND;TZID=America/Los_Angeles:20261227T193000
-DTSTAMP:20261221T140802Z
-UID:funcheap-20261227-freenightwalkingtourfrom
-CATEGORIES:concert,free
-DESCRIPTION:https://sf.funcheap.com/free-night-walking-tour-asia-europe-ch
- inatown-italy-sf/\nLocation: san francisco\nPrice: Free\nCategories: conce
- rt\, free\nSource: funcheap/san-francisco\n\nSpend the last Sunday evening
-  of the year walking from Asia to Europe without leaving San Francisco. Fr
- ee SF Tour is back on Funcheap for a second\, and final\, night tour of 20
- 26: a 1.5-hour storytelling walk from Chinatown to Little Italy during the
-  holiday week. We meet at 6 pm at the Dragon Gate (Bush St at Grant Ave) a
- nd finish around 7:30 pm in North Beach. Along the way your guide tells th
- e story of two neighborhoods that grew up side by side\, from the old tong
- s and gambling alleyways of Chinatown to the Beat-era landmarks of North B
- each. Stops along the route Dragon Gate (meeting point) Old St. Mary’s P
- ark Bruce Lee mural The old tongs on Waverly Place Chinatown’s gambling 
- alleyways Jack Kerouac Alley City Lights Bookstore City Lights installatio
- n at Broadway and Columbus The Saloon Bank of America Golden Boy Pizza (fi
- nal stop) Good to know Sunday\, December 27\, 2026\, 6 pm to 7:30 pm Meet 
- at the Dragon Gate\, 500 Bush St at Grant Ave. Look for the guide with the
-  orange and white umbrella. The tour is in English. Pay what you wish – 
- you decide at the end. Please reserve a spot in advance on our website\, a
- nd dress warm for a December evening. Free SF Tour has been running walkin
- g
-LOCATION:san francisco
-URL:https://sf.funcheap.com/free-night-walking-tour-asia-europe-chinatown-
- italy-sf/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Karaoke Tuesday
 DTSTART:20261230T050000Z
 DTEND:20261230T070000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:rZ7HnEZ1AfFE_0
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
@@ -111,7 +79,7 @@ BEGIN:VEVENT
 SUMMARY:ILLENIUM (18+)
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:G5vYZ_Kj0LtB6
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -136,7 +104,7 @@ BEGIN:VEVENT
 SUMMARY:(((folkYEAH!))) Presents - The Lemon Twigs w/ Tchotchke
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:rZ7HnEZ1AfugbV
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/folkyeah-presents-the-moes-all
@@ -172,7 +140,7 @@ BEGIN:VEVENT
 SUMMARY:Paula West New Year's Eve Concert 7pm
 DTSTART:20270101T030000Z
 DTEND:20270101T050000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:rZ7HnEZ1AfGKZ0
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/paula-west-new-years-eve-feins
@@ -208,7 +176,7 @@ BEGIN:VEVENT
 SUMMARY:Above & Beyond NYE - Celebrating 40 Years of 1015 - Ages 21+
 DTSTART:20270101T040000Z
 DTEND:20270101T060000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:Z7r9jZ1AA7oJZ
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AA7oJZ\nVenue: 1015 
@@ -221,7 +189,7 @@ BEGIN:VEVENT
 SUMMARY:ILLENIUM (18+)
 DTSTART:20270101T040000Z
 DTEND:20270101T060000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:G5vYZ_KjPaQe2
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -247,7 +215,7 @@ BEGIN:VEVENT
 SUMMARY:Jamie XX - Ages 21+
 DTSTART:20270101T040000Z
 DTEND:20270101T060000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:Z7r9jZ1AAeboU
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAeboU\nVenue: Pier 
@@ -260,7 +228,7 @@ BEGIN:VEVENT
 SUMMARY:NEW YEAR'S EVE PARTY WITH THE IT'S GOOD TO BE HERE DJ CREW!!!
 DTSTART:20270101T050000Z
 DTEND:20270101T070000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:rZ7HnEZ1A4vt7d
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/new-years-eve-party-with-the-c
@@ -275,7 +243,7 @@ BEGIN:VEVENT
 SUMMARY:The Emo Night Tour
 DTSTART:20270101T050000Z
 DTEND:20270101T070000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:rZ7HnEZ1A4vPPS
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/the-emo-night-tour-the-ritz-ti
@@ -301,10 +269,10 @@ URL:https://www.ticketweb.com/event/the-emo-night-tour-the-ritz-tickets/15
  065973
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Moe's Alley's NYE Bash with Wooster!
+SUMMARY:Moe's Alley's NYE Bash with Wooster + Mr. Bounceman
 DTSTART:20270101T050000Z
 DTEND:20270101T070000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:rZ7HnEZ1AfGf_V
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/moes-alleys-nye-bash-with-moes
@@ -312,16 +280,17 @@ DESCRIPTION:https://www.ticketweb.com/event/moes-alleys-nye-bash-with-moes
  \, Santa Cruz\, CA\nPrice: $36\nGenres: Music\, R&B\, Funk\nCategories: co
  ncert\nSource: ticketmaster/music\n\nRing in the new year at Moe's Alley's
   NYE Bash with Wooster plus other goodies like a champagne toast\, drink s
- pecials\, photo booth and more! Dress to impress for this party! Thursday\
- , December 31\, 2026 Doors: 8pm // Show: 9pm $30 in advance // $35 day of 
- the show 21+ * No Refunds | All sales are final * Avoid scammers! Only pur
- chase tickets from moesalley.com or ticketweb.com * Tickets requested by e
- mail will be delivered 3 days prior to the event * Will Call tickets will 
- be available at the door on the day of the event ==== WOOSTER Wooster is a
-  party-ready blend of California reggae\, soul\, funk\, rock\, and Motown-
- style hooks. This event is 21 and over. Any ticket holder unable to presen
- t valid identification indicating that they are at least 21 years of age w
- ill not be admitted to this event\, and will not be eligible for a refund.
+ pecials\, photo booth and more! Dress to impress for this party! DJ Mr. Bo
+ unceman will be on the 1s and 2s keeping the party rockin'! Thursday\, Dec
+ ember 31\, 2026 Doors: 8pm // Show: 9pm $30 in advance // $35 day of the s
+ how 21+ * No Refunds | All sales are final * Avoid scammers! Only purchase
+  tickets from moesalley.com or ticketweb.com * Tickets requested by email 
+ will be delivered 3 days prior to the event * Will Call tickets will be av
+ ailable at the door on the day of the event ==== WOOSTER Wooster is a part
+ y-ready blend of California reggae\, soul\, funk\, rock\, and Motown-style
+  hooks. This event is 21 and over. Any ticket holder unable to present val
+ id identification indicating that they are at least 21 years of age will n
+ ot be admitted to this event\, and will not be eligible for a refund.
 LOCATION:1535 Commercial Way\, Santa Cruz\, CA
 URL:https://www.ticketweb.com/event/moes-alleys-nye-bash-with-moes-alley-t
  ickets/14314674
@@ -330,7 +299,7 @@ BEGIN:VEVENT
 SUMMARY:ILLENIUM (18+)
 DTSTART:20270102T040000Z
 DTEND:20270102T060000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:G5vYZ_KUqZNDV
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -355,7 +324,7 @@ BEGIN:VEVENT
 SUMMARY:Beltran - Ages 21+
 DTSTART:20270102T040000Z
 DTEND:20270102T060000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:Z7r9jZ1AAeb7P
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAeb7P\nVenue: Pier 
@@ -368,7 +337,7 @@ BEGIN:VEVENT
 SUMMARY:AYYBO - Ages 21+
 DTSTART:20270102T060000Z
 DTEND:20270102T080000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:Z7r9jZ1AA70__
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AA70__\nVenue: 1015 
@@ -381,7 +350,7 @@ BEGIN:VEVENT
 SUMMARY:Four Tet - Club Darc Season 2 NYE Week - Ages 21+
 DTSTART:20270103T040000Z
 DTEND:20270103T060000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:Z7r9jZ1AAAZ_N
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAAZ_N\nVenue: Pier 
@@ -394,7 +363,7 @@ BEGIN:VEVENT
 SUMMARY:Moe's Alley Presents: Big Sandy & His Fly-Rite Boys
 DTSTART:20270103T050000Z
 DTEND:20270103T070000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:rZ7HnEZ1A4731d
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/moes-alley-presents-big-sandy-
@@ -430,7 +399,7 @@ BEGIN:VEVENT
 SUMMARY:Karaoke Tuesday
 DTSTART:20270106T050000Z
 DTEND:20270106T070000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:rZ7HnEZ1AfFEv7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
@@ -450,7 +419,7 @@ BEGIN:VEVENT
 SUMMARY:Full Circle Boys - Day 1 Tour Experience
 DTSTART:20270109T033000Z
 DTEND:20270109T053000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:1ae0Z_pG_-ZZd5AG
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/full-circle-boys-brick-mortar-
@@ -465,7 +434,7 @@ BEGIN:VEVENT
 SUMMARY:Jodeci - 35th Anniversary Tour of Forever My Lady
 DTSTART:20270109T040000Z
 DTEND:20270109T060000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:G5vYZ_2QPRnJG
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/jodeci-35th-anniversary-tour-of-f
@@ -481,7 +450,7 @@ BEGIN:VEVENT
 SUMMARY:Love In The Club: 2000's Hip Hop & R&B Dance Party
 DTSTART:20270109T043000Z
 DTEND:20270109T063000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:rZ7HnEZ1A4v_4S
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/love-in-the-club-2000s-the-rit
@@ -499,7 +468,7 @@ BEGIN:VEVENT
 SUMMARY:Com Truise b2b Matthew Dear
 DTSTART:20270109T050000Z
 DTEND:20270109T070000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:rZ7HnEZ1Afa7x7
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/com-truise-b2b-matthew-dear-th
@@ -519,7 +488,7 @@ BEGIN:VEVENT
 SUMMARY:HOUSE OF HEAVY - Nu Metal + Metalcore DJ Night - Ages 18+
 DTSTART:20270109T050000Z
 DTEND:20270109T070000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:Z7r9jZ1AAkAqE
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAkAqE\nVenue: Corne
@@ -533,7 +502,7 @@ BEGIN:VEVENT
 SUMMARY:Moe's Alley Presents: The Westones + Floratura
 DTSTART:20270109T050000Z
 DTEND:20270109T070000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:rZ7HnEZ1AfGUAV
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/moes-alley-presents-the-weston
@@ -569,7 +538,7 @@ BEGIN:VEVENT
 SUMMARY:Dopethrone\, Conjurer\, Armed for Apocalypse\, DEMONSMOKE
 DTSTART:20270110T030000Z
 DTEND:20270110T050000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:rZ7HnEZ1AfuIjf
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/dopethrone-conjurer-armed-for-
@@ -586,7 +555,7 @@ SUMMARY:Afrobeats Nite Santa Cruz with La Familia SC\, DJ Monk Earl & DJ X
  XIIIHRS
 DTSTART:20270110T040000Z
 DTEND:20270110T060000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:rZ7HnEZ1A47kZS
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/afrobeats-nite-santa-cruz-with
@@ -604,10 +573,47 @@ URL:https://www.ticketweb.com/event/afrobeats-nite-santa-cruz-with-moes-al
  ley-tickets/15106033
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Sunday Brunch! Mimosas\, Motown\, & Top Shelf Classics January 10t
+ h Brunch in Anzu at 11:30 AM / Show at 12:45 PM
+DTSTART:20270110T193000Z
+DTEND:20270110T213000Z
+DTSTAMP:20261222T000005Z
+UID:rZ7HnEZ1AfGwCf
+CATEGORIES:concert,free
+DESCRIPTION:https://www.ticketweb.com/event/sunday-brunch-mimosas-motown-f
+ einsteins-at-the-nikko-tickets/14332394\nVenue: Feinstein's at The Nikko\n
+ Location: 222 Mason Street\, San Francisco\, CA\nPrice: Free\nGenres: Musi
+ c\, R&B\, Motown\nCategories: concert\, free\nSource: ticketmaster/music\n
+ \nSunday Brunch! Mimosas\, Motown\, & Top Shelf Classics Brunch [in ANZU] 
+ and Concert [in FEINSTEIN's] Sunday\, January 10\, 2027 The brunch for thi
+ s month will take place upstairs on the 2nd Floor in ANZU restaurant at 11
+ :30 am followed by the concert at 1:00 pm in the Feinstein's theater. Seat
+ s in the theater will be pre-assigned. Please contact Feinsteins@hotelnikk
+ osf.com with specific requests. Sunday brunch is about to get some serious
+  rhythm\, as Hotel Nikko\, located in the heart of Union Square\, presents
+  Mimosas & Motown: Sunday Brunch\, Live at the Nikko. Mimosas & Motown is 
+ a high-spirited Sunday celebration that combines the best meal of the week
+  and a thrilling Motown tribute concert from the Bay Area's acclaimed perf
+ ormance troupe\, Top Shelf Classics. Held on the 2nd Sunday of every month
+ \, seating begins at 11:30am for brunch with the concert starting at 1:00 
+ p.m.! Order your tickets to your preferred brunch seating time and your Mi
+ mosas & Motown experience begins! Your party will be taken to a table in t
+ he intimate Feinstein's showroom and invited to fill your plates at our co
+ mplete Sunday brunch buffet---including bottomless mimosas!---in Kanpai Lo
+ unge\, adjacent to the Feinstein's showroom. Before the performance begins
+ \, the showroom will be a lively jukebox of your favorite Motown hits\, At
+  the designated time\, the Top Shelf Classics performers will take to the 
+ stage with a live 50-minute tribute concert featuring your favorite Motown
+  hits! Tickets are $79 and all ages 
+LOCATION:222 Mason Street\, San Francisco\, CA
+URL:https://www.ticketweb.com/event/sunday-brunch-mimosas-motown-feinstein
+ s-at-the-nikko-tickets/14332394
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Karaoke Tuesday
 DTSTART:20270113T050000Z
 DTEND:20270113T070000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:rZ7HnEZ1AfFEC7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
@@ -627,7 +633,7 @@ BEGIN:VEVENT
 SUMMARY:The Briefs\, The Drowns\, Jonny Manak and the Depressives
 DTSTART:20270115T030000Z
 DTEND:20270115T050000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:rZ7HnEZ1Af8eJf
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/the-briefs-the-drowns-jonny-th
@@ -643,7 +649,7 @@ SUMMARY:(((folkYEAH!))) Presents: Sister Nancy & The Steady Rock Band w/ R
  eggae Angels
 DTSTART:20270115T040000Z
 DTEND:20270115T060000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:rZ7HnEZ1AfCdvV
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/folkyeah-presents-sister-nancy
@@ -679,7 +685,7 @@ BEGIN:VEVENT
 SUMMARY:Book of Love
 DTSTART:20270116T043000Z
 DTEND:20270116T063000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:Z7r9jZ1A70Iuy
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1A70Iuy\nVenue: The C
@@ -692,7 +698,7 @@ BEGIN:VEVENT
 SUMMARY:The TRL Party: The Ultimate 2000's Throwback Party
 DTSTART:20270116T043000Z
 DTEND:20270116T063000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:rZ7HnEZ1A4vy-K
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/the-trl-party-the-ultimate-the
@@ -710,7 +716,7 @@ BEGIN:VEVENT
 SUMMARY:Red NOT Chili Peppers
 DTSTART:20270117T030000Z
 DTEND:20270117T050000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:rZ7HnEZ1Afuf37
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/red-not-chili-peppers-the-ritz
@@ -726,7 +732,7 @@ SUMMARY:Magic Lemonade Productions Presents Karlous Miller: Live Comedy Sp
  ecial Taping
 DTSTART:20270117T030000Z
 DTEND:20270117T050000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:rZ7HnEZ1A47NCd
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/magic-lemonade-productions-pre
@@ -759,7 +765,7 @@ BEGIN:VEVENT
 SUMMARY:Book of Love
 DTSTART:20270117T040000Z
 DTEND:20270117T060000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:Z7r9jZ1A70Mo_
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1A70Mo_\nVenue: The C
@@ -767,5 +773,25 @@ DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1A70Mo_\nVenue: The C
   Dance/Electronic\nCategories: edm\nSource: ticketmaster/music
 LOCATION:777 Valencia Street\, San Francisco\, CA
 URL:https://www.ticketmaster.com/event/Z7r9jZ1A70Mo_
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Karaoke Tuesday
+DTSTART:20270120T050000Z
+DTEND:20270120T070000Z
+DTSTAMP:20261222T000005Z
+UID:rZ7HnEZ1AfFEZf
+CATEGORIES:concert,free
+DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
+ ods-tickets/14227014\nVenue: Neck of the Woods\nLocation: 406 Clement St\,
+  San Francisco\, CA\nPrice: Free\nGenres: Music\, Other\nCategories: conce
+ rt\, free\nSource: ticketmaster/music\n\nKaraoke Tuesday returns to Neck o
+ f the Woods SF! Every Tuesday night!Neck of the Woods 406 Clement St San F
+ rancisco\, CA 941188pmFREE21+ This event is 21 and over. Any ticket holder
+  unable to present valid identification indicating that they are at least 
+ 21 years of age will not be admitted to this event\, and will not be eligi
+ ble for a refund.
+LOCATION:406 Clement St\, San Francisco\, CA
+URL:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-woods-tick
+ ets/14227014
 END:VEVENT
 END:VCALENDAR

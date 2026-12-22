@@ -8,7 +8,7 @@ BEGIN:VEVENT
 SUMMARY:Karaoke Tuesday
 DTSTART:20261223T050000Z
 DTEND:20261223T070000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:rZ7HnEZ1AfFEZ0
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
@@ -25,102 +25,10 @@ URL:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-woods-tick
  ets/14227024
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Free Advance Screening Movie Tickets “Mr. Irrelevant” (Century
-  20 / San Jose)
-DTSTART;TZID=America/Los_Angeles:20261225T190000
-DTEND;TZID=America/Los_Angeles:20261225T210000
-DTSTAMP:20261221T140802Z
-UID:funcheap-20261225-freeadvancescreeningmovi
-CATEGORIES:community,free
-DESCRIPTION:https://sf.funcheap.com/free-advance-screening-movie-tickets-i
- rrelevant-century-20-san-jose/\nLocation: san jose\nPrice: Free\nCategorie
- s: community\, free\nSource: funcheap/san-jose\n\nYou’re invited to an a
- dvance screening of the new film\, MR. IRRELEVANT. The movie opens in thea
- ters on December 25\, but you can see the film for free at an advance scre
- ening in the area. Click the link below to download your advance screening
-  passes. Passes to this screening are free. It is recommended that you arr
- ive early as seating is not guaranteed and on a first come\, first serve b
- asis. Link to passes: https://gofobo.com/MRiSFFUNCHEAP If you haven’t se
- en the trailer for MR. IRRELEVANT you can watch it here: https://www.youtu
- be.com/watch?v=cwVE1qf6Ixs Mr. Irrelevant is an upcoming American biograph
- ical sports drama film about John Tuggle \, who was drafted by the New Yor
- k Giants as the final selection of the 1983 NFL draft . The film is direct
- ed by Jonathan Levine and written by Nick Santora . David Corenswet stars 
- as Tuggle\, alongside Isabel May and Michael Shannon . Mr. Irrelevant is s
- cheduled to be released by Paramount Pictures in the United States on Dece
- mber 25\, 2026.
-LOCATION:san jose
-URL:https://sf.funcheap.com/free-advance-screening-movie-tickets-irrelevan
- t-century-20-san-jose/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Free “SF History Puzzle Hunt” at Rooftop Salesforce Park (Dec.
-  26-30)
-DTSTART;TZID=America/Los_Angeles:20261226T190000
-DTEND;TZID=America/Los_Angeles:20261226T210000
-DTSTAMP:20261221T140802Z
-UID:funcheap-20261226-freesfhistorypuzzlehunta
-CATEGORIES:community,free
-DESCRIPTION:https://sf.funcheap.com/free-sf-history-puzzle-hunt-rooftop-sa
- lesforce-park-dec-2630/\nLocation: san francisco\nPrice: Free\nCategories:
-  community\, free\nSource: funcheap/san-francisco\n\nWho’s the woman on 
- top of the Union Square memorial pillar? How did a model ship collection a
- nd a heiress’ turf war found one of the city’s museums? What’s the r
- eal shoreline of San Francisco? This winter\, join us for Skyline Sprint\,
-  a short puzzle hunt taking you from landmark to landmark. Solve riddles a
- bout the strange stories behind these buildings\, and how icons that seem 
- to stand alone have the strangest links. San Francisco has seen cults\, wo
- rld’s fairs and great disasters – we’ll give you that with a side of
-  society scandal\, crime and the many oddballs this city’s seen over the
-  century. 26th December\, 11:30AM: Kick-off at the Salesforce Park Meet up
-  fellow nerds\, join up in new teams and get the first couple of clues ear
- lier than everyone else. Complete the hunt asynchronously! Complete the hu
- nt on your own time\, over the next couple of days. Bring your own team\, 
- or make friends at the kick-off event. 30th December\, 4PM: Wrap-up at the
-  Salesforce Park See how you did\, learn the answers\, share your whacky a
- dventures. To sign up\, show up to the kick off\, and/or complete the form
-  here: https://forms.gle/ufwQvSvn3d5YPPwL8
-LOCATION:san francisco
-URL:https://sf.funcheap.com/free-sf-history-puzzle-hunt-rooftop-salesforce
- -park-dec-2630/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Free Night Walking Tour “From Asia to Europe”: Chinatown & Lit
- tle Italy (SF)
-DTSTART;TZID=America/Los_Angeles:20261227T180000
-DTEND;TZID=America/Los_Angeles:20261227T193000
-DTSTAMP:20261221T140802Z
-UID:funcheap-20261227-freenightwalkingtourfrom
-CATEGORIES:concert,free
-DESCRIPTION:https://sf.funcheap.com/free-night-walking-tour-asia-europe-ch
- inatown-italy-sf/\nLocation: san francisco\nPrice: Free\nCategories: conce
- rt\, free\nSource: funcheap/san-francisco\n\nSpend the last Sunday evening
-  of the year walking from Asia to Europe without leaving San Francisco. Fr
- ee SF Tour is back on Funcheap for a second\, and final\, night tour of 20
- 26: a 1.5-hour storytelling walk from Chinatown to Little Italy during the
-  holiday week. We meet at 6 pm at the Dragon Gate (Bush St at Grant Ave) a
- nd finish around 7:30 pm in North Beach. Along the way your guide tells th
- e story of two neighborhoods that grew up side by side\, from the old tong
- s and gambling alleyways of Chinatown to the Beat-era landmarks of North B
- each. Stops along the route Dragon Gate (meeting point) Old St. Mary’s P
- ark Bruce Lee mural The old tongs on Waverly Place Chinatown’s gambling 
- alleyways Jack Kerouac Alley City Lights Bookstore City Lights installatio
- n at Broadway and Columbus The Saloon Bank of America Golden Boy Pizza (fi
- nal stop) Good to know Sunday\, December 27\, 2026\, 6 pm to 7:30 pm Meet 
- at the Dragon Gate\, 500 Bush St at Grant Ave. Look for the guide with the
-  orange and white umbrella. The tour is in English. Pay what you wish – 
- you decide at the end. Please reserve a spot in advance on our website\, a
- nd dress warm for a December evening. Free SF Tour has been running walkin
- g
-LOCATION:san francisco
-URL:https://sf.funcheap.com/free-night-walking-tour-asia-europe-chinatown-
- italy-sf/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Karaoke Tuesday
 DTSTART:20261230T050000Z
 DTEND:20261230T070000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:rZ7HnEZ1AfFE_0
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
@@ -140,7 +48,7 @@ BEGIN:VEVENT
 SUMMARY:(((folkYEAH!))) Presents - The Lemon Twigs w/ Tchotchke
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:rZ7HnEZ1AfugbV
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/folkyeah-presents-the-moes-all
@@ -176,7 +84,7 @@ BEGIN:VEVENT
 SUMMARY:Paula West New Year's Eve Concert 7pm
 DTSTART:20270101T030000Z
 DTEND:20270101T050000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:rZ7HnEZ1AfGKZ0
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/paula-west-new-years-eve-feins
@@ -209,41 +117,10 @@ URL:https://www.ticketweb.com/event/paula-west-new-years-eve-feinsteins-at
  -the-nikko-tickets/14313024
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:San Francisco New Year’s Eve Fireworks at Midnight (2026/2027)
-DTSTART;TZID=America/Los_Angeles:20261231T235900
-DTEND;TZID=America/Los_Angeles:20270101T233000
-DTSTAMP:20261221T140802Z
-UID:funcheap-20261231-sanfrancisconewyearsevef
-CATEGORIES:community,free
-DESCRIPTION:https://sf.funcheap.com/san-francisco-new-years-eve-fireworks/
- \nVenue: The fireworks typically launch from barges located 1\,000 feet ou
- t in the bay\, ju\nPrice: Free\nCategories: community\, free\nSource: func
- heap/south-bay\n\nRing in 2027 with San Francisco’s annual fireworks sho
- w over the Bay. The big fireworks show will take place at midnight this ye
- ar (December 31\, 2026) on New Year’s Eve 2026/2027 . Say goodbye to 202
- 6 and ring in the 2027 new year with 200\,000 fellow bundled-up San Franci
- scans for an annual tradition as the city once again hosts a free waterfro
- nt midnight fireworks show on New Year’s Eve. San Francisco New Year’s
-  Eve Fireworks Thursday\, December 31\, 2026 | 11:59 pm Embarcadero from M
- ission to Folsom FREE Arrive by 11:30 pm and head south of the Ferry Build
- ing along the Embarcadero for the best view. Fireworks kick off right at t
- he stroke of midnight. The info below is from past years\, but this is wha
- t typically happens at SF’s NYE fireworks. We will update this post as s
- oon as we have the confirmed details. Best SF Fireworks Viewing Location: 
- The fireworks typically launch from barges located 1\,000 feet out in the 
- bay\, just south of the Ferry Building near Pier 14 (Mission Street and Th
- e Embarcadero) \, so the best viewing spots will be south of the Ferry Bui
- lding along the Embarcadero between Mission and Folsom Street . Please not
- e that standing in front of the Ferry Building will
-LOCATION:The fireworks typically launch from barges located 1\,000 feet ou
- t in the bay\, ju
-URL:https://sf.funcheap.com/san-francisco-new-years-eve-fireworks/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Karaoke Tuesday
 DTSTART:20270106T050000Z
 DTEND:20270106T070000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:rZ7HnEZ1AfFEv7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
@@ -260,41 +137,47 @@ URL:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-woods-tick
  ets/14227044
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Free Opening Night: “I Am American” Migration Art Show (SF)
-DTSTART;TZID=America/Los_Angeles:20270108T190000
-DTEND;TZID=America/Los_Angeles:20270108T210000
-DTSTAMP:20261221T140802Z
-UID:funcheap-20270108-freeopeningnightiamameri
-CATEGORIES:free
-DESCRIPTION:https://sf.funcheap.com/free-opening-night-american-migration-
- art-show-sf/\nLocation: san francisco\nPrice: Free\nCategories: free\nSour
- ce: funcheap/san-francisco\n\nIn collaboration with The Center for Gender 
- & Refugee Studies\, I am American: Migration\, Refuge\, and the Making of 
- Belonging is an exhibition bringing together artists whose practices exami
- ne migration as an ongoing condition that shapes identities\, landscapes\,
-  histories\, and collective futures. On view at Southern Exposure January 
- 8 – February 6\, 2027. Working across painting\, installation\, sculptur
- e\, archival research\, craft\, performance\, and public intervention\, th
- e artists investigate how movement across geographic\, political\, cultura
- l\, and psychological borders transforms both people and places.Their work
-  challenges official histories and fixed definitions of nationhood\, offer
- ing alternative narratives rooted in lived experience\, memory\, and cultu
- ral resilience. Together\, the artists consider migration and refuge as bo
- th creative and political forces—forces that unsettle dominant narrative
- s while generating new forms of connection\, empathy\, and belonging. Plea
- se join CGRS and SoEx for the Opening Reception to experience the exhibiti
- on and get to know the artists and collaborators. Southern Exposure 3030 2
- 0th Street\, San Francisco January 9th\, 2027 6:00 PM–8:00 PM RSVP Here:
-  bi
-LOCATION:san francisco
-URL:https://sf.funcheap.com/free-opening-night-american-migration-art-show
- -sf/
+SUMMARY:Sunday Brunch! Mimosas\, Motown\, & Top Shelf Classics January 10t
+ h Brunch in Anzu at 11:30 AM / Show at 12:45 PM
+DTSTART:20270110T193000Z
+DTEND:20270110T213000Z
+DTSTAMP:20261222T000005Z
+UID:rZ7HnEZ1AfGwCf
+CATEGORIES:concert,free
+DESCRIPTION:https://www.ticketweb.com/event/sunday-brunch-mimosas-motown-f
+ einsteins-at-the-nikko-tickets/14332394\nVenue: Feinstein's at The Nikko\n
+ Location: 222 Mason Street\, San Francisco\, CA\nPrice: Free\nGenres: Musi
+ c\, R&B\, Motown\nCategories: concert\, free\nSource: ticketmaster/music\n
+ \nSunday Brunch! Mimosas\, Motown\, & Top Shelf Classics Brunch [in ANZU] 
+ and Concert [in FEINSTEIN's] Sunday\, January 10\, 2027 The brunch for thi
+ s month will take place upstairs on the 2nd Floor in ANZU restaurant at 11
+ :30 am followed by the concert at 1:00 pm in the Feinstein's theater. Seat
+ s in the theater will be pre-assigned. Please contact Feinsteins@hotelnikk
+ osf.com with specific requests. Sunday brunch is about to get some serious
+  rhythm\, as Hotel Nikko\, located in the heart of Union Square\, presents
+  Mimosas & Motown: Sunday Brunch\, Live at the Nikko. Mimosas & Motown is 
+ a high-spirited Sunday celebration that combines the best meal of the week
+  and a thrilling Motown tribute concert from the Bay Area's acclaimed perf
+ ormance troupe\, Top Shelf Classics. Held on the 2nd Sunday of every month
+ \, seating begins at 11:30am for brunch with the concert starting at 1:00 
+ p.m.! Order your tickets to your preferred brunch seating time and your Mi
+ mosas & Motown experience begins! Your party will be taken to a table in t
+ he intimate Feinstein's showroom and invited to fill your plates at our co
+ mplete Sunday brunch buffet---including bottomless mimosas!---in Kanpai Lo
+ unge\, adjacent to the Feinstein's showroom. Before the performance begins
+ \, the showroom will be a lively jukebox of your favorite Motown hits\, At
+  the designated time\, the Top Shelf Classics performers will take to the 
+ stage with a live 50-minute tribute concert featuring your favorite Motown
+  hits! Tickets are $79 and all ages 
+LOCATION:222 Mason Street\, San Francisco\, CA
+URL:https://www.ticketweb.com/event/sunday-brunch-mimosas-motown-feinstein
+ s-at-the-nikko-tickets/14332394
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Karaoke Tuesday
 DTSTART:20270113T050000Z
 DTEND:20270113T070000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:rZ7HnEZ1AfFEC7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
@@ -315,7 +198,7 @@ SUMMARY:Magic Lemonade Productions Presents Karlous Miller: Live Comedy Sp
  ecial Taping
 DTSTART:20270117T030000Z
 DTEND:20270117T050000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:rZ7HnEZ1A47NCd
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/magic-lemonade-productions-pre
@@ -343,5 +226,25 @@ DESCRIPTION:https://www.ticketweb.com/event/magic-lemonade-productions-pre
 LOCATION:1025 Columbus Avenue\, San Francisco\, CA
 URL:https://www.ticketweb.com/event/magic-lemonade-productions-presents-ka
  rlous-bimbos-365-club-tickets/15123383
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Karaoke Tuesday
+DTSTART:20270120T050000Z
+DTEND:20270120T070000Z
+DTSTAMP:20261222T000005Z
+UID:rZ7HnEZ1AfFEZf
+CATEGORIES:concert,free
+DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
+ ods-tickets/14227014\nVenue: Neck of the Woods\nLocation: 406 Clement St\,
+  San Francisco\, CA\nPrice: Free\nGenres: Music\, Other\nCategories: conce
+ rt\, free\nSource: ticketmaster/music\n\nKaraoke Tuesday returns to Neck o
+ f the Woods SF! Every Tuesday night!Neck of the Woods 406 Clement St San F
+ rancisco\, CA 941188pmFREE21+ This event is 21 and over. Any ticket holder
+  unable to present valid identification indicating that they are at least 
+ 21 years of age will not be admitted to this event\, and will not be eligi
+ ble for a refund.
+LOCATION:406 Clement St\, San Francisco\, CA
+URL:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-woods-tick
+ ets/14227014
 END:VEVENT
 END:VCALENDAR

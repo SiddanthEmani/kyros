@@ -8,7 +8,7 @@ BEGIN:VEVENT
 SUMMARY:Degrees of Freedom: Embodied AI Builders Night @ Mission Robotics
 DTSTART:20261222T020000Z
 DTEND:20261222T050000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:evt-Lx5sFsxC7cBSG3i
 CATEGORIES:ai
 DESCRIPTION:https://lu.ma/mission-915y\nLocation: San Francisco\, CA\nHost
@@ -21,7 +21,7 @@ SUMMARY:Retro Gaming with Voice AI: Build your own interactive fiction gam
  e
 DTSTART:20270107T020000Z
 DTEND:20270107T050000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:evt-IRbFscCVHyIBmXz
 CATEGORIES:ai
 DESCRIPTION:https://lu.ma/r2wpqpe0\nLocation: 505 Howard St\, San Francisc
@@ -31,11 +31,23 @@ LOCATION:505 Howard St\, San Francisco\, CA 94105\, USA
 URL:https://lu.ma/r2wpqpe0
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:DIY Bracelet & Stress Ball Night for Women in AI
+DTSTART:20270108T020000Z
+DTEND:20270108T040000Z
+DTSTAMP:20261222T000005Z
+UID:evt-l8Tr7ROO8qOHXTx
+CATEGORIES:ai
+DESCRIPTION:https://lu.ma/emergent-3009\nLocation: San Francisco\, CA\nHos
+ t: Emergent\nCategories: ai\nSource: luma-html/san-francisco
+LOCATION:San Francisco\, CA
+URL:https://lu.ma/emergent-3009
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:The AI Digital Health Stack @ JPM: Hosted by Mito\, Asteroid\, Kno
  wtex & Junction
 DTSTART:20270112T010000Z
 DTEND:20270112T050000Z
-DTSTAMP:20261221T140802Z
+DTSTAMP:20261222T000005Z
 UID:evt-NBI0Pr0jL5EmqDN
 CATEGORIES:ai
 DESCRIPTION:https://lu.ma/jpmhealth2027\nLocation: House of AI\, 40 Boardm
@@ -43,18 +55,5 @@ DESCRIPTION:https://lu.ma/jpmhealth2027\nLocation: House of AI\, 40 Boardm
  es: ai\nSource: luma-html/san-francisco
 LOCATION:House of AI\, 40 Boardman Pl\, San Francisco\, CA 94103\, USA
 URL:https://lu.ma/jpmhealth2027
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Longitude Labs AI × Drug Discovery Happy Hour
-DTSTART:20270113T013000Z
-DTEND:20270113T033000Z
-DTSTAMP:20261221T140802Z
-UID:evt-7rwgMOlJz1wJ0SW
-CATEGORIES:ai
-DESCRIPTION:https://lu.ma/4acfxl8l\nLocation: Soma Eats\, 186 2nd St\, San
-  Francisco\, CA 94105\, USA\nHost: Personal\nCategories: ai\nSource: luma-
- html/san-francisco
-LOCATION:Soma Eats\, 186 2nd St\, San Francisco\, CA 94105\, USA
-URL:https://lu.ma/4acfxl8l
 END:VEVENT
 END:VCALENDAR
