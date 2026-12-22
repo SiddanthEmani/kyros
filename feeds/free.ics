@@ -8,7 +8,7 @@ BEGIN:VEVENT
 SUMMARY:Karaoke Tuesday
 DTSTART:20261223T050000Z
 DTEND:20261223T070000Z
-DTSTAMP:20261222T063005Z
+DTSTAMP:20261222T184316Z
 UID:rZ7HnEZ1AfFEZ0
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
@@ -28,7 +28,7 @@ BEGIN:VEVENT
 SUMMARY:Karaoke Tuesday
 DTSTART:20261230T050000Z
 DTEND:20261230T070000Z
-DTSTAMP:20261222T063005Z
+DTSTAMP:20261222T184316Z
 UID:rZ7HnEZ1AfFE_0
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
@@ -48,7 +48,7 @@ BEGIN:VEVENT
 SUMMARY:(((folkYEAH!))) Presents - The Lemon Twigs w/ Tchotchke
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261222T063005Z
+DTSTAMP:20261222T184316Z
 UID:rZ7HnEZ1AfugbV
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/folkyeah-presents-the-moes-all
@@ -84,7 +84,7 @@ BEGIN:VEVENT
 SUMMARY:Paula West New Year's Eve Concert 7pm
 DTSTART:20270101T030000Z
 DTEND:20270101T050000Z
-DTSTAMP:20261222T063005Z
+DTSTAMP:20261222T184316Z
 UID:rZ7HnEZ1AfGKZ0
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/paula-west-new-years-eve-feins
@@ -117,10 +117,34 @@ URL:https://www.ticketweb.com/event/paula-west-new-years-eve-feinsteins-at
  -the-nikko-tickets/14313024
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:New Year's Eve with Tainted Love
+DTSTART:20270101T050000Z
+DTEND:20270101T070000Z
+DTSTAMP:20261222T184316Z
+UID:rZ7HnEZ1AfCkGV
+CATEGORIES:concert,free
+DESCRIPTION:https://www.ticketweb.com/event/new-years-eve-with-tainted-bim
+ bos-365-club-tickets/14386334\nVenue: Bimbo's 365 Club\nLocation: 1025 Col
+ umbus Avenue\, San Francisco\, CA\nPrice: Free\nGenres: Music\, Rock\, Pop
+ \, Rock & Roll\, Dance/Electronic\nCategories: concert\, free\nSource: tic
+ ketmaster/music\n\nPlease join us for a very special New Year's Eve with T
+ ainted Love plus Harold Ray and East Side Dynamite with DJ Omar in the Con
+ tinental Lounge and appearances by Dolphina\, the Girl in the Fishbowl! Ti
+ cket price includes traditional midnight balloon drop\, hats\, party favor
+ s\, and a complimentary glass of champagne! Cocktail Attire / Black Tie Op
+ tional So Dress Up! Come Early! And see you there! This event is 21 and ov
+ er. Any ticket holder unable to present valid identification indicating th
+ at they are at least 21 years of age will not be admitted to this event\, 
+ and will not be eligible for a refund.
+LOCATION:1025 Columbus Avenue\, San Francisco\, CA
+URL:https://www.ticketweb.com/event/new-years-eve-with-tainted-bimbos-365-
+ club-tickets/14386334
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Karaoke Tuesday
 DTSTART:20270106T050000Z
 DTEND:20270106T070000Z
-DTSTAMP:20261222T063005Z
+DTSTAMP:20261222T184316Z
 UID:rZ7HnEZ1AfFEv7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
@@ -141,7 +165,7 @@ SUMMARY:Sunday Brunch! Mimosas\, Motown\, & Top Shelf Classics January 10t
  h Brunch in Anzu at 11:30 AM / Show at 12:45 PM
 DTSTART:20270110T193000Z
 DTEND:20270110T213000Z
-DTSTAMP:20261222T063005Z
+DTSTAMP:20261222T184316Z
 UID:rZ7HnEZ1AfGwCf
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/sunday-brunch-mimosas-motown-f
@@ -177,7 +201,7 @@ BEGIN:VEVENT
 SUMMARY:Karaoke Tuesday
 DTSTART:20270113T050000Z
 DTEND:20270113T070000Z
-DTSTAMP:20261222T063005Z
+DTSTAMP:20261222T184316Z
 UID:rZ7HnEZ1AfFEC7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
@@ -198,7 +222,7 @@ SUMMARY:Magic Lemonade Productions Presents Karlous Miller: Live Comedy Sp
  ecial Taping
 DTSTART:20270117T030000Z
 DTEND:20270117T050000Z
-DTSTAMP:20261222T063005Z
+DTSTAMP:20261222T184316Z
 UID:rZ7HnEZ1A47NCd
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/magic-lemonade-productions-pre
@@ -231,7 +255,7 @@ BEGIN:VEVENT
 SUMMARY:Karaoke Tuesday
 DTSTART:20270120T050000Z
 DTEND:20270120T070000Z
-DTSTAMP:20261222T063005Z
+DTSTAMP:20261222T184316Z
 UID:rZ7HnEZ1AfFEZf
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
