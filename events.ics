@@ -8,7 +8,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] Sunami
 DTSTART:20261227T023000Z
 DTEND:20261227T043000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:G5vYZ_4dBauT9
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/sunami-san-jose-california-12-26-
@@ -20,10 +20,24 @@ URL:https://www.ticketmaster.com/sunami-san-jose-california-12-26-2026/eve
  nt/1C006550FA24DFD7
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[Bay] handcrafting your video game: from physical art to digital w
+ orlds
+DTSTART:20261229T010000Z
+DTEND:20261229T030000Z
+DTSTAMP:20261224T222722Z
+UID:evt-USWIVnn6EKZmLS6
+CATEGORIES:community
+DESCRIPTION:https://lu.ma/themade-7dc9\nLocation: 921 Washington St\, Oakl
+ and\, CA 94607\, USA\nHost: the MADE (museum of art and digital entertainm
+ ent)\nCategories: community\nSource: luma-html/san-francisco
+LOCATION:921 Washington St\, Oakland\, CA 94607\, USA
+URL:https://lu.ma/themade-7dc9
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[Live/Free] Karaoke Tuesday
 DTSTART:20261230T050000Z
 DTEND:20261230T070000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:rZ7HnEZ1AfFE_0
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
@@ -43,7 +57,7 @@ BEGIN:VEVENT
 SUMMARY:[EDM] ILLENIUM (18+)
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:G5vYZ_Kj0LtB6
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -65,47 +79,10 @@ URL:https://www.ticketmaster.com/illenium-18-san-francisco-california-12-3
  0-2026/event/1C006537247E9E87
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Live/Free] (((folkYEAH!))) Presents - The Lemon Twigs w/ Tchotchk
- e
-DTSTART:20261231T040000Z
-DTEND:20261231T060000Z
-DTSTAMP:20261224T131043Z
-UID:rZ7HnEZ1AfugbV
-CATEGORIES:concert,free
-DESCRIPTION:https://www.ticketweb.com/event/folkyeah-presents-the-moes-all
- ey-tickets/14375634\nVenue: Moe's Alley\nLocation: 1535 Commercial Way\, S
- anta Cruz\, CA\nPrice: Free\nGenres: Music\, Alternative\, Alternative Roc
- k\nCategories: concert\, free\nSource: ticketmaster/music\n\n(((folkYEAH!)
- )) Presents The Lemon Twigs with special guests Tchotchke! Wednesday\, Dec
- ember 30\, 2026 Doors: 7pm // Show: 8pm $32 in advance // $36 day of the s
- how 21+ * Tickets on sale Friday\, Oct. 16th at 9am PT * * No Refunds | Al
- l sales are final * Avoid scams! Only purchase tickets from moesalley.com 
- or ticketweb.com * Tickets requested by email will be delivered 3 days pri
- or to the event * Will Call tickets will be available at the door on the d
- ay of the event ==== THE LEMON TWIGS The New York City rock band fronted b
- y brothers Brian and Michael D'Addario\, have been steadily capturing atte
- ntion with their unique blend of youthful energy and seasoned songwriting.
-  Drawing on nearly a decade of experience since their debut as teenagers\,
-  they combine rock\, California harmony\, power pop and baroque pop into a
-  distinctive\, joyously inventive sound. Their work is marked by intricate
-  arrangements\, multilayered harmonies\, and adventurous instrumentation -
- -- all self-produced in their Brooklyn studio. The brothers craft songs th
- at balance escapist pop with moments of introspection\, seamlessly shiftin
- g between styles while communicating their ideas with emotional resonance\
- , setting them apart in modem rock music TCHOTCHKE Like Pop Rocks hitting 
- the tongue\, New York's Tchotchke is classic candy-coated rock'n'roll. Swe
- et on the outside but filled with surprises once properly ingested\, the t
- hree-piece have been winning over audiences with their Rundgren-tinged sou
- nd and masterful harm
-LOCATION:1535 Commercial Way\, Santa Cruz\, CA
-URL:https://www.ticketweb.com/event/folkyeah-presents-the-moes-alley-ticke
- ts/14375634
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[Live/Free] Paula West New Year's Eve Concert 7pm
 DTSTART:20270101T030000Z
 DTEND:20270101T050000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:rZ7HnEZ1AfGKZ0
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/paula-west-new-years-eve-feins
@@ -141,7 +118,7 @@ BEGIN:VEVENT
 SUMMARY:[EDM] Above & Beyond NYE - Celebrating 40 Years of 1015 - Ages 21+
 DTSTART:20270101T040000Z
 DTEND:20270101T060000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:Z7r9jZ1AA7oJZ
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AA7oJZ\nVenue: 1015 
@@ -154,7 +131,7 @@ BEGIN:VEVENT
 SUMMARY:[EDM] ILLENIUM (18+)
 DTSTART:20270101T040000Z
 DTEND:20270101T060000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:G5vYZ_KjPaQe2
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -181,7 +158,7 @@ SUMMARY:[EDM] NEW YEAR'S EVE PARTY WITH THE IT'S GOOD TO BE HERE DJ CREW!!
  !
 DTSTART:20270101T050000Z
 DTEND:20270101T070000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:rZ7HnEZ1A4vt7d
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/new-years-eve-party-with-the-c
@@ -196,7 +173,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] The Emo Night Tour
 DTSTART:20270101T050000Z
 DTEND:20270101T070000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:rZ7HnEZ1A4vPPS
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/the-emo-night-tour-the-ritz-ti
@@ -225,7 +202,7 @@ BEGIN:VEVENT
 SUMMARY:[Live/Free] New Year's Eve with Tainted Love
 DTSTART:20270101T050000Z
 DTEND:20270101T070000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:rZ7HnEZ1AfCkGV
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/new-years-eve-with-tainted-bim
@@ -249,7 +226,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] Moe's Alley's NYE Bash with Wooster + Mr. Bounceman
 DTSTART:20270101T050000Z
 DTEND:20270101T070000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:rZ7HnEZ1AfGf_V
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/moes-alleys-nye-bash-with-moes
@@ -276,7 +253,7 @@ BEGIN:VEVENT
 SUMMARY:[EDM] ILLENIUM (18+)
 DTSTART:20270102T040000Z
 DTEND:20270102T060000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:G5vYZ_KUqZNDV
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -301,7 +278,7 @@ BEGIN:VEVENT
 SUMMARY:[EDM] AYYBO - Ages 21+
 DTSTART:20270102T060000Z
 DTEND:20270102T080000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:Z7r9jZ1AA70__
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AA70__\nVenue: 1015 
@@ -314,7 +291,7 @@ BEGIN:VEVENT
 SUMMARY:[EDM] Four Tet - Club Darc Season 2 NYE Week - Ages 21+
 DTSTART:20270103T040000Z
 DTEND:20270103T060000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:Z7r9jZ1AAAZ_N
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAAZ_N\nVenue: Pier 
@@ -328,7 +305,7 @@ SUMMARY:[Live] Moe's Alley Presents: Big Sandy & His Fly-Rite Boys w/ El B
  rick
 DTSTART:20270103T050000Z
 DTEND:20270103T070000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:rZ7HnEZ1A4731d
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/moes-alley-presents-big-sandy-
@@ -364,7 +341,7 @@ BEGIN:VEVENT
 SUMMARY:[Bay] tinker nights ⟡ hardware hacking & playful experimentation
 DTSTART:20270104T010000Z
 DTEND:20270104T040000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:evt-AMxtBRDiAHg46dV
 CATEGORIES:community
 DESCRIPTION:https://lu.ma/2fuw2vph\nLocation: Museum of Art and Digital En
@@ -379,7 +356,7 @@ BEGIN:VEVENT
 SUMMARY:[Live/Free] Karaoke Tuesday
 DTSTART:20270106T050000Z
 DTEND:20270106T070000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:rZ7HnEZ1AfFEv7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
@@ -400,7 +377,7 @@ SUMMARY:[AI] Retro Gaming with Voice AI: Build your own interactive fictio
  n game
 DTSTART:20270107T020000Z
 DTEND:20270107T050000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:evt-IRbFscCVHyIBmXz
 CATEGORIES:ai
 DESCRIPTION:https://lu.ma/r2wpqpe0\nLocation: 505 Howard St\, San Francisc
@@ -413,7 +390,7 @@ BEGIN:VEVENT
 SUMMARY:[Bay] NEW YEAR NOODLE HIKE!
 DTSTART:20270107T023000Z
 DTEND:20270107T050000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:evt-tSa63IKBHkJo3UF
 CATEGORIES:community
 DESCRIPTION:https://lu.ma/3dlsp821\nLocation: Milpitas\, CA\nHost: Persona
@@ -425,7 +402,7 @@ BEGIN:VEVENT
 SUMMARY:[AI] DIY Bracelet & Stress Ball Night for Women in AI
 DTSTART:20270108T020000Z
 DTEND:20270108T040000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:evt-l8Tr7ROO8qOHXTx
 CATEGORIES:ai
 DESCRIPTION:https://lu.ma/emergent-3009\nLocation: San Francisco\, CA\nHos
@@ -437,7 +414,7 @@ BEGIN:VEVENT
 SUMMARY:[EDM] Full Circle Boys - Day 1 Tour Experience
 DTSTART:20270109T033000Z
 DTEND:20270109T053000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:1ae0Z_pG_-ZZd5AG
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/full-circle-boys-brick-mortar-
@@ -452,7 +429,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] Jodeci - 35th Anniversary Tour of Forever My Lady
 DTSTART:20270109T040000Z
 DTEND:20270109T060000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:G5vYZ_2QPRnJG
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/jodeci-35th-anniversary-tour-of-f
@@ -468,7 +445,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] Love In The Club: 2000's Hip Hop & R&B Dance Party
 DTSTART:20270109T043000Z
 DTEND:20270109T063000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:rZ7HnEZ1A4v_4S
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/love-in-the-club-2000s-the-rit
@@ -486,7 +463,7 @@ BEGIN:VEVENT
 SUMMARY:[EDM] Com Truise b2b Matthew Dear
 DTSTART:20270109T050000Z
 DTEND:20270109T070000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:rZ7HnEZ1Afa7x7
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/com-truise-b2b-matthew-dear-th
@@ -506,7 +483,7 @@ BEGIN:VEVENT
 SUMMARY:[EDM] HOUSE OF HEAVY - Nu Metal + Metalcore DJ Night - Ages 18+
 DTSTART:20270109T050000Z
 DTEND:20270109T070000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:Z7r9jZ1AAkAqE
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAkAqE\nVenue: Corne
@@ -520,7 +497,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] Moe's Alley Presents: The Westones + Floratura
 DTSTART:20270109T050000Z
 DTEND:20270109T070000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:rZ7HnEZ1AfGUAV
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/moes-alley-presents-the-weston
@@ -556,7 +533,7 @@ BEGIN:VEVENT
 SUMMARY:[Bay] Mission Control Hackathon
 DTSTART:20270109T180000Z
 DTEND:20270110T010000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:evt-0A5NEDC6uU24lao
 CATEGORIES:community
 DESCRIPTION:https://lu.ma/z93jj7oa\nLocation: San Francisco\, CA\nHost: Sp
@@ -568,7 +545,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] Dopethrone\, Conjurer\, Armed for Apocalypse\, DEMONSMOKE
 DTSTART:20270110T030000Z
 DTEND:20270110T050000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:rZ7HnEZ1AfuIjf
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/dopethrone-conjurer-armed-for-
@@ -585,7 +562,7 @@ SUMMARY:[EDM] Afrobeats Nite Santa Cruz with La Familia SC\, DJ Monk Earl
  & DJ XXIIIHRS
 DTSTART:20270110T040000Z
 DTEND:20270110T060000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:rZ7HnEZ1A47kZS
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/afrobeats-nite-santa-cruz-with
@@ -606,7 +583,7 @@ BEGIN:VEVENT
 SUMMARY:[Bay] SF Pre-JPM Networking Run | Bio-Health Athletic Club
 DTSTART:20270110T180000Z
 DTEND:20270110T193000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:evt-eSDqT69LmhuhIu1
 CATEGORIES:community
 DESCRIPTION:https://lu.ma/zmq82xok\nLocation: Cupid's Span\, The Embarcade
@@ -621,7 +598,7 @@ SUMMARY:[Live/Free] Sunday Brunch! Mimosas\, Motown\, & Top Shelf Classics
   January 10th Brunch in Anzu at 11:30 AM / Show at 12:45 PM
 DTSTART:20270110T193000Z
 DTEND:20270110T213000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:rZ7HnEZ1AfGwCf
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/sunday-brunch-mimosas-motown-f
@@ -658,7 +635,7 @@ SUMMARY:[AI] The AI Digital Health Stack @ JPM: Hosted by Mito\, Asteroid\
  , Knowtex & Junction
 DTSTART:20270112T010000Z
 DTEND:20270112T050000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:evt-NBI0Pr0jL5EmqDN
 CATEGORIES:ai
 DESCRIPTION:https://lu.ma/jpmhealth2027\nLocation: House of AI\, 40 Boardm
@@ -672,7 +649,7 @@ SUMMARY:[Bay] Meetup Featuring Paul Klein (Browserbase) & David Crawshaw (
  exe)
 DTSTART:20270112T020000Z
 DTEND:20270112T050000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:evt-2b9EdLNdohrLw2s
 CATEGORIES:community
 DESCRIPTION:https://lu.ma/exe-8qza\nLocation: San Francisco\, CA\nHost: ex
@@ -684,7 +661,7 @@ BEGIN:VEVENT
 SUMMARY:[AI] Longitude Labs AI × Drug Discovery Happy Hour
 DTSTART:20270113T013000Z
 DTEND:20270113T033000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:evt-7rwgMOlJz1wJ0SW
 CATEGORIES:ai
 DESCRIPTION:https://lu.ma/4acfxl8l\nLocation: San Francisco\, CA\nHost: Pe
@@ -696,7 +673,7 @@ BEGIN:VEVENT
 SUMMARY:[Live/Free] Karaoke Tuesday
 DTSTART:20270113T050000Z
 DTEND:20270113T070000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:rZ7HnEZ1AfFEC7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
@@ -716,7 +693,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] The Briefs\, The Drowns\, Jonny Manak and the Depressives
 DTSTART:20270115T030000Z
 DTEND:20270115T050000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:rZ7HnEZ1Af8eJf
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/the-briefs-the-drowns-jonny-th
@@ -732,7 +709,7 @@ SUMMARY:[Live] (((folkYEAH!))) Presents: Sister Nancy & The Steady Rock Ba
  nd w/ Reggae Angels
 DTSTART:20270115T040000Z
 DTEND:20270115T060000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:rZ7HnEZ1AfCdvV
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/folkyeah-presents-sister-nancy
@@ -768,7 +745,7 @@ BEGIN:VEVENT
 SUMMARY:[EDM] Book of Love
 DTSTART:20270116T043000Z
 DTEND:20270116T063000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:Z7r9jZ1A70Iuy
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1A70Iuy\nVenue: The C
@@ -781,7 +758,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] The TRL Party: The Ultimate 2000's Throwback Party
 DTSTART:20270116T043000Z
 DTEND:20270116T063000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:rZ7HnEZ1A4vy-K
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/the-trl-party-the-ultimate-the
@@ -799,7 +776,7 @@ BEGIN:VEVENT
 SUMMARY:[Live] Red NOT Chili Peppers
 DTSTART:20270117T030000Z
 DTEND:20270117T050000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:rZ7HnEZ1Afuf37
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/red-not-chili-peppers-the-ritz
@@ -815,7 +792,7 @@ SUMMARY:[Live/Free] Magic Lemonade Productions Presents Karlous Miller: Li
  ve Comedy Special Taping
 DTSTART:20270117T030000Z
 DTEND:20270117T050000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:rZ7HnEZ1A47NCd
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/magic-lemonade-productions-pre
@@ -848,7 +825,7 @@ BEGIN:VEVENT
 SUMMARY:[EDM] Book of Love
 DTSTART:20270117T040000Z
 DTEND:20270117T060000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:Z7r9jZ1A70Mo_
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1A70Mo_\nVenue: The C
@@ -858,10 +835,46 @@ LOCATION:777 Valencia Street\, San Francisco\, CA
 URL:https://www.ticketmaster.com/event/Z7r9jZ1A70Mo_
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[Live] Moe's Alley Presents: The Untouchables w/ Monkey
+DTSTART:20270117T050000Z
+DTEND:20270117T070000Z
+DTSTAMP:20261224T222722Z
+UID:rZ7HnEZ1Afoku0
+CATEGORIES:concert
+DESCRIPTION:https://www.ticketweb.com/event/moes-alley-presents-the-untouc
+ hables-moes-alley-tickets/14446364\nVenue: Moe's Alley\nLocation: 1535 Com
+ mercial Way\, Santa Cruz\, CA\nPrice: $30\nGenres: Music\, Rock\, Pop\, Al
+ ternative\, Ska\nCategories: concert\nSource: ticketmaster/music\n\nMoe's 
+ Alley presents ska legends The Untouchables with special guests Monkey! Sa
+ turday\, July 16\, 2027 Doors: 8pm // Show: 9pm $25 in advance // $30 day 
+ of the show 21+ * No Refunds | All sales are final * Avoid scams! Only pur
+ chase tickets from moesalley.com or ticketweb.com * Tickets requested by e
+ mail will be delivered 3 days prior to the event * Will Call tickets will 
+ be available at the door on the day of the event ==== THE UNTOUCHABLES The
+  Untouchables are a pioneering mod band from Los Angeles\, widely recogniz
+ ed as one of the first American groups to influence the ska movement in th
+ e early 1980s. Blending elements of soul\, ska\, rock\, and R&B\, their mu
+ lticultural lineup and electrifying live shows helped shape a unique sound
+  that resonated across generations. Founding members Clyde Grimes\, Jerry 
+ Miller\, and Chuck Askerneese led the band to cult status with hits like \
+ , "rdquo" -> Free Yourself\," \, "rdquo" -> I Spy for the FBI\," \, "rdquo
+ " -> What's Gone Wrong\," and \, "rdquo" -> Wild Child." Today\, Chuck Ask
+ erneese leads a lineup of veteran musicians from the American ska and punk
+  scenes\, continuing to headline shows\, play festivals\, and honor the le
+ gacy of one of the most influential bands in American ska history. MONKEY 
+ MONKEY is a 5 piece high-energy organ driven\, Ska/Reggae group from the S
+ F Bay Area. Their intense live shows and rock-steady rhythms not only get 
+ the crowds dancing\, it has won them several awards\, like the prestigious
+  California Music Award! MONKEY has 4
+LOCATION:1535 Commercial Way\, Santa Cruz\, CA
+URL:https://www.ticketweb.com/event/moes-alley-presents-the-untouchables-m
+ oes-alley-tickets/14446364
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[Live/Free] Karaoke Tuesday
 DTSTART:20270120T050000Z
 DTEND:20270120T070000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:rZ7HnEZ1AfFEZf
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
@@ -882,7 +895,7 @@ SUMMARY:[Bay] Alan Cumming: Uncut\nAlan Cumming: Uncut\nAlan Cumming: Uncu
  t\nAlan Cumming: Uncut
 DTSTART:20270123T033000Z
 DTEND:20270123T053000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:Z7r9jZ1AA7O7A
 CATEGORIES:community
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AA7O7A\nVenue: Curra
@@ -895,7 +908,7 @@ BEGIN:VEVENT
 SUMMARY:[Bay] Conan O'Brien And The Vigodas
 DTSTART:20270123T040000Z
 DTEND:20270123T060000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:G5vYZ_bTlEKlo
 CATEGORIES:community
 DESCRIPTION:https://www.ticketmaster.com/conan-obrien-and-the-vigodas-san-
@@ -916,7 +929,7 @@ BEGIN:VEVENT
 SUMMARY:[EDM] Dumb Nathan Fielder Rave
 DTSTART:20270123T050000Z
 DTEND:20270123T070000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:rZ7HnEZ1Afod87
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/dumb-nathan-fielder-rave-the-r
@@ -934,7 +947,7 @@ BEGIN:VEVENT
 SUMMARY:[EDM] Swimming Paul (18 and Over)
 DTSTART:20270123T050000Z
 DTEND:20270123T070000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:Z7r9jZ1AA7b-k
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AA7b-k\nVenue: The R

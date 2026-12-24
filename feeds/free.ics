@@ -8,7 +8,7 @@ BEGIN:VEVENT
 SUMMARY:Karaoke Tuesday
 DTSTART:20261230T050000Z
 DTEND:20261230T070000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:rZ7HnEZ1AfFE_0
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
@@ -25,46 +25,10 @@ URL:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-woods-tick
  ets/14227664
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:(((folkYEAH!))) Presents - The Lemon Twigs w/ Tchotchke
-DTSTART:20261231T040000Z
-DTEND:20261231T060000Z
-DTSTAMP:20261224T131043Z
-UID:rZ7HnEZ1AfugbV
-CATEGORIES:concert,free
-DESCRIPTION:https://www.ticketweb.com/event/folkyeah-presents-the-moes-all
- ey-tickets/14375634\nVenue: Moe's Alley\nLocation: 1535 Commercial Way\, S
- anta Cruz\, CA\nPrice: Free\nGenres: Music\, Alternative\, Alternative Roc
- k\nCategories: concert\, free\nSource: ticketmaster/music\n\n(((folkYEAH!)
- )) Presents The Lemon Twigs with special guests Tchotchke! Wednesday\, Dec
- ember 30\, 2026 Doors: 7pm // Show: 8pm $32 in advance // $36 day of the s
- how 21+ * Tickets on sale Friday\, Oct. 16th at 9am PT * * No Refunds | Al
- l sales are final * Avoid scams! Only purchase tickets from moesalley.com 
- or ticketweb.com * Tickets requested by email will be delivered 3 days pri
- or to the event * Will Call tickets will be available at the door on the d
- ay of the event ==== THE LEMON TWIGS The New York City rock band fronted b
- y brothers Brian and Michael D'Addario\, have been steadily capturing atte
- ntion with their unique blend of youthful energy and seasoned songwriting.
-  Drawing on nearly a decade of experience since their debut as teenagers\,
-  they combine rock\, California harmony\, power pop and baroque pop into a
-  distinctive\, joyously inventive sound. Their work is marked by intricate
-  arrangements\, multilayered harmonies\, and adventurous instrumentation -
- -- all self-produced in their Brooklyn studio. The brothers craft songs th
- at balance escapist pop with moments of introspection\, seamlessly shiftin
- g between styles while communicating their ideas with emotional resonance\
- , setting them apart in modem rock music TCHOTCHKE Like Pop Rocks hitting 
- the tongue\, New York's Tchotchke is classic candy-coated rock'n'roll. Swe
- et on the outside but filled with surprises once properly ingested\, the t
- hree-piece have been winning over audiences with their Rundgren-tinged sou
- nd and masterful harm
-LOCATION:1535 Commercial Way\, Santa Cruz\, CA
-URL:https://www.ticketweb.com/event/folkyeah-presents-the-moes-alley-ticke
- ts/14375634
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Paula West New Year's Eve Concert 7pm
 DTSTART:20270101T030000Z
 DTEND:20270101T050000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:rZ7HnEZ1AfGKZ0
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/paula-west-new-years-eve-feins
@@ -100,7 +64,7 @@ BEGIN:VEVENT
 SUMMARY:New Year's Eve with Tainted Love
 DTSTART:20270101T050000Z
 DTEND:20270101T070000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:rZ7HnEZ1AfCkGV
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/new-years-eve-with-tainted-bim
@@ -124,7 +88,7 @@ BEGIN:VEVENT
 SUMMARY:Karaoke Tuesday
 DTSTART:20270106T050000Z
 DTEND:20270106T070000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:rZ7HnEZ1AfFEv7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
@@ -145,7 +109,7 @@ SUMMARY:Sunday Brunch! Mimosas\, Motown\, & Top Shelf Classics January 10t
  h Brunch in Anzu at 11:30 AM / Show at 12:45 PM
 DTSTART:20270110T193000Z
 DTEND:20270110T213000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:rZ7HnEZ1AfGwCf
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/sunday-brunch-mimosas-motown-f
@@ -181,7 +145,7 @@ BEGIN:VEVENT
 SUMMARY:Karaoke Tuesday
 DTSTART:20270113T050000Z
 DTEND:20270113T070000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:rZ7HnEZ1AfFEC7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
@@ -202,7 +166,7 @@ SUMMARY:Magic Lemonade Productions Presents Karlous Miller: Live Comedy Sp
  ecial Taping
 DTSTART:20270117T030000Z
 DTEND:20270117T050000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:rZ7HnEZ1A47NCd
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/magic-lemonade-productions-pre
@@ -235,7 +199,7 @@ BEGIN:VEVENT
 SUMMARY:Karaoke Tuesday
 DTSTART:20270120T050000Z
 DTEND:20270120T070000Z
-DTSTAMP:20261224T131043Z
+DTSTAMP:20261224T222722Z
 UID:rZ7HnEZ1AfFEZf
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
