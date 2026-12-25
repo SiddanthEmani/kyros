@@ -8,7 +8,7 @@ BEGIN:VEVENT
 SUMMARY:ILLENIUM (18+)
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261225T042950Z
+DTSTAMP:20261225T130018Z
 UID:G5vYZ_Kj0LtB6
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -33,7 +33,7 @@ BEGIN:VEVENT
 SUMMARY:Above & Beyond NYE - Celebrating 40 Years of 1015 - Ages 21+
 DTSTART:20270101T040000Z
 DTEND:20270101T060000Z
-DTSTAMP:20261225T042950Z
+DTSTAMP:20261225T130018Z
 UID:Z7r9jZ1AA7oJZ
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AA7oJZ\nVenue: 1015 
@@ -46,7 +46,7 @@ BEGIN:VEVENT
 SUMMARY:ILLENIUM (18+)
 DTSTART:20270101T040000Z
 DTEND:20270101T060000Z
-DTSTAMP:20261225T042950Z
+DTSTAMP:20261225T130018Z
 UID:G5vYZ_KjPaQe2
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -72,7 +72,7 @@ BEGIN:VEVENT
 SUMMARY:NEW YEAR'S EVE PARTY WITH THE IT'S GOOD TO BE HERE DJ CREW!!!
 DTSTART:20270101T050000Z
 DTEND:20270101T070000Z
-DTSTAMP:20261225T042950Z
+DTSTAMP:20261225T130018Z
 UID:rZ7HnEZ1A4vt7d
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/new-years-eve-party-with-the-c
@@ -87,7 +87,7 @@ BEGIN:VEVENT
 SUMMARY:ILLENIUM (18+)
 DTSTART:20270102T040000Z
 DTEND:20270102T060000Z
-DTSTAMP:20261225T042950Z
+DTSTAMP:20261225T130018Z
 UID:G5vYZ_KUqZNDV
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -112,7 +112,7 @@ BEGIN:VEVENT
 SUMMARY:AYYBO - Ages 21+
 DTSTART:20270102T060000Z
 DTEND:20270102T080000Z
-DTSTAMP:20261225T042950Z
+DTSTAMP:20261225T130018Z
 UID:Z7r9jZ1AA70__
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AA70__\nVenue: 1015 
@@ -122,23 +122,10 @@ LOCATION:1015 Folsom Street\, San Francisco\, CA
 URL:https://www.ticketmaster.com/event/Z7r9jZ1AA70__
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Four Tet - Club Darc Season 2 NYE Week - Ages 21+
-DTSTART:20270103T040000Z
-DTEND:20270103T060000Z
-DTSTAMP:20261225T042950Z
-UID:Z7r9jZ1AAAZ_N
-CATEGORIES:edm
-DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAAZ_N\nVenue: Pier 
- 48\nLocation: Pier 48\, Shed A\, San Francisco\, CA\nGenres: Music\, Dance
- /Electronic\, Club Dance\nCategories: edm\nSource: ticketmaster/music
-LOCATION:Pier 48\, Shed A\, San Francisco\, CA
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAZ_N
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Com Truise b2b Matthew Dear
 DTSTART:20270109T050000Z
 DTEND:20270109T070000Z
-DTSTAMP:20261225T042950Z
+DTSTAMP:20261225T130018Z
 UID:rZ7HnEZ1Afa7x7
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/com-truise-b2b-matthew-dear-th
@@ -159,7 +146,7 @@ SUMMARY:Afrobeats Nite Santa Cruz with La Familia SC\, DJ Monk Earl & DJ X
  XIIIHRS
 DTSTART:20270110T040000Z
 DTEND:20270110T060000Z
-DTSTAMP:20261225T042950Z
+DTSTAMP:20261225T130018Z
 UID:rZ7HnEZ1A47kZS
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/afrobeats-nite-santa-cruz-with
@@ -180,7 +167,7 @@ BEGIN:VEVENT
 SUMMARY:Book of Love
 DTSTART:20270116T043000Z
 DTEND:20270116T063000Z
-DTSTAMP:20261225T042950Z
+DTSTAMP:20261225T130018Z
 UID:Z7r9jZ1A70Iuy
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1A70Iuy\nVenue: The C
@@ -193,7 +180,7 @@ BEGIN:VEVENT
 SUMMARY:Book of Love
 DTSTART:20270117T040000Z
 DTEND:20270117T060000Z
-DTSTAMP:20261225T042950Z
+DTSTAMP:20261225T130018Z
 UID:Z7r9jZ1A70Mo_
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1A70Mo_\nVenue: The C
@@ -206,7 +193,7 @@ BEGIN:VEVENT
 SUMMARY:Dumb Nathan Fielder Rave
 DTSTART:20270123T050000Z
 DTEND:20270123T070000Z
-DTSTAMP:20261225T042950Z
+DTSTAMP:20261225T130018Z
 UID:rZ7HnEZ1Afod87
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/dumb-nathan-fielder-rave-the-r
@@ -224,7 +211,7 @@ BEGIN:VEVENT
 SUMMARY:Swimming Paul (18 and Over)
 DTSTART:20270123T050000Z
 DTEND:20270123T070000Z
-DTSTAMP:20261225T042950Z
+DTSTAMP:20261225T130018Z
 UID:Z7r9jZ1AA7b-k
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AA7b-k\nVenue: The R
@@ -237,7 +224,7 @@ BEGIN:VEVENT
 SUMMARY:Tape B (18+)
 DTSTART:20270124T023000Z
 DTEND:20270124T043000Z
-DTSTAMP:20261225T042950Z
+DTSTAMP:20261225T130018Z
 UID:G5vYZ_491aPae
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/tape-b-18-san-francisco-californi
@@ -266,7 +253,7 @@ BEGIN:VEVENT
 SUMMARY:Paco Versailles: The Azúcar Tour 2027
 DTSTART:20270124T040000Z
 DTEND:20270124T060000Z
-DTSTAMP:20261225T042950Z
+DTSTAMP:20261225T130018Z
 UID:G5vYZ_KxWsAtF
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/paco-versailles-the-azucar-tour-2
@@ -278,5 +265,37 @@ DESCRIPTION:https://www.ticketmaster.com/paco-versailles-the-azucar-tour-2
 LOCATION:1805 Geary Boulevard\, San Francisco\, CA
 URL:https://www.ticketmaster.com/paco-versailles-the-azucar-tour-2027-san-
  francisco-california-01-23-2027/event/1C006538BDC45A48
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:House Party Rave
+DTSTART:20270124T050000Z
+DTEND:20270124T070000Z
+DTSTAMP:20261225T130018Z
+UID:G5vYZ_pqyRdco
+CATEGORIES:edm
+DESCRIPTION:https://www.ticketmaster.com/house-party-rave-san-francisco-ca
+ lifornia-01-23-2027/event/1C00656779BC3B51\nVenue: August Hall\nLocation: 
+ 420 Mason St\, San Francisco\, CA\nGenres: Music\, Dance/Electronic\, Amap
+ iano\nHost: LIVE NATION MUSIC\nCategories: edm\nSource: ticketmaster/music
+ \n\nParty with hundreds of your closest friends at House Party. The chaos 
+ and thrill of a 2010s rager. Louder\, sweatier\, and no neighbors to shut 
+ it down. 2010s pop and EDM anthems\, bloghouse\, your skinniest jeans\, an
+ d the kind of night that feels like it?s happening in a thousand blurry ph
+ otos. The soundtrack? LMFAO\, Skrillex\, Justice\, Swedish House Mafia\, P
+ assion Pit\, Rihanna\, MGMT + more. The soundtrack of nights you wish you 
+ could remember. (Or maybe forget.) Shutter shades. Neon bracelets. Disposa
+ ble cameras. A little reckless\, but never forced. This isn?t nostalgia. T
+ his is muscle memory. Unfortunately\, the Event Organizer has had to cance
+ l your event. You don't need to do a thing. We'll issue a refund to the [o
+ riginal method of payment](https://help.ticketmaster.com/hc/en-us/articles
+ /9614074869009) used at time of purchase\, as soon as funds are received f
+ rom the Event Organizer. It should appear on your account within 14-21 day
+ s. Please Note: If the tickets were transferred to you\, the refund will g
+ o to the fan who originally purchased the tickets from Ticketmaster. Pleas
+ e see our [Purchase Policy](https://help.ticketmaster.com/hc/en-us/article
+ s/10465798887953-Purchase-Policy) for more information.
+LOCATION:420 Mason St\, San Francisco\, CA
+URL:https://www.ticketmaster.com/house-party-rave-san-francisco-california
+ -01-23-2027/event/1C00656779BC3B51
 END:VEVENT
 END:VCALENDAR
