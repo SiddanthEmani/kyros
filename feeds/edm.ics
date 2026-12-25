@@ -8,7 +8,7 @@ BEGIN:VEVENT
 SUMMARY:ILLENIUM (18+)
 DTSTART:20261231T040000Z
 DTEND:20261231T060000Z
-DTSTAMP:20261224T222722Z
+DTSTAMP:20261225T042950Z
 UID:G5vYZ_Kj0LtB6
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -33,7 +33,7 @@ BEGIN:VEVENT
 SUMMARY:Above & Beyond NYE - Celebrating 40 Years of 1015 - Ages 21+
 DTSTART:20270101T040000Z
 DTEND:20270101T060000Z
-DTSTAMP:20261224T222722Z
+DTSTAMP:20261225T042950Z
 UID:Z7r9jZ1AA7oJZ
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AA7oJZ\nVenue: 1015 
@@ -46,7 +46,7 @@ BEGIN:VEVENT
 SUMMARY:ILLENIUM (18+)
 DTSTART:20270101T040000Z
 DTEND:20270101T060000Z
-DTSTAMP:20261224T222722Z
+DTSTAMP:20261225T042950Z
 UID:G5vYZ_KjPaQe2
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -72,7 +72,7 @@ BEGIN:VEVENT
 SUMMARY:NEW YEAR'S EVE PARTY WITH THE IT'S GOOD TO BE HERE DJ CREW!!!
 DTSTART:20270101T050000Z
 DTEND:20270101T070000Z
-DTSTAMP:20261224T222722Z
+DTSTAMP:20261225T042950Z
 UID:rZ7HnEZ1A4vt7d
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/new-years-eve-party-with-the-c
@@ -87,7 +87,7 @@ BEGIN:VEVENT
 SUMMARY:ILLENIUM (18+)
 DTSTART:20270102T040000Z
 DTEND:20270102T060000Z
-DTSTAMP:20261224T222722Z
+DTSTAMP:20261225T042950Z
 UID:G5vYZ_KUqZNDV
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -112,7 +112,7 @@ BEGIN:VEVENT
 SUMMARY:AYYBO - Ages 21+
 DTSTART:20270102T060000Z
 DTEND:20270102T080000Z
-DTSTAMP:20261224T222722Z
+DTSTAMP:20261225T042950Z
 UID:Z7r9jZ1AA70__
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AA70__\nVenue: 1015 
@@ -125,7 +125,7 @@ BEGIN:VEVENT
 SUMMARY:Four Tet - Club Darc Season 2 NYE Week - Ages 21+
 DTSTART:20270103T040000Z
 DTEND:20270103T060000Z
-DTSTAMP:20261224T222722Z
+DTSTAMP:20261225T042950Z
 UID:Z7r9jZ1AAAZ_N
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAAZ_N\nVenue: Pier 
@@ -135,25 +135,10 @@ LOCATION:Pier 48\, Shed A\, San Francisco\, CA
 URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAZ_N
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Full Circle Boys - Day 1 Tour Experience
-DTSTART:20270109T033000Z
-DTEND:20270109T053000Z
-DTSTAMP:20261224T222722Z
-UID:1ae0Z_pG_-ZZd5AG
-CATEGORIES:edm
-DESCRIPTION:https://www.ticketweb.com/event/full-circle-boys-brick-mortar-
- music-hall-tickets/14418944?REFERRAL_ID=tmfeed\nVenue: Brick & Mortar Musi
- c Hall\nLocation: 1710 Mission Street\, San Francisco\, CA\nGenres: Music\
- , Pop\, Electro Pop\nCategories: edm\nSource: ticketmaster/music
-LOCATION:1710 Mission Street\, San Francisco\, CA
-URL:https://www.ticketweb.com/event/full-circle-boys-brick-mortar-music-ha
- ll-tickets/14418944?REFERRAL_ID=tmfeed
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Com Truise b2b Matthew Dear
 DTSTART:20270109T050000Z
 DTEND:20270109T070000Z
-DTSTAMP:20261224T222722Z
+DTSTAMP:20261225T042950Z
 UID:rZ7HnEZ1Afa7x7
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/com-truise-b2b-matthew-dear-th
@@ -170,25 +155,11 @@ URL:https://www.ticketweb.com/event/com-truise-b2b-matthew-dear-the-indepe
  ndent-tickets/14244884
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:HOUSE OF HEAVY - Nu Metal + Metalcore DJ Night - Ages 18+
-DTSTART:20270109T050000Z
-DTEND:20270109T070000Z
-DTSTAMP:20261224T222722Z
-UID:Z7r9jZ1AAkAqE
-CATEGORIES:edm
-DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAkAqE\nVenue: Corne
- rstone - CA\nLocation: 2367 Shattuck Ave\, Berkeley\, CA 94704\, Berkeley\
- , CA\nGenres: Music\, Dance/Electronic\nCategories: edm\nSource: ticketmas
- ter/music
-LOCATION:2367 Shattuck Ave\, Berkeley\, CA 94704\, Berkeley\, CA
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAkAqE
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Afrobeats Nite Santa Cruz with La Familia SC\, DJ Monk Earl & DJ X
  XIIIHRS
 DTSTART:20270110T040000Z
 DTEND:20270110T060000Z
-DTSTAMP:20261224T222722Z
+DTSTAMP:20261225T042950Z
 UID:rZ7HnEZ1A47kZS
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/afrobeats-nite-santa-cruz-with
@@ -209,7 +180,7 @@ BEGIN:VEVENT
 SUMMARY:Book of Love
 DTSTART:20270116T043000Z
 DTEND:20270116T063000Z
-DTSTAMP:20261224T222722Z
+DTSTAMP:20261225T042950Z
 UID:Z7r9jZ1A70Iuy
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1A70Iuy\nVenue: The C
@@ -222,7 +193,7 @@ BEGIN:VEVENT
 SUMMARY:Book of Love
 DTSTART:20270117T040000Z
 DTEND:20270117T060000Z
-DTSTAMP:20261224T222722Z
+DTSTAMP:20261225T042950Z
 UID:Z7r9jZ1A70Mo_
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1A70Mo_\nVenue: The C
@@ -235,7 +206,7 @@ BEGIN:VEVENT
 SUMMARY:Dumb Nathan Fielder Rave
 DTSTART:20270123T050000Z
 DTEND:20270123T070000Z
-DTSTAMP:20261224T222722Z
+DTSTAMP:20261225T042950Z
 UID:rZ7HnEZ1Afod87
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/dumb-nathan-fielder-rave-the-r
@@ -253,7 +224,7 @@ BEGIN:VEVENT
 SUMMARY:Swimming Paul (18 and Over)
 DTSTART:20270123T050000Z
 DTEND:20270123T070000Z
-DTSTAMP:20261224T222722Z
+DTSTAMP:20261225T042950Z
 UID:Z7r9jZ1AA7b-k
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AA7b-k\nVenue: The R
@@ -261,5 +232,51 @@ DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AA7b-k\nVenue: The R
  : Music\, Dance/Electronic\nCategories: edm\nSource: ticketmaster/music
 LOCATION:1290 Sutter Street\, San Francisco\, CA
 URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7b-k
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tape B (18+)
+DTSTART:20270124T023000Z
+DTEND:20270124T043000Z
+DTSTAMP:20261225T042950Z
+UID:G5vYZ_491aPae
+CATEGORIES:edm
+DESCRIPTION:https://www.ticketmaster.com/tape-b-18-san-francisco-californi
+ a-01-23-2027/event/1C006555CA265242\nVenue: Bill Graham Civic Auditorium\n
+ Location: 99 Grove Street\, San Francisco\, CA\nGenres: Music\, Dance/Elec
+ tronic\, Amapiano\nHost: ANOTHER PLANET\nCategories: edm\nSource: ticketma
+ ster/music\n\nTHIS SHOW IS 18+ ONLY. A physical drivers license or passpor
+ t will be required for entry. Do not bring a photo or digital copy. Please
+  be sure to select the lowest available price level first. There are a lim
+ ited number of tickets available at each price level. All price levels pro
+ vide the same concert experience. All tickets for this show are general ad
+ mission\, standing on floor level or seated upstairs on a first come\, fir
+ st serve basis. THIS SHOW IS 18+ ONLY. A physical drivers license or passp
+ ort will be required for entry. Do not bring a photo or digital copy. Plea
+ se be sure to select the lowest available price level first. There are a l
+ imited number of tickets available at each price level. All price levels p
+ rovide the same concert experience. All tickets for this show are general 
+ admission\, standing on floor level or seated upstairs on a first come\, f
+ irst serve basis. There is a delivery delay in place until December 23\, 2
+ 026 at 6:30pm. Transfers are delayed until January 1\, 2027 at 6:30pm.
+LOCATION:99 Grove Street\, San Francisco\, CA
+URL:https://www.ticketmaster.com/tape-b-18-san-francisco-california-01-23-
+ 2027/event/1C006555CA265242
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Paco Versailles: The Azúcar Tour 2027
+DTSTART:20270124T040000Z
+DTEND:20270124T060000Z
+DTSTAMP:20261225T042950Z
+UID:G5vYZ_KxWsAtF
+CATEGORIES:edm
+DESCRIPTION:https://www.ticketmaster.com/paco-versailles-the-azucar-tour-2
+ 027-san-francisco-california-01-23-2027/event/1C006538BDC45A48\nVenue: The
+  Fillmore\nLocation: 1805 Geary Boulevard\, San Francisco\, CA\nGenres: Mu
+ sic\, Dance/Electronic\, Amapiano\nHost: LIVE NATION MUSIC\nCategories: ed
+ m\nSource: ticketmaster/music\n\nOPEN DANCE FLOOR / STANDING ROOM ONLY Doo
+ rs 7:00pm / Show 8:00pm
+LOCATION:1805 Geary Boulevard\, San Francisco\, CA
+URL:https://www.ticketmaster.com/paco-versailles-the-azucar-tour-2027-san-
+ francisco-california-01-23-2027/event/1C006538BDC45A48
 END:VEVENT
 END:VCALENDAR
