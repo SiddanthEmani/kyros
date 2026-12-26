@@ -5,164 +5,43 @@ X-WR-CALDESC:Kyros AI — ai events\, San Jose first.
 X-WR-CALNAME:Kyros AI
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-SUMMARY:Christmas Rooftop party | AI & Robotics Industry Mixer\, BBQ\, hot
- pot\, board game
-DTSTART:20261227T030000Z
-DTEND:20261227T074500Z
-DTSTAMP:20261225T222622Z
-UID:evt-ERp6ssjHdlb8VxD
+SUMMARY:Retro Gaming with Voice AI: Build your own interactive fiction gam
+ e
+DTSTART:20270107T020000Z
+DTEND:20270107T050000Z
+DTSTAMP:20261226T042759Z
+UID:evt-IRbFscCVHyIBmXz
 CATEGORIES:ai
-DESCRIPTION:https://lu.ma/azrwv0av\nLocation: Santa Clara\, CA\nHost: Pers
- onal\nCategories: ai\nSource: luma/san-francisco+luma/san-jose+luma/virtua
- l
-LOCATION:Santa Clara\, CA
-URL:https://lu.ma/azrwv0av
+DESCRIPTION:https://lu.ma/r2wpqpe0\nLocation: 505 Howard St\, San Francisc
+ o\, CA 94105\, USA\nHost: dana\nCategories: ai\nSource: luma-html/san-fran
+ cisco
+LOCATION:505 Howard St\, San Francisco\, CA 94105\, USA
+URL:https://lu.ma/r2wpqpe0
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Breaking Models 🚨 AI Security
-DTSTART:20261227T220000Z
-DTEND:20261228T000000Z
-DTSTAMP:20261225T222622Z
-UID:evt-iB9lD6yJ8CFTvKq
+SUMMARY:DIY Bracelet & Stress Ball Night for Women in AI
+DTSTART:20270108T020000Z
+DTEND:20270108T040000Z
+DTSTAMP:20261226T042759Z
+UID:evt-l8Tr7ROO8qOHXTx
 CATEGORIES:ai
-DESCRIPTION:https://lu.ma/x568umh4\nLocation: 3200 Patrick Henry Dr\, Sant
- a Clara\, CA 95054\, USA\nHost: Breaking Models 🚨 AI Security\nCategori
- es: ai\nSource: luma/san-francisco+luma/san-jose+luma/virtual
-LOCATION:3200 Patrick Henry Dr\, Santa Clara\, CA 95054\, USA
-URL:https://lu.ma/x568umh4
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bay Area Voice AI Happy Hour: Paper Reading and Tech Share
-DTSTART:20270101T023000Z
-DTEND:20270101T043000Z
-DTSTAMP:20261225T222622Z
-UID:evt-RCs0jhweji86pWm
-CATEGORIES:ai
-DESCRIPTION:https://lu.ma/9l4oz604\nLocation: 3200 Patrick Henry Dr suite 
- 250\, Santa Clara\, CA 95054\, USA\nHost: HD Calendar\nCategories: ai\nSou
- rce: luma/san-francisco+luma/san-jose+luma/virtual
-LOCATION:3200 Patrick Henry Dr suite 250\, Santa Clara\, CA 95054\, USA
-URL:https://lu.ma/9l4oz604
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Breaking Models 🚨 AI Security
-DTSTART:20270102T223000Z
-DTEND:20270103T003000Z
-DTSTAMP:20261225T222622Z
-UID:evt-4SVNcdgBcGDXBQp
-CATEGORIES:ai
-DESCRIPTION:https://lu.ma/wjptvz5v\nLocation: 3200 Patrick Henry Dr suite 
- 260\, Santa Clara\, CA 95054\, USA\nHost: Breaking Models 🚨 AI Security
- \nCategories: ai\nSource: luma/san-francisco+luma/san-jose+luma/virtual
-LOCATION:3200 Patrick Henry Dr suite 260\, Santa Clara\, CA 95054\, USA
-URL:https://lu.ma/wjptvz5v
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Gemini Meetup
-DTSTART:20270109T010000Z
-DTEND:20270109T030000Z
-DTSTAMP:20261225T222622Z
-UID:evt-hHBDWKT1jfHHZ97
-CATEGORIES:ai
-DESCRIPTION:https://lu.ma/geminimeetup87\nLocation: Mountain View\, CA\nHo
- st: Gemini Meetup\nCategories: ai\nSource: luma/san-francisco+luma/san-jos
- e+luma/virtual
-LOCATION:Mountain View\, CA
-URL:https://lu.ma/geminimeetup87
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Robotics Inference Hackathon (General Instinct x Manifest Ventures
- )
-DTSTART:20270109T170000Z
-DTEND:20270110T170000Z
-DTSTAMP:20261225T222622Z
-UID:evt-AjAqKkUeyAp7QSe
-CATEGORIES:ai
-DESCRIPTION:https://lu.ma/b8615otm\nLocation: 425 2nd St\, San Francisco\,
-  CA 94107\, USA\nHost: Personal\nCategories: ai\nSource: luma/san-francisc
- o+luma/san-jose+luma/virtual
-LOCATION:425 2nd St\, San Francisco\, CA 94107\, USA
-URL:https://lu.ma/b8615otm
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:After CES 2027 | Silicon Valley Physical AI Alliance
-DTSTART:20270109T200000Z
-DTEND:20270110T010000Z
-DTSTAMP:20261225T222622Z
-UID:evt-Bes2b0hNbVreFRb
-CATEGORIES:ai
-DESCRIPTION:https://lu.ma/73gpgonk\nLocation: Computer History Museum\, 14
- 01 N Shoreline Blvd\, Mountain View\, CA 94043\, USA\nHost: LIKELION FOUND
- ATION\nCategories: ai\nSource: luma/san-francisco+luma/san-jose+luma/virtu
- al
-LOCATION:Computer History Museum\, 1401 N Shoreline Blvd\, Mountain View\,
-  CA 94043\, USA
-URL:https://lu.ma/73gpgonk
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Breaking Models 🚨 AI Security
-DTSTART:20270109T223000Z
-DTEND:20270110T003000Z
-DTSTAMP:20261225T222622Z
-UID:evt-ChqoFCgiZrJfTtC
-CATEGORIES:ai
-DESCRIPTION:https://lu.ma/m0g8ug0l\nLocation: 3200 Patrick Henry Dr suite 
- 260\, Santa Clara\, CA 95054\, USA\nHost: Breaking Models 🚨 AI Security
- \nCategories: ai\nSource: luma/san-francisco+luma/san-jose+luma/virtual
-LOCATION:3200 Patrick Henry Dr suite 260\, Santa Clara\, CA 95054\, USA
-URL:https://lu.ma/m0g8ug0l
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Agentic AI Hackathon
-DTSTART:20270115T013000Z
-DTEND:20270116T050000Z
-DTSTAMP:20261225T222622Z
-UID:evt-aNok36FjrpDBpb6
-CATEGORIES:ai
-DESCRIPTION:https://lu.ma/agenticaihackathon\nLocation: San Francisco\, CA
- \nHost: TatianaSF\nCategories: ai\nSource: luma/san-francisco+luma/san-jos
- e+luma/virtual
+DESCRIPTION:https://lu.ma/emergent-3009\nLocation: San Francisco\, CA\nHos
+ t: Emergent\nCategories: ai\nSource: luma-html/san-francisco
 LOCATION:San Francisco\, CA
-URL:https://lu.ma/agenticaihackathon
+URL:https://lu.ma/emergent-3009
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Bay Area Voice AI Happy Hour: Paper Reading and Tech Share
-DTSTART:20270115T023000Z
-DTEND:20270115T043000Z
-DTSTAMP:20261225T222622Z
-UID:evt-0ShYGWXkaWgTdQo
+SUMMARY:The AI Digital Health Stack @ JPM: Hosted by Mito\, Asteroid\, Kno
+ wtex & Junction
+DTSTART:20270112T010000Z
+DTEND:20270112T050000Z
+DTSTAMP:20261226T042759Z
+UID:evt-NBI0Pr0jL5EmqDN
 CATEGORIES:ai
-DESCRIPTION:https://lu.ma/62azy38k\nLocation: 3200 Patrick Henry Dr suite 
- 250\, Santa Clara\, CA 95054\, USA\nHost: HD Calendar\nCategories: ai\nSou
- rce: luma/san-francisco+luma/san-jose+luma/virtual
-LOCATION:3200 Patrick Henry Dr suite 250\, Santa Clara\, CA 95054\, USA
-URL:https://lu.ma/62azy38k
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Breaking Models 🚨 AI Security
-DTSTART:20270116T223000Z
-DTEND:20270117T003000Z
-DTSTAMP:20261225T222622Z
-UID:evt-ySPlN7rqmWIDXJb
-CATEGORIES:ai
-DESCRIPTION:https://lu.ma/yeuq7uje\nLocation: 3200 Patrick Henry Dr suite 
- 260\, Santa Clara\, CA 95054\, USA\nHost: Breaking Models 🚨 AI Security
- \nCategories: ai\nSource: luma/san-francisco+luma/san-jose+luma/virtual
-LOCATION:3200 Patrick Henry Dr suite 260\, Santa Clara\, CA 95054\, USA
-URL:https://lu.ma/yeuq7uje
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dinner & Demo Night - Physical AI
-DTSTART:20270121T023000Z
-DTEND:20270121T043000Z
-DTSTAMP:20261225T222622Z
-UID:evt-NUfOhgFSbxYC9WS
-CATEGORIES:ai
-DESCRIPTION:https://lu.ma/ciohmokj\nLocation: Mortar & Pestle Bar\, 3250 Z
- anker Rd #30\, San Jose\, CA 95134\, USA\nHost: South Bay Robotics\nCatego
- ries: ai\nSource: luma/san-francisco+luma/san-jose+luma/virtual
-LOCATION:Mortar & Pestle Bar\, 3250 Zanker Rd #30\, San Jose\, CA 95134\, 
- USA
-URL:https://lu.ma/ciohmokj
+DESCRIPTION:https://lu.ma/jpmhealth2027\nLocation: House of AI\, 40 Boardm
+ an Pl\, San Francisco\, CA 94103\, USA\nHost: Mito Health Events\nCategori
+ es: ai\nSource: luma-html/san-francisco
+LOCATION:House of AI\, 40 Boardman Pl\, San Francisco\, CA 94103\, USA
+URL:https://lu.ma/jpmhealth2027
 END:VEVENT
 END:VCALENDAR
