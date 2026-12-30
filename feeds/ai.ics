@@ -5,11 +5,24 @@ X-WR-CALDESC:Kyros AI — ai events\, San Jose first.
 X-WR-CALNAME:Kyros AI
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+SUMMARY:Breaking Models 🚨 How Hackers Steal an AI's System Prompt
+DTSTART:20270102T223000Z
+DTEND:20270103T003000Z
+DTSTAMP:20261230T044915Z
+UID:evt-4SVNcdgBcGDXBQp
+CATEGORIES:ai
+DESCRIPTION:https://lu.ma/wjptvz5v\nLocation: 3200 Patrick Henry Dr\, Sant
+ a Clara\, CA 95054\, USA\nHost: Breaking Models 🚨 AI Security\nCategori
+ es: ai\nSource: luma-html/san-francisco
+LOCATION:3200 Patrick Henry Dr\, Santa Clara\, CA 95054\, USA
+URL:https://lu.ma/wjptvz5v
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Retro Gaming with Voice AI: Build your own interactive fiction gam
  e
 DTSTART:20270107T020000Z
 DTEND:20270107T050000Z
-DTSTAMP:20261229T230119Z
+DTSTAMP:20261230T044915Z
 UID:evt-IRbFscCVHyIBmXz
 CATEGORIES:ai
 DESCRIPTION:https://lu.ma/r2wpqpe0\nLocation: 505 Howard St\, San Francisc
@@ -22,7 +35,7 @@ BEGIN:VEVENT
 SUMMARY:DIY Bracelet & Stress Ball Night for Women in AI
 DTSTART:20270108T020000Z
 DTEND:20270108T040000Z
-DTSTAMP:20261229T230119Z
+DTSTAMP:20261230T044915Z
 UID:evt-l8Tr7ROO8qOHXTx
 CATEGORIES:ai
 DESCRIPTION:https://lu.ma/emergent-3009\nLocation: San Francisco\, CA\nHos
@@ -35,7 +48,7 @@ SUMMARY:The AI Digital Health Stack @ JPM: Hosted by Mito\, Asteroid\, Kno
  wtex & Junction
 DTSTART:20270112T010000Z
 DTEND:20270112T050000Z
-DTSTAMP:20261229T230119Z
+DTSTAMP:20261230T044915Z
 UID:evt-NBI0Pr0jL5EmqDN
 CATEGORIES:ai
 DESCRIPTION:https://lu.ma/jpmhealth2027\nLocation: House of AI\, 40 Boardm
