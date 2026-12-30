@@ -8,7 +8,7 @@ BEGIN:VEVENT
 SUMMARY:Paula West New Year's Eve Concert 7pm
 DTSTART:20270101T030000Z
 DTEND:20270101T050000Z
-DTSTAMP:20261230T133823Z
+DTSTAMP:20261230T231432Z
 UID:rZ7HnEZ1AfGKZ0
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/paula-west-new-years-eve-feins
@@ -45,7 +45,7 @@ SUMMARY:Moe's Alley's NYE Bash with Wooster + Mr. Bounceman ***SOLD OUT -
  THANK YOU!*
 DTSTART:20270101T050000Z
 DTEND:20270101T070000Z
-DTSTAMP:20261230T133823Z
+DTSTAMP:20261230T231432Z
 UID:rZ7HnEZ1AfGf_V
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/moes-alleys-nye-bash-with-moes
@@ -73,7 +73,7 @@ BEGIN:VEVENT
 SUMMARY:New Year's Eve with Tainted Love
 DTSTART:20270101T050000Z
 DTEND:20270101T070000Z
-DTSTAMP:20261230T133823Z
+DTSTAMP:20261230T231432Z
 UID:rZ7HnEZ1AfCkGV
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/new-years-eve-with-tainted-bim
@@ -94,10 +94,46 @@ URL:https://www.ticketweb.com/event/new-years-eve-with-tainted-bimbos-365-
  club-tickets/14386334
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Paula West Ring in the New Year Concert 10:30pm
+DTSTART:20270101T063000Z
+DTEND:20270101T083000Z
+DTSTAMP:20261230T231432Z
+UID:rZ7HnEZ1AfGKZV
+CATEGORIES:concert,free
+DESCRIPTION:https://www.ticketweb.com/event/paula-west-ring-in-the-feinste
+ ins-at-the-nikko-tickets/14313034\nVenue: Feinstein's at The Nikko\nLocati
+ on: 222 Mason Street\, San Francisco\, CA\nPrice: Free\nGenres: Music\, Ja
+ zz\nCategories: concert\, free\nSource: ticketmaster/music\n\nJoin us for 
+ a night of revelry and cheers as we anticipate the beginning of a brand ne
+ w year. Come watch the incomparable Paula West! And ring in the New Year a
+ s the show concludes!!! Bay Area jazz legend Paula West\, whose 1997 debut
+  album Temptation was recently "rediscovered" by The New Yorker and hailed
+  as \, "rdquo" -> still just about perfect\," returns to Feinstein's this 
+ New Year's Eve! For this intimate set of concerts\, Paula has put together
+  a stunning set of songs mixing genres and themes from swing to jazz\, and
+  from romance to humor. She'll be backed by a stellar collection of a-list
+ er musicians\, including pianist Adam Shulman\, drummer Leon Joyce\, bassi
+ st Aaron Germain\, and guitarist Jacques LeSuere. Tickets to Ms. West's co
+ ncerts always sell out! Order early to guarantee your seats to this fall's
+  most in-demand jazz event! What You Need to Know We have partnered with t
+ he Mason / O'Farrell garage\, located 1/2-block across the street from Hot
+ el Nikko with entrances on both Mason and O'Farrell. They offer Feinstein'
+ s patrons a validated rate of $15 for five-hours of parking when your tick
+ et is stamped by a Feinstein's host! There are no refunds or exchanges exc
+ ept in specific circumstance. Please email Feinsteins@hotenikkosf.com with
+  questions. We charge $10 for ticket exchanges to a different day of a spe
+ cific performers run\, if exchanging for another time we will issue a refu
+ nd to you\, we do not transfer OR store credit\, either the value of ticke
+ ts or actual tickets\,
+LOCATION:222 Mason Street\, San Francisco\, CA
+URL:https://www.ticketweb.com/event/paula-west-ring-in-the-feinsteins-at-t
+ he-nikko-tickets/14313034
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Karaoke Tuesday
 DTSTART:20270106T050000Z
 DTEND:20270106T070000Z
-DTSTAMP:20261230T133823Z
+DTSTAMP:20261230T231432Z
 UID:rZ7HnEZ1AfFEv7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
@@ -118,7 +154,7 @@ SUMMARY:Sunday Brunch! Mimosas\, Motown\, & Top Shelf Classics January 10t
  h Brunch in Anzu at 11:30 AM / Show at 12:45 PM
 DTSTART:20270110T193000Z
 DTEND:20270110T213000Z
-DTSTAMP:20261230T133823Z
+DTSTAMP:20261230T231432Z
 UID:rZ7HnEZ1AfGwCf
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/sunday-brunch-mimosas-motown-f
@@ -154,7 +190,7 @@ BEGIN:VEVENT
 SUMMARY:Karaoke Tuesday
 DTSTART:20270113T050000Z
 DTEND:20270113T070000Z
-DTSTAMP:20261230T133823Z
+DTSTAMP:20261230T231432Z
 UID:rZ7HnEZ1AfFEC7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
@@ -175,7 +211,7 @@ SUMMARY:Magic Lemonade Productions Presents Karlous Miller: Live Comedy Sp
  ecial Taping
 DTSTART:20270117T030000Z
 DTEND:20270117T050000Z
-DTSTAMP:20261230T133823Z
+DTSTAMP:20261230T231432Z
 UID:rZ7HnEZ1A47NCd
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/magic-lemonade-productions-pre
@@ -208,7 +244,7 @@ BEGIN:VEVENT
 SUMMARY:Karaoke Tuesday
 DTSTART:20270120T050000Z
 DTEND:20270120T070000Z
-DTSTAMP:20261230T133823Z
+DTSTAMP:20261230T231432Z
 UID:rZ7HnEZ1AfFEZf
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
@@ -228,7 +264,7 @@ BEGIN:VEVENT
 SUMMARY:Bebel Gilberto: 25 Years of Tanto Tempo
 DTSTART:20270126T040000Z
 DTEND:20270126T060000Z
-DTSTAMP:20261230T133823Z
+DTSTAMP:20261230T231432Z
 UID:rZ7HnEZ1Af8b8V
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/bebel-gilberto-25-years-of-bim
@@ -250,7 +286,7 @@ BEGIN:VEVENT
 SUMMARY:Madeline Edwards
 DTSTART:20270126T040000Z
 DTEND:20270126T060000Z
-DTSTAMP:20261230T133823Z
+DTSTAMP:20261230T231432Z
 UID:rZ7HnEZ1AfaF17
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/madeline-edwards-cafe-du-nord-
@@ -286,7 +322,7 @@ BEGIN:VEVENT
 SUMMARY:Karaoke Tuesday
 DTSTART:20270127T050000Z
 DTEND:20270127T070000Z
-DTSTAMP:20261230T133823Z
+DTSTAMP:20261230T231432Z
 UID:rZ7HnEZ1AfFEQf
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
