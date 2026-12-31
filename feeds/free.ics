@@ -5,30 +5,10 @@ X-WR-CALDESC:Kyros Free — free events\, San Jose first.
 X-WR-CALNAME:Kyros Free
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-SUMMARY:Thievery Corporation
-DTSTART:20261231T050000Z
-DTEND:20261231T070000Z
-DTSTAMP:20261231T045422Z
-UID:rZ7HnEZ1A4eePN
-CATEGORIES:concert,free
-DESCRIPTION:https://www.ticketweb.com/event/thievery-corporation-the-indep
- endent-tickets/15082963\nVenue: The Independent\nLocation: 628 Divisadero 
- St\, San Francisco\, CA\nPrice: Free\nGenres: Music\, Jazz\, Alternative\n
- Categories: concert\, free\nSource: ticketmaster/music\n\nPlease note - th
- ere is a delivery delay set for 2 weeks prior to show. This event is 21 an
- d over. Any ticket holder unable to present valid identification indicatin
- g that they are at least 21 years of age will not be admitted to this even
- t\, and will not be eligible for a refund. Support acts subject to change 
- without refund.
-LOCATION:628 Divisadero St\, San Francisco\, CA
-URL:https://www.ticketweb.com/event/thievery-corporation-the-independent-t
- ickets/15082963
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Paula West New Year's Eve Concert 7pm
 DTSTART:20270101T030000Z
 DTEND:20270101T050000Z
-DTSTAMP:20261231T045422Z
+DTSTAMP:20261231T135056Z
 UID:rZ7HnEZ1AfGKZ0
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/paula-west-new-years-eve-feins
@@ -65,7 +45,7 @@ SUMMARY:Moe's Alley's NYE Bash with Wooster + Mr. Bounceman ***SOLD OUT -
  THANK YOU!*
 DTSTART:20270101T050000Z
 DTEND:20270101T070000Z
-DTSTAMP:20261231T045422Z
+DTSTAMP:20261231T135056Z
 UID:rZ7HnEZ1AfGf_V
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/moes-alleys-nye-bash-with-moes
@@ -93,7 +73,7 @@ BEGIN:VEVENT
 SUMMARY:New Year's Eve with Tainted Love
 DTSTART:20270101T050000Z
 DTEND:20270101T070000Z
-DTSTAMP:20261231T045422Z
+DTSTAMP:20261231T135056Z
 UID:rZ7HnEZ1AfCkGV
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/new-years-eve-with-tainted-bim
@@ -117,7 +97,7 @@ BEGIN:VEVENT
 SUMMARY:Paula West Ring in the New Year Concert 10:30pm
 DTSTART:20270101T063000Z
 DTEND:20270101T083000Z
-DTSTAMP:20261231T045422Z
+DTSTAMP:20261231T135056Z
 UID:rZ7HnEZ1AfGKZV
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/paula-west-ring-in-the-feinste
@@ -153,7 +133,7 @@ BEGIN:VEVENT
 SUMMARY:Karaoke Tuesday
 DTSTART:20270106T050000Z
 DTEND:20270106T070000Z
-DTSTAMP:20261231T045422Z
+DTSTAMP:20261231T135056Z
 UID:rZ7HnEZ1AfFEv7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
@@ -173,7 +153,7 @@ BEGIN:VEVENT
 SUMMARY:Karaoke Tuesday
 DTSTART:20270113T050000Z
 DTEND:20270113T070000Z
-DTSTAMP:20261231T045422Z
+DTSTAMP:20261231T135056Z
 UID:rZ7HnEZ1AfFEC7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
@@ -194,7 +174,7 @@ SUMMARY:Magic Lemonade Productions Presents Karlous Miller: Live Comedy Sp
  ecial Taping
 DTSTART:20270117T030000Z
 DTEND:20270117T050000Z
-DTSTAMP:20261231T045422Z
+DTSTAMP:20261231T135056Z
 UID:rZ7HnEZ1A47NCd
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/magic-lemonade-productions-pre
@@ -227,7 +207,7 @@ BEGIN:VEVENT
 SUMMARY:Karaoke Tuesday
 DTSTART:20270120T050000Z
 DTEND:20270120T070000Z
-DTSTAMP:20261231T045422Z
+DTSTAMP:20261231T135056Z
 UID:rZ7HnEZ1AfFEZf
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
@@ -247,7 +227,7 @@ BEGIN:VEVENT
 SUMMARY:Bebel Gilberto: 25 Years of Tanto Tempo
 DTSTART:20270126T040000Z
 DTEND:20270126T060000Z
-DTSTAMP:20261231T045422Z
+DTSTAMP:20261231T135056Z
 UID:rZ7HnEZ1Af8b8V
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/bebel-gilberto-25-years-of-bim
@@ -269,7 +249,7 @@ BEGIN:VEVENT
 SUMMARY:Madeline Edwards
 DTSTART:20270126T040000Z
 DTEND:20270126T060000Z
-DTSTAMP:20261231T045422Z
+DTSTAMP:20261231T135056Z
 UID:rZ7HnEZ1AfaF17
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/madeline-edwards-cafe-du-nord-
@@ -305,7 +285,7 @@ BEGIN:VEVENT
 SUMMARY:Karaoke Tuesday
 DTSTART:20270127T050000Z
 DTEND:20270127T070000Z
-DTSTAMP:20261231T045422Z
+DTSTAMP:20261231T135056Z
 UID:rZ7HnEZ1AfFEQf
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
@@ -320,5 +300,24 @@ DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
 LOCATION:406 Clement St\, San Francisco\, CA
 URL:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-woods-tick
  ets/14227694
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Baby Jane — Winter Forever Tour
+DTSTART:20270130T050000Z
+DTEND:20270130T070000Z
+DTSTAMP:20261231T135056Z
+UID:rZ7HnEZ1Af8S80
+CATEGORIES:edm,free
+DESCRIPTION:https://www.ticketweb.com/event/baby-jane-winter-forever-brick
+ -and-mortar-music-hall-tickets/14433424\nVenue: Brick and Mortar Music Hal
+ l\nLocation: 1710 Mission Street \, San Francisco\, CA\nPrice: Free\nGenre
+ s: Music\, Dance/Electronic\nHost: GOLDENVOICE (AEG)\nCategories: edm\, fr
+ ee\nSource: ticketmaster/music\n\nBefore the meet & greet\, take the arche
+ type quiz at terem.xyz to find out if you're The Cowboy\, The Warrior\, or
+  The Goddess. Your result will reveal which exclusive Baby Jane trading ca
+ rd is yours to claim ♡
+LOCATION:1710 Mission Street \, San Francisco\, CA
+URL:https://www.ticketweb.com/event/baby-jane-winter-forever-brick-and-mor
+ tar-music-hall-tickets/14433424
 END:VEVENT
 END:VCALENDAR
