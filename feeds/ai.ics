@@ -5,164 +5,56 @@ X-WR-CALDESC:Kyros AI — ai events\, San Jose first.
 X-WR-CALNAME:Kyros AI
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-SUMMARY:Bay Area Voice AI Happy Hour: Paper Reading and Tech Share
-DTSTART:20270101T023000Z
-DTEND:20270101T043000Z
-DTSTAMP:20261230T231432Z
-UID:evt-RCs0jhweji86pWm
-CATEGORIES:ai
-DESCRIPTION:https://lu.ma/9l4oz604\nLocation: 3200 Patrick Henry Dr suite 
- 250\, Santa Clara\, CA 95054\, USA\nHost: HD Calendar\nCategories: ai\nSou
- rce: luma/san-francisco+luma/san-jose+luma/virtual
-LOCATION:3200 Patrick Henry Dr suite 250\, Santa Clara\, CA 95054\, USA
-URL:https://lu.ma/9l4oz604
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Breaking Models 🚨 How Hackers Steal an AI's System Prompt
 DTSTART:20270102T223000Z
 DTEND:20270103T003000Z
-DTSTAMP:20261230T231432Z
+DTSTAMP:20261231T045422Z
 UID:evt-4SVNcdgBcGDXBQp
 CATEGORIES:ai
 DESCRIPTION:https://lu.ma/wjptvz5v\nLocation: 3200 Patrick Henry Dr\, Sant
  a Clara\, CA 95054\, USA\nHost: Breaking Models 🚨 AI Security\nCategori
- es: ai\nSource: luma-html/san-francisco+luma/san-francisco+luma/san-jose+l
- uma/virtual
+ es: ai\nSource: luma-html/san-francisco
 LOCATION:3200 Patrick Henry Dr\, Santa Clara\, CA 95054\, USA
 URL:https://lu.ma/wjptvz5v
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Robotics Inference Hackathon (General Instinct x Manifest Ventures
- )
-DTSTART:20270109T170000Z
-DTEND:20270110T170000Z
-DTSTAMP:20261230T231432Z
-UID:evt-AjAqKkUeyAp7QSe
+SUMMARY:Retro Gaming with Voice AI: Build your own interactive fiction gam
+ e
+DTSTART:20270107T020000Z
+DTEND:20270107T050000Z
+DTSTAMP:20261231T045422Z
+UID:evt-IRbFscCVHyIBmXz
 CATEGORIES:ai
-DESCRIPTION:https://lu.ma/b8615otm\nLocation: 425 2nd St\, San Francisco\,
-  CA 94107\, USA\nHost: Personal\nCategories: ai\nSource: luma/san-francisc
- o+luma/san-jose+luma/virtual
-LOCATION:425 2nd St\, San Francisco\, CA 94107\, USA
-URL:https://lu.ma/b8615otm
+DESCRIPTION:https://lu.ma/r2wpqpe0\nLocation: 505 Howard St\, San Francisc
+ o\, CA 94105\, USA\nHost: dana\nCategories: ai\nSource: luma-html/san-fran
+ cisco
+LOCATION:505 Howard St\, San Francisco\, CA 94105\, USA
+URL:https://lu.ma/r2wpqpe0
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Breaking Models 🚨 AI Security
-DTSTART:20270109T223000Z
-DTEND:20270110T003000Z
-DTSTAMP:20261230T231432Z
-UID:evt-ChqoFCgiZrJfTtC
+SUMMARY:DIY Bracelet & Stress Ball Night for Women in AI
+DTSTART:20270108T020000Z
+DTEND:20270108T040000Z
+DTSTAMP:20261231T045422Z
+UID:evt-l8Tr7ROO8qOHXTx
 CATEGORIES:ai
-DESCRIPTION:https://lu.ma/m0g8ug0l\nLocation: 3200 Patrick Henry Dr\, Sant
- a Clara\, CA 95054\, USA\nHost: Breaking Models 🚨 AI Security\nCategori
- es: ai\nSource: luma/san-francisco+luma/san-jose+luma/virtual
-LOCATION:3200 Patrick Henry Dr\, Santa Clara\, CA 95054\, USA
-URL:https://lu.ma/m0g8ug0l
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Silicon Valley Night Gathering | Unfiltered Conversations with AI 
- Founders & Investors
-DTSTART:20270110T020000Z
-DTEND:20270110T040000Z
-DTSTAMP:20261230T231432Z
-UID:evt-jgTgdDne8J47Esv
-CATEGORIES:ai
-DESCRIPTION:https://lu.ma/tpjtgii5\nLocation: 2665 N First St\, San Jose\,
-  CA 95134\, USA\nHost: Personal\nCategories: ai\nSource: luma/san-francisc
- o+luma/san-jose+luma/virtual
-LOCATION:2665 N First St\, San Jose\, CA 95134\, USA
-URL:https://lu.ma/tpjtgii5
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Agentic AI Hackathon
-DTSTART:20270115T013000Z
-DTEND:20270116T050000Z
-DTSTAMP:20261230T231432Z
-UID:evt-aNok36FjrpDBpb6
-CATEGORIES:ai
-DESCRIPTION:https://lu.ma/agenticaihackathon\nLocation: San Francisco\, CA
- \nHost: TatianaSF\nCategories: ai\nSource: luma/san-francisco+luma/san-jos
- e+luma/virtual
+DESCRIPTION:https://lu.ma/emergent-3009\nLocation: San Francisco\, CA\nHos
+ t: Emergent\nCategories: ai\nSource: luma-html/san-francisco
 LOCATION:San Francisco\, CA
-URL:https://lu.ma/agenticaihackathon
+URL:https://lu.ma/emergent-3009
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Bay Area Voice AI Happy Hour: Paper Reading and Tech Share
-DTSTART:20270115T023000Z
-DTEND:20270115T043000Z
-DTSTAMP:20261230T231432Z
-UID:evt-0ShYGWXkaWgTdQo
+SUMMARY:The AI Digital Health Stack @ JPM: Hosted by Mito\, Asteroid\, Kno
+ wtex & Junction
+DTSTART:20270112T010000Z
+DTEND:20270112T050000Z
+DTSTAMP:20261231T045422Z
+UID:evt-NBI0Pr0jL5EmqDN
 CATEGORIES:ai
-DESCRIPTION:https://lu.ma/62azy38k\nLocation: 3200 Patrick Henry Dr suite 
- 250\, Santa Clara\, CA 95054\, USA\nHost: HD Calendar\nCategories: ai\nSou
- rce: luma/san-francisco+luma/san-jose+luma/virtual
-LOCATION:3200 Patrick Henry Dr suite 250\, Santa Clara\, CA 95054\, USA
-URL:https://lu.ma/62azy38k
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Breaking Models 🚨 AI Security
-DTSTART:20270116T223000Z
-DTEND:20270117T003000Z
-DTSTAMP:20261230T231432Z
-UID:evt-ySPlN7rqmWIDXJb
-CATEGORIES:ai
-DESCRIPTION:https://lu.ma/yeuq7uje\nLocation: 3200 Patrick Henry Dr\, Sant
- a Clara\, CA 95054\, USA\nHost: Breaking Models 🚨 AI Security\nCategori
- es: ai\nSource: luma/san-francisco+luma/san-jose+luma/virtual
-LOCATION:3200 Patrick Henry Dr\, Santa Clara\, CA 95054\, USA
-URL:https://lu.ma/yeuq7uje
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Interoperable Context and the Future of MCP
-DTSTART:20270122T023000Z
-DTEND:20270122T053000Z
-DTSTAMP:20261230T231432Z
-UID:evt-fYlgqjg29ohkAfg
-CATEGORIES:ai
-DESCRIPTION:https://lu.ma/xjk4ga9z\nLocation: Sunnyvale\, CA\nHost: Corpus
-  Callosum by Saltlux\nCategories: ai\nSource: luma/san-francisco+luma/san-
- jose+luma/virtual
-LOCATION:Sunnyvale\, CA
-URL:https://lu.ma/xjk4ga9z
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Breaking Models 🚨AI Security
-DTSTART:20270123T223000Z
-DTEND:20270124T003000Z
-DTSTAMP:20261230T231432Z
-UID:evt-xyOkUcwuAAKkylc
-CATEGORIES:ai
-DESCRIPTION:https://lu.ma/qef9rcqd\nLocation: 3200 Patrick Henry Dr\, Sant
- a Clara\, CA 95054\, USA\nHost: HD Calendar\nCategories: ai\nSource: luma/
- san-francisco+luma/san-jose+luma/virtual
-LOCATION:3200 Patrick Henry Dr\, Santa Clara\, CA 95054\, USA
-URL:https://lu.ma/qef9rcqd
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Co-Founder Mixer Night · AIT SJ 🤖
-DTSTART:20270127T020000Z
-DTEND:20270127T050000Z
-DTSTAMP:20261230T231432Z
-UID:evt-Qe74fBg8QFIFVna
-CATEGORIES:ai
-DESCRIPTION:https://lu.ma/iwwbesuv\nLocation: California Miramar Universit
- y - San Jose\, 505 S Market St\, San Jose\, CA 95113\, USA\nHost: AI Tinke
- rers - San Jose\nCategories: ai\nSource: luma/san-francisco+luma/san-jose+
- luma/virtual
-LOCATION:California Miramar University - San Jose\, 505 S Market St\, San 
- Jose\, CA 95113\, USA
-URL:https://lu.ma/iwwbesuv
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bay Area Voice AI Happy Hour: Paper Reading and Tech Share
-DTSTART:20270129T023000Z
-DTEND:20270129T043000Z
-DTSTAMP:20261230T231432Z
-UID:evt-rMeMCMdeALLQ0p5
-CATEGORIES:ai
-DESCRIPTION:https://lu.ma/e1lujrgl\nLocation: 3200 Patrick Henry Dr suite 
- 250\, Santa Clara\, CA 95054\, USA\nHost: HD Calendar\nCategories: ai\nSou
- rce: luma/san-francisco+luma/san-jose+luma/virtual
-LOCATION:3200 Patrick Henry Dr suite 250\, Santa Clara\, CA 95054\, USA
-URL:https://lu.ma/e1lujrgl
+DESCRIPTION:https://lu.ma/jpmhealth2027\nLocation: House of AI\, 40 Boardm
+ an Pl\, San Francisco\, CA 94103\, USA\nHost: Mito Health Events\nCategori
+ es: ai\nSource: luma-html/san-francisco
+LOCATION:House of AI\, 40 Boardman Pl\, San Francisco\, CA 94103\, USA
+URL:https://lu.ma/jpmhealth2027
 END:VEVENT
 END:VCALENDAR

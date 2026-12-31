@@ -5,35 +5,10 @@ X-WR-CALDESC:Kyros EDM — edm events\, San Jose first.
 X-WR-CALNAME:Kyros EDM
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-SUMMARY:ILLENIUM (18+)
-DTSTART:20261231T040000Z
-DTEND:20261231T060000Z
-DTSTAMP:20261230T231432Z
-UID:G5vYZ_Kj0LtB6
-CATEGORIES:edm
-DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
- nia-12-30-2026/event/1C006537247E9E87\nVenue: Bill Graham Civic Auditorium
- \nLocation: 99 Grove Street\, San Francisco\, CA\nGenres: Music\, Dance/El
- ectronic\, Amapiano\nHost: ANOTHER PLANET\nCategories: edm\nSource: ticket
- master/music\n\nPlease be sure to select the lowest available price level 
- first. There are a limited number of tickets available at each price level
- . All price levels provide the same concert experience. All tickets for th
- is show are general admission\, standing on floor level or seated upstairs
-  on a first come\, first serve basis. 18 & Over Only. A physical drivers l
- icense or passport will be required for entry. Do not bring a photo or dig
- ital copy. VIP Ticket Includes: preferred viewing\, exclusive VIP bar Ages
-  18+: 18 & Over Only. A physical drivers license or passport will be requi
- red for entry. Do not bring a photo or digital copy. VIP Ticket Includes: 
- preferred viewing\, exclusive VIP bar
-LOCATION:99 Grove Street\, San Francisco\, CA
-URL:https://www.ticketmaster.com/illenium-18-san-francisco-california-12-3
- 0-2026/event/1C006537247E9E87
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Above & Beyond NYE - Celebrating 40 Years of 1015 - Ages 21+
 DTSTART:20270101T040000Z
 DTEND:20270101T060000Z
-DTSTAMP:20261230T231432Z
+DTSTAMP:20261231T045422Z
 UID:Z7r9jZ1AA7oJZ
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AA7oJZ\nVenue: 1015 
@@ -46,7 +21,7 @@ BEGIN:VEVENT
 SUMMARY:ILLENIUM (18+)
 DTSTART:20270101T040000Z
 DTEND:20270101T060000Z
-DTSTAMP:20261230T231432Z
+DTSTAMP:20261231T045422Z
 UID:G5vYZ_KjPaQe2
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -72,7 +47,7 @@ BEGIN:VEVENT
 SUMMARY:NEW YEAR'S EVE PARTY WITH THE IT'S GOOD TO BE HERE DJ CREW!!!
 DTSTART:20270101T050000Z
 DTEND:20270101T070000Z
-DTSTAMP:20261230T231432Z
+DTSTAMP:20261231T045422Z
 UID:rZ7HnEZ1A4vt7d
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/new-years-eve-party-with-the-c
@@ -87,7 +62,7 @@ BEGIN:VEVENT
 SUMMARY:ILLENIUM (18+)
 DTSTART:20270102T040000Z
 DTEND:20270102T060000Z
-DTSTAMP:20261230T231432Z
+DTSTAMP:20261231T045422Z
 UID:G5vYZ_KUqZNDV
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -112,7 +87,7 @@ BEGIN:VEVENT
 SUMMARY:AYYBO - Ages 21+
 DTSTART:20270102T060000Z
 DTEND:20270102T080000Z
-DTSTAMP:20261230T231432Z
+DTSTAMP:20261231T045422Z
 UID:Z7r9jZ1AA70__
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AA70__\nVenue: 1015 
@@ -125,7 +100,7 @@ BEGIN:VEVENT
 SUMMARY:Com Truise b2b Matthew Dear
 DTSTART:20270109T050000Z
 DTEND:20270109T070000Z
-DTSTAMP:20261230T231432Z
+DTSTAMP:20261231T045422Z
 UID:rZ7HnEZ1Afa7x7
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/com-truise-b2b-matthew-dear-th
@@ -146,7 +121,7 @@ SUMMARY:Afrobeats Nite Santa Cruz with La Familia SC\, DJ Monk Earl & DJ X
  XIIIHRS
 DTSTART:20270110T040000Z
 DTEND:20270110T060000Z
-DTSTAMP:20261230T231432Z
+DTSTAMP:20261231T045422Z
 UID:rZ7HnEZ1A47kZS
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/afrobeats-nite-santa-cruz-with
@@ -167,7 +142,7 @@ BEGIN:VEVENT
 SUMMARY:Book of Love
 DTSTART:20270116T043000Z
 DTEND:20270116T063000Z
-DTSTAMP:20261230T231432Z
+DTSTAMP:20261231T045422Z
 UID:Z7r9jZ1A70Iuy
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1A70Iuy\nVenue: The C
@@ -177,10 +152,23 @@ LOCATION:777 Valencia Street\, San Francisco\, CA
 URL:https://www.ticketmaster.com/event/Z7r9jZ1A70Iuy
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Book of Love
+DTSTART:20270117T040000Z
+DTEND:20270117T060000Z
+DTSTAMP:20261231T045422Z
+UID:Z7r9jZ1A70Mo_
+CATEGORIES:edm
+DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1A70Mo_\nVenue: The C
+ hapel\nLocation: 777 Valencia Street\, San Francisco\, CA\nGenres: Music\,
+  Dance/Electronic\nCategories: edm\nSource: ticketmaster/music
+LOCATION:777 Valencia Street\, San Francisco\, CA
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A70Mo_
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Dumb Nathan Fielder Rave
 DTSTART:20270123T050000Z
 DTEND:20270123T070000Z
-DTSTAMP:20261230T231432Z
+DTSTAMP:20261231T045422Z
 UID:rZ7HnEZ1Afod87
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/dumb-nathan-fielder-rave-the-r
@@ -198,7 +186,7 @@ BEGIN:VEVENT
 SUMMARY:Swimming Paul (18 and Over)
 DTSTART:20270123T050000Z
 DTEND:20270123T070000Z
-DTSTAMP:20261230T231432Z
+DTSTAMP:20261231T045422Z
 UID:Z7r9jZ1AA7b-k
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AA7b-k\nVenue: The R
@@ -211,7 +199,7 @@ BEGIN:VEVENT
 SUMMARY:Tape B (18+)
 DTSTART:20270124T023000Z
 DTEND:20270124T043000Z
-DTSTAMP:20261230T231432Z
+DTSTAMP:20261231T045422Z
 UID:G5vYZ_491aPae
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/tape-b-18-san-francisco-californi
@@ -240,7 +228,7 @@ BEGIN:VEVENT
 SUMMARY:Paco Versailles: The Azúcar Tour 2027
 DTSTART:20270124T040000Z
 DTEND:20270124T060000Z
-DTSTAMP:20261230T231432Z
+DTSTAMP:20261231T045422Z
 UID:G5vYZ_KxWsAtF
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/paco-versailles-the-azucar-tour-2
@@ -257,7 +245,7 @@ BEGIN:VEVENT
 SUMMARY:House Party Rave
 DTSTART:20270124T050000Z
 DTEND:20270124T070000Z
-DTSTAMP:20261230T231432Z
+DTSTAMP:20261231T045422Z
 UID:G5vYZ_pqyRdco
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/house-party-rave-san-francisco-ca
@@ -289,7 +277,7 @@ BEGIN:VEVENT
 SUMMARY:Klangkarussell Live: Americas 2027 Tour - ages 21+
 DTSTART:20270124T230000Z
 DTEND:20270125T010000Z
-DTSTAMP:20261230T231432Z
+DTSTAMP:20261231T045422Z
 UID:Z7r9jZ1AA7Jad
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AA7Jad\nVenue: The M
