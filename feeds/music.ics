@@ -5,46 +5,10 @@ X-WR-CALDESC:Kyros Music — edm\, concert events\, San Jose first.
 X-WR-CALNAME:Kyros Music
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-SUMMARY:Paula West Ring in the New Year Concert 10:30pm
-DTSTART:20270101T063000Z
-DTEND:20270101T083000Z
-DTSTAMP:20270101T051255Z
-UID:rZ7HnEZ1AfGKZV
-CATEGORIES:concert,free
-DESCRIPTION:https://www.ticketweb.com/event/paula-west-ring-in-the-feinste
- ins-at-the-nikko-tickets/14313034\nVenue: Feinstein's at The Nikko\nLocati
- on: 222 Mason Street\, San Francisco\, CA\nPrice: Free\nGenres: Music\, Ja
- zz\nCategories: concert\, free\nSource: ticketmaster/music\n\nJoin us for 
- a night of revelry and cheers as we anticipate the beginning of a brand ne
- w year. Come watch the incomparable Paula West! And ring in the New Year a
- s the show concludes!!! Bay Area jazz legend Paula West\, whose 1997 debut
-  album Temptation was recently "rediscovered" by The New Yorker and hailed
-  as \, "rdquo" -> still just about perfect\," returns to Feinstein's this 
- New Year's Eve! For this intimate set of concerts\, Paula has put together
-  a stunning set of songs mixing genres and themes from swing to jazz\, and
-  from romance to humor. She'll be backed by a stellar collection of a-list
- er musicians\, including pianist Adam Shulman\, drummer Leon Joyce\, bassi
- st Aaron Germain\, and guitarist Jacques LeSuere. Tickets to Ms. West's co
- ncerts always sell out! Order early to guarantee your seats to this fall's
-  most in-demand jazz event! What You Need to Know We have partnered with t
- he Mason / O'Farrell garage\, located 1/2-block across the street from Hot
- el Nikko with entrances on both Mason and O'Farrell. They offer Feinstein'
- s patrons a validated rate of $15 for five-hours of parking when your tick
- et is stamped by a Feinstein's host! There are no refunds or exchanges exc
- ept in specific circumstance. Please email Feinsteins@hotenikkosf.com with
-  questions. We charge $10 for ticket exchanges to a different day of a spe
- cific performers run\, if exchanging for another time we will issue a refu
- nd to you\, we do not transfer OR store credit\, either the value of ticke
- ts or actual tickets\,
-LOCATION:222 Mason Street\, San Francisco\, CA
-URL:https://www.ticketweb.com/event/paula-west-ring-in-the-feinsteins-at-t
- he-nikko-tickets/14313034
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:ILLENIUM (18+)
 DTSTART:20270102T040000Z
 DTEND:20270102T060000Z
-DTSTAMP:20270101T051255Z
+DTSTAMP:20270101T142731Z
 UID:G5vYZ_KUqZNDV
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/illenium-18-san-francisco-califor
@@ -69,7 +33,7 @@ BEGIN:VEVENT
 SUMMARY:AYYBO - Ages 21+
 DTSTART:20270102T060000Z
 DTEND:20270102T080000Z
-DTSTAMP:20270101T051255Z
+DTSTAMP:20270101T142731Z
 UID:Z7r9jZ1AA70__
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AA70__\nVenue: 1015 
@@ -82,7 +46,7 @@ BEGIN:VEVENT
 SUMMARY:Four Tet - Club Darc Season 2 NYE Week - Ages 21+
 DTSTART:20270103T040000Z
 DTEND:20270103T060000Z
-DTSTAMP:20270101T051255Z
+DTSTAMP:20270101T142731Z
 UID:Z7r9jZ1AAAZ_N
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAAZ_N\nVenue: Pier 
@@ -95,7 +59,7 @@ BEGIN:VEVENT
 SUMMARY:Moe's Alley Presents: Big Sandy & His Fly-Rite Boys w/ El Brick
 DTSTART:20270103T050000Z
 DTEND:20270103T070000Z
-DTSTAMP:20270101T051255Z
+DTSTAMP:20270101T142731Z
 UID:rZ7HnEZ1A4731d
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/moes-alley-presents-big-sandy-
@@ -131,7 +95,7 @@ BEGIN:VEVENT
 SUMMARY:Karaoke Tuesday
 DTSTART:20270106T050000Z
 DTEND:20270106T070000Z
-DTSTAMP:20270101T051255Z
+DTSTAMP:20270101T142731Z
 UID:rZ7HnEZ1AfFEv7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
@@ -151,7 +115,7 @@ BEGIN:VEVENT
 SUMMARY:Jodeci - 35th Anniversary Tour of Forever My Lady
 DTSTART:20270109T040000Z
 DTEND:20270109T060000Z
-DTSTAMP:20270101T051255Z
+DTSTAMP:20270101T142731Z
 UID:G5vYZ_2QPRnJG
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/jodeci-35th-anniversary-tour-of-f
@@ -167,7 +131,7 @@ BEGIN:VEVENT
 SUMMARY:Love In The Club: 2000's Hip Hop & R&B Dance Party
 DTSTART:20270109T043000Z
 DTEND:20270109T063000Z
-DTSTAMP:20270101T051255Z
+DTSTAMP:20270101T142731Z
 UID:rZ7HnEZ1A4v_4S
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/love-in-the-club-2000s-the-rit
@@ -185,7 +149,7 @@ BEGIN:VEVENT
 SUMMARY:Com Truise b2b Matthew Dear
 DTSTART:20270109T050000Z
 DTEND:20270109T070000Z
-DTSTAMP:20270101T051255Z
+DTSTAMP:20270101T142731Z
 UID:rZ7HnEZ1Afa7x7
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/com-truise-b2b-matthew-dear-th
@@ -205,7 +169,7 @@ BEGIN:VEVENT
 SUMMARY:Moe's Alley Presents: The Westones + Floratura
 DTSTART:20270109T050000Z
 DTEND:20270109T070000Z
-DTSTAMP:20270101T051255Z
+DTSTAMP:20270101T142731Z
 UID:rZ7HnEZ1AfGUAV
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/moes-alley-presents-the-weston
@@ -241,7 +205,7 @@ BEGIN:VEVENT
 SUMMARY:Dopethrone\, Conjurer\, Armed for Apocalypse\, DEMONSMOKE
 DTSTART:20270110T030000Z
 DTEND:20270110T050000Z
-DTSTAMP:20270101T051255Z
+DTSTAMP:20270101T142731Z
 UID:rZ7HnEZ1AfuIjf
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/dopethrone-conjurer-armed-for-
@@ -258,7 +222,7 @@ SUMMARY:Afrobeats Nite Santa Cruz with La Familia SC\, DJ Monk Earl & DJ X
  XIIIHRS
 DTSTART:20270110T040000Z
 DTEND:20270110T060000Z
-DTSTAMP:20270101T051255Z
+DTSTAMP:20270101T142731Z
 UID:rZ7HnEZ1A47kZS
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/afrobeats-nite-santa-cruz-with
@@ -280,7 +244,7 @@ SUMMARY:Sunday Brunch! Mimosas\, Motown\, & Top Shelf Classics January 10t
  h Brunch in Anzu at 11:30 AM / Show at 12:45 PM
 DTSTART:20270110T193000Z
 DTEND:20270110T213000Z
-DTSTAMP:20270101T051255Z
+DTSTAMP:20270101T142731Z
 UID:rZ7HnEZ1AfGwCf
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/sunday-brunch-mimosas-motown-f
@@ -316,7 +280,7 @@ BEGIN:VEVENT
 SUMMARY:Karaoke Tuesday
 DTSTART:20270113T050000Z
 DTEND:20270113T070000Z
-DTSTAMP:20270101T051255Z
+DTSTAMP:20270101T142731Z
 UID:rZ7HnEZ1AfFEC7
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
@@ -336,7 +300,7 @@ BEGIN:VEVENT
 SUMMARY:The Briefs\, The Drowns\, Jonny Manak and the Depressives
 DTSTART:20270115T030000Z
 DTEND:20270115T050000Z
-DTSTAMP:20270101T051255Z
+DTSTAMP:20270101T142731Z
 UID:rZ7HnEZ1Af8eJf
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/the-briefs-the-drowns-jonny-th
@@ -352,7 +316,7 @@ SUMMARY:(((folkYEAH!))) Presents: Sister Nancy & The Steady Rock Band w/ R
  eggae Angels
 DTSTART:20270115T040000Z
 DTEND:20270115T060000Z
-DTSTAMP:20270101T051255Z
+DTSTAMP:20270101T142731Z
 UID:rZ7HnEZ1AfCdvV
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/folkyeah-presents-sister-nancy
@@ -388,7 +352,7 @@ BEGIN:VEVENT
 SUMMARY:Book of Love
 DTSTART:20270116T043000Z
 DTEND:20270116T063000Z
-DTSTAMP:20270101T051255Z
+DTSTAMP:20270101T142731Z
 UID:Z7r9jZ1A70Iuy
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1A70Iuy\nVenue: The C
@@ -401,7 +365,7 @@ BEGIN:VEVENT
 SUMMARY:The TRL Party: The Ultimate 2000's Throwback Party
 DTSTART:20270116T043000Z
 DTEND:20270116T063000Z
-DTSTAMP:20270101T051255Z
+DTSTAMP:20270101T142731Z
 UID:rZ7HnEZ1A4vy-K
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/the-trl-party-the-ultimate-the
@@ -419,7 +383,7 @@ BEGIN:VEVENT
 SUMMARY:Red NOT Chili Peppers
 DTSTART:20270117T030000Z
 DTEND:20270117T050000Z
-DTSTAMP:20270101T051255Z
+DTSTAMP:20270101T142731Z
 UID:rZ7HnEZ1Afuf37
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/red-not-chili-peppers-the-ritz
@@ -435,7 +399,7 @@ SUMMARY:Magic Lemonade Productions Presents Karlous Miller: Live Comedy Sp
  ecial Taping
 DTSTART:20270117T030000Z
 DTEND:20270117T050000Z
-DTSTAMP:20270101T051255Z
+DTSTAMP:20270101T142731Z
 UID:rZ7HnEZ1A47NCd
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/magic-lemonade-productions-pre
@@ -468,7 +432,7 @@ BEGIN:VEVENT
 SUMMARY:Book of Love
 DTSTART:20270117T040000Z
 DTEND:20270117T060000Z
-DTSTAMP:20270101T051255Z
+DTSTAMP:20270101T142731Z
 UID:Z7r9jZ1A70Mo_
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1A70Mo_\nVenue: The C
@@ -481,7 +445,7 @@ BEGIN:VEVENT
 SUMMARY:Karaoke Tuesday
 DTSTART:20270120T050000Z
 DTEND:20270120T070000Z
-DTSTAMP:20270101T051255Z
+DTSTAMP:20270101T142731Z
 UID:rZ7HnEZ1AfFEZf
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
@@ -501,7 +465,7 @@ BEGIN:VEVENT
 SUMMARY:Dumb Nathan Fielder Rave
 DTSTART:20270123T050000Z
 DTEND:20270123T070000Z
-DTSTAMP:20270101T051255Z
+DTSTAMP:20270101T142731Z
 UID:rZ7HnEZ1Afod87
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/dumb-nathan-fielder-rave-the-r
@@ -519,7 +483,7 @@ BEGIN:VEVENT
 SUMMARY:Swimming Paul (18 and Over)
 DTSTART:20270123T050000Z
 DTEND:20270123T070000Z
-DTSTAMP:20270101T051255Z
+DTSTAMP:20270101T142731Z
 UID:Z7r9jZ1AA7b-k
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AA7b-k\nVenue: The R
@@ -532,7 +496,7 @@ BEGIN:VEVENT
 SUMMARY:Tape B (18+)
 DTSTART:20270124T023000Z
 DTEND:20270124T043000Z
-DTSTAMP:20270101T051255Z
+DTSTAMP:20270101T142731Z
 UID:G5vYZ_491aPae
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/tape-b-18-san-francisco-californi
@@ -562,7 +526,7 @@ SUMMARY:Juicebox - The Strokes Tribute Band\, Public Pervert - Interpol Tr
  ibute Band
 DTSTART:20270124T030000Z
 DTEND:20270124T050000Z
-DTSTAMP:20270101T051255Z
+DTSTAMP:20270101T142731Z
 UID:rZ7HnEZ1Afok_7
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/juicebox-the-strokes-the-ritz-
@@ -577,7 +541,7 @@ BEGIN:VEVENT
 SUMMARY:THE LEGEND OF KORRA IN CONCERT
 DTSTART:20270124T030000Z
 DTEND:20270124T050000Z
-DTSTAMP:20270101T051255Z
+DTSTAMP:20270101T142731Z
 UID:G5vYZ_fBN-By4
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/the-legend-of-korra-in-concert-sa
@@ -593,7 +557,7 @@ BEGIN:VEVENT
 SUMMARY:Paco Versailles: The Azúcar Tour 2027
 DTSTART:20270124T040000Z
 DTEND:20270124T060000Z
-DTSTAMP:20270101T051255Z
+DTSTAMP:20270101T142731Z
 UID:G5vYZ_KxWsAtF
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/paco-versailles-the-azucar-tour-2
@@ -610,7 +574,7 @@ BEGIN:VEVENT
 SUMMARY:House Party Rave
 DTSTART:20270124T050000Z
 DTEND:20270124T070000Z
-DTSTAMP:20270101T051255Z
+DTSTAMP:20270101T142731Z
 UID:G5vYZ_pqyRdco
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/house-party-rave-san-francisco-ca
@@ -642,7 +606,7 @@ BEGIN:VEVENT
 SUMMARY:Klangkarussell Live: Americas 2027 Tour - ages 21+
 DTSTART:20270124T230000Z
 DTEND:20270125T010000Z
-DTSTAMP:20270101T051255Z
+DTSTAMP:20270101T142731Z
 UID:Z7r9jZ1AA7Jad
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AA7Jad\nVenue: The M
@@ -655,7 +619,7 @@ BEGIN:VEVENT
 SUMMARY:Noche de Exitos: Los Terricolas\, Los Freddys y Grupo Yndio
 DTSTART:20270125T030000Z
 DTEND:20270125T050000Z
-DTSTAMP:20270101T051255Z
+DTSTAMP:20270101T142731Z
 UID:G5vYZ_pDd8hK1
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/noche-de-exitos-los-terricolas-lo
@@ -684,7 +648,7 @@ BEGIN:VEVENT
 SUMMARY:Bebel Gilberto: 25 Years of Tanto Tempo
 DTSTART:20270126T040000Z
 DTEND:20270126T060000Z
-DTSTAMP:20270101T051255Z
+DTSTAMP:20270101T142731Z
 UID:rZ7HnEZ1Af8b8V
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/bebel-gilberto-25-years-of-bim
@@ -706,7 +670,7 @@ BEGIN:VEVENT
 SUMMARY:Madeline Edwards
 DTSTART:20270126T040000Z
 DTEND:20270126T060000Z
-DTSTAMP:20270101T051255Z
+DTSTAMP:20270101T142731Z
 UID:rZ7HnEZ1AfaF17
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/madeline-edwards-cafe-du-nord-
@@ -742,7 +706,7 @@ BEGIN:VEVENT
 SUMMARY:Karaoke Tuesday
 DTSTART:20270127T050000Z
 DTEND:20270127T070000Z
-DTSTAMP:20270101T051255Z
+DTSTAMP:20270101T142731Z
 UID:rZ7HnEZ1AfFEQf
 CATEGORIES:concert,free
 DESCRIPTION:https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-wo
@@ -762,7 +726,7 @@ BEGIN:VEVENT
 SUMMARY:Gimme Gimme Disco
 DTSTART:20270130T043000Z
 DTEND:20270130T063000Z
-DTSTAMP:20270101T051255Z
+DTSTAMP:20270101T142731Z
 UID:rZ7HnEZ1A4vVPd
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketweb.com/event/gimme-gimme-disco-the-ritz-tic
@@ -780,7 +744,7 @@ BEGIN:VEVENT
 SUMMARY:Baby Jane — Winter Forever Tour
 DTSTART:20270130T050000Z
 DTEND:20270130T070000Z
-DTSTAMP:20270101T051255Z
+DTSTAMP:20270101T142731Z
 UID:rZ7HnEZ1Af8S80
 CATEGORIES:edm,free
 DESCRIPTION:https://www.ticketweb.com/event/baby-jane-winter-forever-brick
@@ -799,7 +763,7 @@ BEGIN:VEVENT
 SUMMARY:Kawaii Rave
 DTSTART:20270131T040000Z
 DTEND:20270131T060000Z
-DTSTAMP:20270101T051255Z
+DTSTAMP:20270101T142731Z
 UID:rZ7HnEZ1Af8aqV
 CATEGORIES:edm
 DESCRIPTION:https://www.ticketweb.com/event/kawaii-rave-the-ritz-tickets/1
@@ -816,7 +780,7 @@ BEGIN:VEVENT
 SUMMARY:Jubin Nautiyal
 DTSTART:20270131T040000Z
 DTEND:20270131T060000Z
-DTSTAMP:20270101T051255Z
+DTSTAMP:20270101T142731Z
 UID:Z7r9jZ1AAA686
 CATEGORIES:concert
 DESCRIPTION:https://www.ticketmaster.com/event/Z7r9jZ1AAA686\nVenue: San J
