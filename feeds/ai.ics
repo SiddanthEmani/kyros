@@ -8,52 +8,163 @@ BEGIN:VEVENT
 SUMMARY:Breaking Models 🚨 How Hackers Steal an AI's System Prompt
 DTSTART:20270102T223000Z
 DTEND:20270103T003000Z
-DTSTAMP:20270102T044407Z
+DTSTAMP:20270102T125750Z
 UID:evt-4SVNcdgBcGDXBQp
 CATEGORIES:ai
 DESCRIPTION:https://lu.ma/wjptvz5v\nLocation: 3200 Patrick Henry Dr\, Sant
  a Clara\, CA 95054\, USA\nHost: Breaking Models 🚨 AI Security\nCategori
- es: ai\nSource: luma-html/san-francisco
+ es: ai\nSource: luma-html/san-francisco+luma/san-francisco+luma-html/san-j
+ ose+luma/san-jose+luma/virtual
 LOCATION:3200 Patrick Henry Dr\, Santa Clara\, CA 95054\, USA
 URL:https://lu.ma/wjptvz5v
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Do we even need LLMs to simulate humans? | SF Psychohistory Societ
- y
-DTSTART:20270107T010000Z
-DTEND:20270107T023000Z
-DTSTAMP:20270102T044407Z
-UID:evt-2IjWfrr9Wz4deT2
+SUMMARY:Robotics Inference Hackathon (General Instinct x Manifest Ventures
+ )
+DTSTART:20270109T170000Z
+DTEND:20270110T170000Z
+DTSTAMP:20270102T125750Z
+UID:evt-AjAqKkUeyAp7QSe
 CATEGORIES:ai
-DESCRIPTION:https://lu.ma/1rlmx9o3\nLocation: San Francisco\, CA\nHost: Th
- e Psychohistorian Society\nCategories: ai\nSource: luma-html/san-francisco
-LOCATION:San Francisco\, CA
-URL:https://lu.ma/1rlmx9o3
+DESCRIPTION:https://lu.ma/b8615otm\nLocation: 425 2nd St\, San Francisco\,
+  CA 94107\, USA\nHost: Personal\nCategories: ai\nSource: luma/san-francisc
+ o+luma/san-jose+luma/virtual
+LOCATION:425 2nd St\, San Francisco\, CA 94107\, USA
+URL:https://lu.ma/b8615otm
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Retro Gaming with Voice AI: Build your own interactive fiction gam
- e
-DTSTART:20270107T020000Z
-DTEND:20270107T050000Z
-DTSTAMP:20270102T044407Z
-UID:evt-IRbFscCVHyIBmXz
+SUMMARY:Breaking Models 🚨 AI Security
+DTSTART:20270109T223000Z
+DTEND:20270110T003000Z
+DTSTAMP:20270102T125750Z
+UID:evt-ChqoFCgiZrJfTtC
 CATEGORIES:ai
-DESCRIPTION:https://lu.ma/r2wpqpe0\nLocation: 505 Howard St\, San Francisc
- o\, CA 94105\, USA\nHost: dana\nCategories: ai\nSource: luma-html/san-fran
- cisco
-LOCATION:505 Howard St\, San Francisco\, CA 94105\, USA
-URL:https://lu.ma/r2wpqpe0
+DESCRIPTION:https://lu.ma/m0g8ug0l\nLocation: 3200 Patrick Henry Dr\, Sant
+ a Clara\, CA 95054\, USA\nHost: Breaking Models 🚨 AI Security\nCategori
+ es: ai\nSource: luma/san-francisco+luma/san-jose+luma/virtual
+LOCATION:3200 Patrick Henry Dr\, Santa Clara\, CA 95054\, USA
+URL:https://lu.ma/m0g8ug0l
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:DIY Bracelet & Stress Ball Night for Women in AI
-DTSTART:20270108T020000Z
-DTEND:20270108T040000Z
-DTSTAMP:20270102T044407Z
-UID:evt-l8Tr7ROO8qOHXTx
+SUMMARY:Silicon Valley Night Gathering | Unfiltered Conversations with AI 
+ Founders & Investors
+DTSTART:20270110T020000Z
+DTEND:20270110T040000Z
+DTSTAMP:20270102T125750Z
+UID:evt-jgTgdDne8J47Esv
 CATEGORIES:ai
-DESCRIPTION:https://lu.ma/emergent-3009\nLocation: San Francisco\, CA\nHos
- t: Emergent\nCategories: ai\nSource: luma-html/san-francisco
+DESCRIPTION:https://lu.ma/tpjtgii5\nLocation: 2665 N First St\, San Jose\,
+  CA 95134\, USA\nHost: Personal\nCategories: ai\nSource: luma/san-francisc
+ o+luma/san-jose+luma/virtual
+LOCATION:2665 N First St\, San Jose\, CA 95134\, USA
+URL:https://lu.ma/tpjtgii5
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Agentic AI Hackathon
+DTSTART:20270115T013000Z
+DTEND:20270116T050000Z
+DTSTAMP:20270102T125750Z
+UID:evt-aNok36FjrpDBpb6
+CATEGORIES:ai
+DESCRIPTION:https://lu.ma/agenticaihackathon\nLocation: San Francisco\, CA
+ \nHost: TatianaSF\nCategories: ai\nSource: luma/san-francisco+luma/san-jos
+ e+luma/virtual
 LOCATION:San Francisco\, CA
-URL:https://lu.ma/emergent-3009
+URL:https://lu.ma/agenticaihackathon
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Physical AI & Robotics Deployment Panel: When the Line Stops
+DTSTART:20270116T020000Z
+DTEND:20270116T050000Z
+DTSTAMP:20270102T125750Z
+UID:evt-Fh5CxSjmkWyhWdj
+CATEGORIES:ai
+DESCRIPTION:https://lu.ma/nhxfh5ux\nLocation: Circuit Launch\, 599 Fairchi
+ ld Dr\, Mountain View\, CA 94043\, USA\nHost: Physical AI Live · Robotics
+  & Embodied AI | Post-CES 2027\nCategories: ai\nSource: luma/san-francisco
+ +luma/san-jose+luma/virtual
+LOCATION:Circuit Launch\, 599 Fairchild Dr\, Mountain View\, CA 94043\, US
+ A
+URL:https://lu.ma/nhxfh5ux
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Breaking Models 🚨 AI Security
+DTSTART:20270116T223000Z
+DTEND:20270117T003000Z
+DTSTAMP:20270102T125750Z
+UID:evt-ySPlN7rqmWIDXJb
+CATEGORIES:ai
+DESCRIPTION:https://lu.ma/yeuq7uje\nLocation: 3200 Patrick Henry Dr\, Sant
+ a Clara\, CA 95054\, USA\nHost: Breaking Models 🚨 AI Security\nCategori
+ es: ai\nSource: luma/san-francisco+luma/san-jose+luma/virtual
+LOCATION:3200 Patrick Henry Dr\, Santa Clara\, CA 95054\, USA
+URL:https://lu.ma/yeuq7uje
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Interoperable Context and the Future of MCP
+DTSTART:20270122T023000Z
+DTEND:20270122T053000Z
+DTSTAMP:20270102T125750Z
+UID:evt-fYlgqjg29ohkAfg
+CATEGORIES:ai
+DESCRIPTION:https://lu.ma/xjk4ga9z\nLocation: Sunnyvale\, CA\nHost: Corpus
+  Callosum by Saltlux\nCategories: ai\nSource: luma/san-francisco+luma/san-
+ jose+luma/virtual
+LOCATION:Sunnyvale\, CA
+URL:https://lu.ma/xjk4ga9z
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Breaking Models 🚨 AI Security
+DTSTART:20270123T223000Z
+DTEND:20270124T003000Z
+DTSTAMP:20270102T125750Z
+UID:evt-eN979KIpG9La3Tk
+CATEGORIES:ai
+DESCRIPTION:https://lu.ma/uuivm4uz\nLocation: 3200 Patrick Henry Dr\, Sant
+ a Clara\, CA 95054\, USA\nHost: Breaking Models 🚨 AI Security\nCategori
+ es: ai\nSource: luma/san-francisco+luma/san-jose+luma/virtual
+LOCATION:3200 Patrick Henry Dr\, Santa Clara\, CA 95054\, USA
+URL:https://lu.ma/uuivm4uz
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Co-Founder Mixer Night · AIT SJ 🤖
+DTSTART:20270127T020000Z
+DTEND:20270127T050000Z
+DTSTAMP:20270102T125750Z
+UID:evt-Qe74fBg8QFIFVna
+CATEGORIES:ai
+DESCRIPTION:https://lu.ma/iwwbesuv\nLocation: California Miramar Universit
+ y - San Jose\, 505 S Market St\, San Jose\, CA 95113\, USA\nHost: AI Tinke
+ rers - San Jose\nCategories: ai\nSource: luma/san-francisco+luma/san-jose+
+ luma/virtual
+LOCATION:California Miramar University - San Jose\, 505 S Market St\, San 
+ Jose\, CA 95113\, USA
+URL:https://lu.ma/iwwbesuv
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AI Salon Night: RL x FDE
+DTSTART:20270129T013000Z
+DTEND:20270129T040000Z
+DTSTAMP:20270102T125750Z
+UID:evt-XwbQE0GUAzwHzRE
+CATEGORIES:ai
+DESCRIPTION:https://lu.ma/openst-9orc\nLocation: San Jose\, CA\nHost: Open
+ Stages\nCategories: ai\nSource: luma/san-francisco+luma/san-jose+luma/virt
+ ual
+LOCATION:San Jose\, CA
+URL:https://lu.ma/openst-9orc
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Breaking Models 🚨 AI Security
+DTSTART:20270130T223000Z
+DTEND:20270131T003000Z
+DTSTAMP:20270102T125750Z
+UID:evt-2GRoEawI1KRs26R
+CATEGORIES:ai
+DESCRIPTION:https://lu.ma/fbdrbs8q\nLocation: 3200 Patrick Henry Dr\, Sant
+ a Clara\, CA 95054\, USA\nHost: Breaking Models 🚨 AI Security\nCategori
+ es: ai\nSource: luma/san-francisco+luma/san-jose+luma/virtual
+LOCATION:3200 Patrick Henry Dr\, Santa Clara\, CA 95054\, USA
+URL:https://lu.ma/fbdrbs8q
 END:VEVENT
 END:VCALENDAR
